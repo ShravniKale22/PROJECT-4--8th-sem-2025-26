@@ -1,7 +1,7 @@
 # PROJECT-4--8th-sem-2025-26 (Final year project)
 CYBERBULLYING DETECTION SYSTEM FROM SOCIAL MEDIA PLATFORM
 
-This was my final year major project in which I served as the Team Leader for the final year project, managing project development, coordinating team activities, and overseeing the successful implementation of the project
+This was my final year major project in which I served as the Team Leader, managing project development, coordinating team activities, and overseeing the successful implementation of the project
 
 Our proposed system begins with the design of a Flask-based social media platform, which enables users to create posts, interact with others, and report offensive content. 
 For the detection modules, labeled text datasets are collected to train cyberbullying classifiers, while NSFW image datasets are used for inappropriate content recognition. Preprocessing is applied to the data, including tokenization, stopword removal, and lemmatization for text, along with image normalization and resizing for TensorFlow models. 
