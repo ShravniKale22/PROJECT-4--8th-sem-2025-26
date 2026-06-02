@@ -1,0 +1,2041 @@
+﻿id,language,word_script,word_roman,meaning_english,sample_sentence,label,severity,category
+1,Marathi,लुच्चा,luchcha,rogue/cunning scoundrel,मोठा लुच्चा आहे,vulgar,severe,profanity
+2,Hindi,बदनसीब,badnasib,unlucky wretch,बड़ा बदनसीब है तू,vulgar,mild,profanity
+3,Marathi,दारूबाज,daarubaaz,drunkard,हा दारूबाज काय करतोय,vulgar,severe,expletive
+4,Gujarati,ડ્રગ,drug,drug addict,આ ડ્રગ શું કરે છે,vulgar,severe,slur
+5,English,god damn,god damn,religious expletive,Stop being a god damn,vulgar,mild,sexual
+6,English,bastard,bastard,illegitimate/vulgar insult,Don't be a bastard,vulgar,moderate,profanity
+7,Gujarati,ભટક્તો,bhatakto,wanderer/vagrant,તું ભટક્તો છો,vulgar,moderate,sexual
+8,Marathi,आंधळा,aandhla,blind (used as insult),काय आंधळा आहेस तू,vulgar,mild,expletive
+9,Gujarati,કમીનો,kameeno,scoundrel/vile person,તારો કમીનો,vulgar,moderate,slur
+10,Marathi,डोंबल,dombal,navel (used as insult),तुझा डोंबल,vulgar,moderate,expletive
+11,English,slut,slut,promiscuous female insult,Stop being a slut,vulgar,severe,profanity
+12,Gujarati,ભ્રષ્ટ,bhrasht,wicked/evil,તારો ભ્રષ્ટ,vulgar,mild,expletive
+13,Hindi,बकवास,bakwaas,nonsense (mild vulgar),बंद कर बकवास,vulgar,mild,insult
+14,Gujarati,લફંગો,lafango,rogue/street thug,અરે લફંગો,vulgar,mild,profanity
+15,English,dumbass,dumbass,stupid person,You stupid dumbass,vulgar,severe,insult
+16,English,freak,freak,abnormal/strange person,You absolute freak,vulgar,moderate,sexual
+17,Marathi,हलकट,halkat,lowlife/scoundrel,अरे हलकट,vulgar,moderate,profanity
+18,Marathi,टोणगा,tonga,stupid/blockhead,चल येथून टोणगा,vulgar,mild,insult
+19,Hindi,साला,saala,brother-in-law (used as insult),अरे साला,vulgar,mild,slur
+20,Hindi,चूतिया,chutiya,idiot/vulgar insult,साला चूतिया,vulgar,mild,sexual
+21,Marathi,गाढव,gaadav,donkey/idiot,अरे गाढव,vulgar,mild,slur
+22,Gujarati,ખલ,khal,villain,જા અહીંથી ખલ,vulgar,mild,sexual
+23,English,scoundrel,scoundrel,dishonest/unscrupulous person,You absolute scoundrel,vulgar,mild,slur
+24,Gujarati,લફંગો,lafango,rogue/street thug,મોટો લફંગો છો,vulgar,mild,sexual
+25,Marathi,दारूबाज,daarubaaz,drunkard,चल येथून दारूबाज,vulgar,severe,expletive
+26,English,screw you,screw you,rude dismissal,Stop being a screw you,vulgar,mild,sexual
+27,Marathi,शेण,shen,animal dung,काय शेण आहेस तू,vulgar,severe,slur
+28,English,snake,snake,treacherous person,What a snake,vulgar,mild,sexual
+29,Hindi,बेवकूफ,bewakoof,stupid/fool,तू बेवकूफ है,vulgar,severe,slur
+30,English,crap,crap,feces/rubbish (mild),Stop being a crap,vulgar,moderate,expletive
+31,English,pervert,pervert,sexually deviant person,Get lost you pervert,vulgar,severe,expletive
+32,Gujarati,સાળો,saalo,brother-in-law (insult),તારો સાળો,vulgar,severe,insult
+33,Gujarati,ભ્રમ,bhram,delusional person,સાળા ભ્રમ,vulgar,mild,profanity
+34,Gujarati,ફૂદી,phudi,female genitalia,અરે ફૂદી,vulgar,severe,insult
+35,English,bitch,bitch,female insult,Get lost you bitch,vulgar,moderate,insult
+36,Gujarati,ઉઠમણું,uthamanun,one who runs away,શું ઉઠમણું છો,vulgar,moderate,slur
+37,English,slut,slut,promiscuous female insult,You stupid slut,vulgar,severe,expletive
+38,Marathi,मूर्ख,murkh,fool/idiot,चल येथून मूर्ख,vulgar,mild,insult
+39,Gujarati,ઊંટ,uunt,camel/stubborn idiot,તું ઊંટ છો,vulgar,severe,insult
+40,Hindi,पापी,paapi,sinner,तेरी पापी,vulgar,severe,profanity
+41,Hindi,बेवकूफ,bewakoof,stupid/fool,बड़ा बेवकूफ है तू,vulgar,moderate,insult
+42,English,fucker,fucker,general vulgar insult,Stop being a fucker,vulgar,mild,profanity
+43,Gujarati,ડફોળ,dafol,idiot/blockhead,ચૂપ ડફોળ,vulgar,severe,slur
+44,Gujarati,સડેલો,sadelo,rotten/corrupt person,તું સડેલો છો,vulgar,severe,insult
+45,Marathi,कमी नालायक,kami naalaayak,low/worthless person,काय कमी नालायक आहेस तू,vulgar,severe,expletive
+46,Gujarati,ચળ,chal,cunning/sly person,મોટો ચળ છો,vulgar,severe,profanity
+47,Hindi,गांड,gaand,buttocks/anus,तू गांड है,vulgar,mild,insult
+48,Marathi,बेशरम,besharam,shameless,तू बेशरम आहेस,vulgar,severe,profanity
+49,Hindi,धंधेवाली,dhandhewaali,prostitute,तेरी धंधेवाली,vulgar,moderate,slur
+50,English,crap,crap,feces/rubbish (mild),Shut up you crap,vulgar,severe,profanity
+51,Marathi,मूर्ख,murkh,fool/idiot,एकदम मूर्ख आहे,vulgar,severe,profanity
+52,Hindi,शैतान,shaitan,devil/evil,क्या शैतान हो तुम,vulgar,severe,sexual
+53,English,jerk,jerk,rude/obnoxious person,You stupid jerk,vulgar,moderate,sexual
+54,Marathi,बहिणीचा,bahineecha,sister abuser,काय बहिणीचा आहेस तू,vulgar,moderate,slur
+55,English,cock,cock,male genitalia,You stupid cock,vulgar,moderate,insult
+56,Hindi,रद्दी,raddi,trash/garbage,अरे रद्दी,vulgar,moderate,insult
+57,Gujarati,ગૂ,gu,feces/excrement,શું ગૂ છો,vulgar,mild,sexual
+58,Hindi,चिनाल,chinal,promiscuous woman,तू चिनाल है,vulgar,severe,profanity
+59,Marathi,उचापती,uchaapti,troublemaker,काय उचापती आहेस तू,vulgar,mild,slur
+60,English,asshole,asshole,anus/vulgar insult,What a asshole,vulgar,mild,sexual
+61,Hindi,लंड,land,male genitalia,अरे लंड,vulgar,mild,insult
+62,Gujarati,ધૂર્ત,dhurt,cunning/sly,એકદમ ધૂર્ત છો,vulgar,severe,expletive
+63,Gujarati,ઘેટ,ghet,sheep/mindless follower,અરે ઘેટ,vulgar,moderate,sexual
+64,Marathi,गाढव,gaadav,donkey/idiot,गप रे गाढव,vulgar,moderate,sexual
+65,Gujarati,ભ્રષ્ટ,bhrasht,corrupt/depraved,શું ભ્રષ્ટ છો,vulgar,mild,expletive
+66,Gujarati,લૌડો,laudo,male genitalia,મોટો લૌડો છો,vulgar,severe,profanity
+67,Marathi,कमी नालायक,kami naalaayak,low/worthless person,हा कमी नालायक काय करतोय,vulgar,severe,insult
+68,Marathi,भटक्या,bhatakya,wanderer/vagrant,मोठा भटक्या आहे,vulgar,mild,sexual
+69,English,shithead,shithead,stupid vulgar person,Total shithead you are,vulgar,moderate,insult
+70,Hindi,मूर्ख,murkh,fool/idiot,अरे मूर्ख,vulgar,mild,sexual
+71,English,idiot,idiot,fool/stupid person,Shut up you idiot,vulgar,mild,profanity
+72,Marathi,घाणेरडा,ghanerda,dirty/filthy person,हा घाणेरडा काय करतोय,vulgar,moderate,expletive
+73,English,whore,whore,prostitute/female insult,You absolute whore,vulgar,mild,sexual
+74,English,rat,rat,traitor/snitch,What a rat,vulgar,moderate,insult
+75,Gujarati,ભ્રષ્ટ,bhrasht,corrupt/depraved,તું ભ્રષ્ટ છો,vulgar,mild,insult
+76,Hindi,पागल,paagal,crazy/insane,एकदम पागल है,vulgar,moderate,sexual
+77,Hindi,भड़वा,bhadwa,pimp/male insult,ये भड़वा क्या कर रहा है,vulgar,severe,insult
+78,Hindi,रण्डीबाज़,randibaz,womanizer/vulgar,तेरी रण्डीबाज़,vulgar,moderate,expletive
+79,Hindi,निकम्मा,nikamma,useless/worthless,बड़ा निकम्मा है तू,vulgar,mild,profanity
+80,English,son of a bitch,son of a bitch,insult targeting mother,You stupid son of a bitch,vulgar,moderate,sexual
+81,Hindi,अवारा,awaara,vagrant/lowlife,एकदम अवारा है,vulgar,moderate,insult
+82,Marathi,नशेबाज,nashebaz,drunkard/addict,काय नशेबाज आहेस तू,vulgar,mild,profanity
+83,Marathi,हरामी,haraami,bastard/scoundrel,अरे हरामी,vulgar,moderate,slur
+84,English,idiot,idiot,fool/stupid person,Stop being a idiot,vulgar,severe,sexual
+85,English,snake,snake,treacherous person,Such a snake,vulgar,mild,expletive
+86,Gujarati,ઠોઠ,thoth,dull/blockhead,શું ઠોઠ છો,vulgar,moderate,insult
+87,Marathi,डुकर,dukar,pig (insult),हा डुकर काय करतोय,vulgar,mild,expletive
+88,Gujarati,ચળ,chal,cunning/sly person,ચૂપ ચળ,vulgar,moderate,profanity
+89,English,scoundrel,scoundrel,dishonest/unscrupulous person,What a scoundrel,vulgar,severe,sexual
+90,Gujarati,દારૂડો,daaRudo,drunkard,આ દારૂડો શું કરે છે,vulgar,severe,insult
+91,Marathi,कमी नालायक,kami naalaayak,low/worthless person,अरे कमी नालायक,vulgar,moderate,expletive
+92,English,imbecile,imbecile,very stupid person,Total imbecile you are,vulgar,severe,expletive
+93,Marathi,दारूबाज,daarubaaz,drunkard,तुझा दारूबाज,vulgar,moderate,sexual
+94,Gujarati,ઊઠ,uuth,good-for-nothing,અરે ઊઠ,vulgar,moderate,insult
+95,Hindi,भड़वा,bhadwa,pimp/male insult,तू भड़वा है,vulgar,mild,slur
+96,English,bloody,bloody,British vulgar intensifier,You stupid bloody,vulgar,moderate,insult
+97,Gujarati,ઊઠ,uuth,good-for-nothing,તારો ઊઠ,vulgar,moderate,insult
+98,Marathi,भडव्या,bhadavya,pimp (male insult),चल येथून भडव्या,vulgar,moderate,expletive
+99,English,prick,prick,male genitalia/unpleasant person,You are a prick,vulgar,mild,slur
+100,Hindi,चूत,chut,female genitalia,अरे चूत,vulgar,mild,expletive
+101,Hindi,निकम्मा,nikamma,useless/worthless,क्या निकम्मा हो तुम,vulgar,mild,insult
+102,English,shit,shit,feces/expletive,You absolute shit,vulgar,moderate,slur
+103,Gujarati,ઊઠ,uuth,get up/worthless person,અરે ઊઠ,vulgar,moderate,slur
+104,Gujarati,ગૂ,gu,feces/excrement,ચૂપ ગૂ,vulgar,mild,sexual
+105,Gujarati,હરામી,haraami,bastard/scoundrel,તારો હરામી,vulgar,severe,profanity
+106,Gujarati,ભૂત,bhut,ghost/idiot,આ ભૂત શું કરે છે,vulgar,moderate,insult
+107,English,jerk,jerk,rude/obnoxious person,Shut up you jerk,vulgar,mild,profanity
+108,Hindi,ढेंचू,dhenchu,idiot (slang),ये ढेंचू क्या कर रहा है,vulgar,moderate,slur
+109,Gujarati,ઘેટો,gheto,sheep/follower insult,શું ઘેટો છો,vulgar,mild,slur
+110,Hindi,लंड,land,male genitalia,तू लंड है,vulgar,mild,slur
+111,Marathi,बेशरम,besharam,shameless,हा बेशरम काय करतोय,vulgar,mild,slur
+112,Hindi,पाजी,paaji,rogue/scoundrel,तू पाजी है,vulgar,mild,profanity
+113,Hindi,गांड,gaand,buttocks/anus,साला गांड,vulgar,severe,slur
+114,Gujarati,ઘટીયો,ghatiyo,cheap/low quality,જા અહીંથી ઘટીયો,vulgar,moderate,expletive
+115,Hindi,अधर्मी,adharmee,immoral/sinner,जा यहाँ से अधर्मी,vulgar,moderate,insult
+116,Marathi,बेईमान,beimaan,dishonest,तुझा बेईमान,vulgar,moderate,slur
+117,English,twat,twat,female genitalia/fool,Don't be a twat,vulgar,severe,insult
+118,Hindi,मुंहझौंसी,munhjhonsi,burnt-face insult,तेरी मुंहझौंसी,vulgar,mild,slur
+119,English,loser,loser,failure/worthless person,Don't be a loser,vulgar,severe,slur
+120,Hindi,नालायक,naalaayak,worthless/incompetent,ये नालायक क्या कर रहा है,vulgar,moderate,insult
+121,English,rascal,rascal,mischievous/dishonest person,You stupid rascal,vulgar,moderate,sexual
+122,Gujarati,ખામ,khaam,raw/immature idiot,જા અહીંથી ખામ,vulgar,moderate,insult
+123,Marathi,लुच्चा,luchcha,rogue/cunning scoundrel,एकदम लुच्चा आहे,vulgar,severe,sexual
+124,Hindi,बदतमीज़,badtameez,ill-mannered/rude,जा यहाँ से बदतमीज़,vulgar,moderate,insult
+125,Marathi,गाढव,gaadav,donkey/idiot,चल येथून गाढव,vulgar,mild,sexual
+126,English,sisterfucker,sisterfucker,India-specific vulgar insult,What a sisterfucker,vulgar,mild,slur
+127,Gujarati,દારૂડો,daaRudo,drunkard,સાળા દારૂડો,vulgar,moderate,insult
+128,English,slut,slut,promiscuous female insult,You are a slut,vulgar,moderate,slur
+129,Gujarati,ઠઠ,thath,pompous/arrogant fool,એકદમ ઠઠ છો,vulgar,moderate,insult
+130,English,go to hell,go to hell,rude dismissal,You absolute go to hell,vulgar,moderate,expletive
+131,Gujarati,હરામી,haraami,bastard/scoundrel,ચૂપ હરામી,vulgar,severe,profanity
+132,English,twat,twat,female genitalia/fool,Get lost you twat,vulgar,mild,expletive
+133,Gujarati,ઢોળ,dhol,lazy/useless,એકદમ ઢોળ છો,vulgar,severe,insult
+134,Gujarati,ધૂર્ત,dhurt,cunning/sly,આ ધૂર્ત શું કરે છે,vulgar,severe,profanity
+135,Hindi,बदतमीज़,badtameez,ill-mannered/rude,बंद कर बदतमीज़,vulgar,moderate,expletive
+136,Gujarati,ખામ,khaam,raw/immature idiot,એકદમ ખામ છો,vulgar,mild,sexual
+137,English,motherfucking,motherfucking,intensifier expletive,Get lost you motherfucking,vulgar,severe,expletive
+138,Gujarati,ઠગ,thag,swindler/fraudster,સાળા ઠગ,vulgar,severe,expletive
+139,Gujarati,ભટક્તો,bhatakto,wanderer/vagrant,સાળા ભટક્તો,vulgar,moderate,insult
+140,Hindi,उल्लू,ullu,owl/idiot,तेरी उल्लू,vulgar,mild,insult
+141,Gujarati,ભડવો,bhadvo,pimp (male insult),જા અહીંથી ભડવો,vulgar,mild,insult
+142,Gujarati,સાળો,saalo,brother-in-law (insult),અરે સાળો,vulgar,moderate,sexual
+143,Gujarati,ગધ્ધો,gadhho,donkey/big idiot,મોટો ગધ્ધો છો,vulgar,severe,slur
+144,Hindi,मूत,moot,urine,अरे मूत,vulgar,severe,insult
+145,Hindi,सूअर,suar,pig (used as insult),अरे सूअर,vulgar,mild,sexual
+146,Hindi,गदहा,gadha,stupid/donkey,ये गदहा क्या कर रहा है,vulgar,severe,profanity
+147,English,hell,hell,mild expletive,You absolute hell,vulgar,moderate,slur
+148,English,sisterfucker,sisterfucker,India-specific vulgar insult,You are a sisterfucker,vulgar,severe,profanity
+149,Hindi,लफंगा,lafanga,rogue/street thug,तू लफंगा है,vulgar,mild,slur
+150,Hindi,शैतान,shaitan,devil/evil,जा यहाँ से शैतान,vulgar,severe,slur
+151,English,bastard,bastard,illegitimate/vulgar insult,You stupid bastard,vulgar,moderate,slur
+152,English,go to hell,go to hell,rude dismissal,Don't be a go to hell,vulgar,moderate,insult
+153,English,asshole,asshole,anus/vulgar insult,Shut up you asshole,vulgar,moderate,sexual
+154,Gujarati,ફૂદી,phudi,female genitalia,ચૂપ ફૂદી,vulgar,severe,sexual
+155,Marathi,पातकी,paatki,sinful/immoral,तू पातकी आहेस,vulgar,moderate,profanity
+156,Gujarati,ભૂંડ,bhuund,pig (insult),જા અહીંથી ભૂંડ,vulgar,severe,insult
+157,Gujarati,બેશરમ,besharam,shameless,જા અહીંથી બેશરમ,vulgar,moderate,expletive
+158,English,screw you,screw you,rude dismissal,Get lost you screw you,vulgar,mild,sexual
+159,English,bullshit,bullshit,nonsense/lies,You absolute bullshit,vulgar,mild,sexual
+160,Marathi,हलकट,halkat,lowlife/scoundrel,हा हलकट काय करतोय,vulgar,moderate,slur
+161,Marathi,खुनशी,khunshi,malicious/vindictive,हा खुनशी काय करतोय,vulgar,severe,insult
+162,English,freak,freak,abnormal/strange person,Total freak you are,vulgar,mild,profanity
+163,Gujarati,ઊઠ,uuth,good-for-nothing,એકદમ ઊઠ છો,vulgar,severe,slur
+164,Gujarati,ડ્રગ,drug,drug addict,એકદમ ડ્રગ છો,vulgar,moderate,insult
+165,English,rascal,rascal,mischievous/dishonest person,Don't be a rascal,vulgar,moderate,expletive
+166,English,whore,whore,prostitute/female insult,You are a whore,vulgar,mild,expletive
+167,Gujarati,ઢ,dha,dunce/fool,સાળા ઢ,vulgar,severe,profanity
+168,Gujarati,કમીનો,kameeno,scoundrel/vile person,ચૂપ કમીનો,vulgar,moderate,insult
+169,Gujarati,ઢોળ,dhol,lazy/useless,તું ઢોળ છો,vulgar,severe,sexual
+170,Marathi,भोसडीच्या,bhosadichya,vulgar insult,चल येथून भोसडीच्या,vulgar,severe,insult
+171,Hindi,शैतान,shaitan,devil/evil,बंद कर शैतान,vulgar,moderate,profanity
+172,Hindi,ढेंचू,dhenchu,idiot (slang),जा यहाँ से ढेंचू,vulgar,mild,profanity
+173,Marathi,कुत्र्या,kutrya,son of a dog,तुझा कुत्र्या,vulgar,moderate,slur
+174,Marathi,बहिणीचा,bahineecha,sister abuser,साल्या बहिणीचा,vulgar,severe,expletive
+175,English,pig,pig,greedy/dirty person,You are a pig,vulgar,severe,sexual
+176,English,jerk,jerk,rude/obnoxious person,You are a jerk,vulgar,moderate,insult
+177,English,rat,rat,traitor/snitch,Get lost you rat,vulgar,moderate,slur
+178,English,fuck,fuck,sexual expletive,Get lost you fuck,vulgar,moderate,slur
+179,Gujarati,લફંગો,lafango,rogue/street thug,સાળા લફંગો,vulgar,mild,slur
+180,Marathi,चिल्लर,chillar,small change/petty person,तुझा चिल्लर,vulgar,severe,sexual
+181,English,motherfucker,motherfucker,extreme vulgar insult,Stop being a motherfucker,vulgar,mild,insult
+182,Marathi,कुत्रा,kutraa,dog (insult),चल येथून कुत्रा,vulgar,mild,sexual
+183,Gujarati,ઠઠ,thath,pompous/arrogant fool,સાળા ઠઠ,vulgar,moderate,insult
+184,Hindi,कलमुंही,kalmuhi,dark-faced (female insult),ये कलमुंही क्या कर रहा है,vulgar,moderate,insult
+185,Gujarati,ગધ્ધો,gadhho,donkey/big idiot,અરે ગધ્ધો,vulgar,severe,sexual
+186,Gujarati,લફંગો,lafango,rogue/street thug,એકદમ લફંગો છો,vulgar,moderate,profanity
+187,Marathi,मूर्ख,murkh,fool/idiot,काय मूर्ख आहेस तू,vulgar,severe,profanity
+188,Marathi,उंदीर,undir,rat/sneaky person,एकदम उंदीर आहे,vulgar,mild,insult
+189,Hindi,मूर्ख,murkh,fool/idiot,जा यहाँ से मूर्ख,vulgar,severe,insult
+190,Gujarati,ભૂંડ,bhuund,pig (insult),તારો ભૂંડ,vulgar,moderate,sexual
+191,Hindi,बकवास,bakwaas,nonsense (mild vulgar),साला बकवास,vulgar,severe,insult
+192,Hindi,गुंडा,gunda,thug/gangster,बंद कर गुंडा,vulgar,mild,insult
+193,Hindi,मूर्ख,murkh,fool/idiot,एकदम मूर्ख है,vulgar,moderate,insult
+194,Marathi,अडाणी,adaani,uneducated/ignorant (derogatory),तू अडाणी आहेस,vulgar,mild,expletive
+195,Gujarati,રાંડ,raand,prostitute/widow insult,સાળા રાંડ,vulgar,mild,profanity
+196,Marathi,उचापती,uchaapti,troublemaker,हा उचापती काय करतोय,vulgar,mild,insult
+197,Hindi,हरामी,harami,bastard/scoundrel,एकदम हरामी है,vulgar,moderate,expletive
+198,Hindi,ढेंचू,dhenchu,idiot (slang),तू ढेंचू है,vulgar,severe,profanity
+199,Gujarati,ભ્રષ્ટાચારી,bhrashtachaari,corrupt individual,તારો ભ્રષ્ટાચારી,vulgar,mild,slur
+200,Hindi,चिनाल,chinal,promiscuous woman,बंद कर चिनाल,vulgar,mild,insult
+201,Gujarati,ઢોળ,dhol,lazy/useless,જા અહીંથી ઢોળ,vulgar,moderate,profanity
+202,Hindi,बदतमीज़,badtameez,ill-mannered/rude,साला बदतमीज़,vulgar,mild,expletive
+203,English,bullshit,bullshit,nonsense/lies,Such a bullshit,vulgar,moderate,expletive
+204,Gujarati,ભૂ,bhu,blockhead (regional),આ ભૂ શું કરે છે,vulgar,mild,expletive
+205,Hindi,धंधेवाली,dhandhewaali,prostitute,तू धंधेवाली है,vulgar,severe,expletive
+206,English,stupid,stupid,lacking intelligence,You stupid stupid,vulgar,severe,expletive
+207,Gujarati,ઠઠ,thath,pompous/arrogant fool,તારો ઠઠ,vulgar,moderate,slur
+208,English,jackass,jackass,stupid/rude person,Shut up you jackass,vulgar,mild,profanity
+209,Hindi,बदनसीब,badnasib,unlucky wretch,बंद कर बदनसीब,vulgar,moderate,profanity
+210,Gujarati,નાલાયક,naalaayak,worthless/useless,એકદમ નાલાયક છો,vulgar,severe,insult
+211,Marathi,पातकी,paatki,sinful/immoral,चल येथून पातकी,vulgar,severe,expletive
+212,Gujarati,ચોર,chor,thief,જા અહીંથી ચોર,vulgar,severe,slur
+213,Marathi,खड्यात जा,khadyaat ja,go to hell (lit: go in a pit),काय खड्यात जा आहेस तू,vulgar,severe,insult
+214,Hindi,लंड,land,male genitalia,ये लंड क्या कर रहा है,vulgar,moderate,expletive
+215,Hindi,मादरचोद,madarchod,mother abuser,बंद कर मादरचोद,vulgar,moderate,expletive
+216,Hindi,दुष्ट,dusht,wicked/evil,क्या दुष्ट हो तुम,vulgar,mild,insult
+217,Hindi,फुदी,phudi,female genitalia (regional),जा यहाँ से फुदी,vulgar,moderate,profanity
+218,Gujarati,ચળ,chal,cunning/sly person,તારો ચળ,vulgar,severe,slur
+219,Gujarati,હરામી,haraami,bastard/scoundrel,સાળા હરામી,vulgar,moderate,insult
+220,English,sisterfucker,sisterfucker,India-specific vulgar insult,Don't be a sisterfucker,vulgar,moderate,sexual
+221,Gujarati,બદમાશ,badmaash,criminal/ruffian,ચૂપ બદમાશ,vulgar,moderate,expletive
+222,English,cunt,cunt,female genitalia/insult,Shut up you cunt,vulgar,severe,expletive
+223,Hindi,ढेंचू,dhenchu,idiot (slang),क्या ढेंचू हो तुम,vulgar,moderate,insult
+224,Gujarati,ડફોળ,dafol,idiot/blockhead,સાળા ડફોળ,vulgar,mild,expletive
+225,Marathi,वेडा,veda,crazy/mad,तू वेडा आहेस,vulgar,severe,expletive
+226,Hindi,गधा,gadha,donkey/idiot,एकदम गधा है,vulgar,mild,insult
+227,Marathi,दुष्ट,dusht,wicked/evil,तू दुष्ट आहेस,vulgar,moderate,expletive
+228,Gujarati,બેશરમ,besharam,shameless,મોટો બેશરમ છો,vulgar,severe,insult
+229,Marathi,साल्या,saalya,brother-in-law (insult),चल येथून साल्या,vulgar,moderate,profanity
+230,English,freak,freak,abnormal/strange person,Don't be a freak,vulgar,mild,slur
+231,Hindi,चूतिया,chutiya,idiot/vulgar insult,क्या चूतिया हो तुम,vulgar,moderate,sexual
+232,English,trash,trash,worthless/rubbish person,You are a trash,vulgar,mild,expletive
+233,Hindi,गुंडा,gunda,thug/gangster,जा यहाँ से गुंडा,vulgar,mild,slur
+234,Gujarati,લફંગો,lafango,rogue/street thug,તારો લફંગો,vulgar,mild,expletive
+235,English,trash,trash,worthless/rubbish person,Shut up you trash,vulgar,moderate,slur
+236,Hindi,अवारा,awaara,vagrant/lowlife,ये अवारा क्या कर रहा है,vulgar,mild,sexual
+237,English,slut,slut,promiscuous female insult,Total slut you are,vulgar,mild,insult
+238,English,motherfucking,motherfucking,intensifier expletive,Stop being a motherfucking,vulgar,severe,insult
+239,Gujarati,ઠગ,thag,swindler/fraudster,અરે ઠગ,vulgar,moderate,slur
+240,English,moron,moron,extreme fool,You are a moron,vulgar,severe,insult
+241,English,creep,creep,unsettling/disgusting person,Get lost you creep,vulgar,severe,profanity
+242,English,screw you,screw you,rude dismissal,Total screw you you are,vulgar,moderate,insult
+243,English,idiot,idiot,fool/stupid person,What a idiot,vulgar,severe,insult
+244,Hindi,शैतान,shaitan,devil/evil,अरे शैतान,vulgar,severe,slur
+245,Gujarati,કમીનો,kameeno,scoundrel/vile person,સાળા કમીનો,vulgar,mild,sexual
+246,English,fucking,fucking,intensifier expletive,Stop being a fucking,vulgar,moderate,profanity
+247,English,bloody hell,bloody hell,British expletive used in India,Get lost you bloody hell,vulgar,mild,expletive
+248,Gujarati,કૂતરો,kuutro,dog (insult),આ કૂતરો શું કરે છે,vulgar,severe,slur
+249,Gujarati,ઢ,dha,dunce/fool,તારો ઢ,vulgar,severe,insult
+250,Marathi,साल्या,saalya,brother-in-law (insult),तुझा साल्या,vulgar,severe,slur
+251,Gujarati,ઊંટ,uunt,camel/stubborn idiot,એકદમ ઊંટ છો,vulgar,moderate,insult
+252,Marathi,बेशरम,besharam,shameless,एकदम बेशरम आहे,vulgar,mild,sexual
+253,Hindi,बेशरम,besharam,shameless,बड़ा बेशरम है तू,vulgar,severe,insult
+254,English,son of a bitch,son of a bitch,insult targeting mother,You absolute son of a bitch,vulgar,moderate,slur
+255,Hindi,चिनाल,chinal,promiscuous woman,ये चिनाल क्या कर रहा है,vulgar,severe,sexual
+256,Gujarati,ફૂદી,phudi,female genitalia,જા અહીંથી ફૂદી,vulgar,moderate,insult
+257,Gujarati,કમીનો,kameeno,scoundrel/vile person,તું કમીનો છો,vulgar,moderate,expletive
+258,Gujarati,ઘટીયો,ghatiyo,cheap/low quality,મોટો ઘટીયો છો,vulgar,mild,sexual
+259,Gujarati,સડેલો,sadelo,rotten/corrupt person,ચૂપ સડેલો,vulgar,severe,slur
+260,Marathi,लवडा,lavdaa,male genitalia,काय लवडा आहेस तू,vulgar,mild,insult
+261,Hindi,पापी,paapi,sinner,बड़ा पापी है तू,vulgar,moderate,insult
+262,Marathi,कमी नालायक,kami naalaayak,low/worthless person,गप रे कमी नालायक,vulgar,mild,sexual
+263,Hindi,बकवास,bakwaas,nonsense (mild vulgar),तेरी बकवास,vulgar,moderate,profanity
+264,English,rascal,rascal,mischievous/dishonest person,Shut up you rascal,vulgar,severe,sexual
+265,Marathi,पातकी,paatki,sinful/immoral,हा पातकी काय करतोय,vulgar,moderate,insult
+266,Gujarati,ઉઠમણું,uthamanun,one who runs away,જા અહીંથી ઉઠમણું,vulgar,mild,sexual
+267,English,pig,pig,greedy/dirty person,You absolute pig,vulgar,moderate,insult
+268,English,bastardo,bastardo,anglicized bastard,Total bastardo you are,vulgar,moderate,expletive
+269,Gujarati,ઢોંગી,dhongi,hypocrite/fake,તું ઢોંગી છો,vulgar,moderate,sexual
+270,Marathi,माकड,maakad,monkey/idiot,हा माकड काय करतोय,vulgar,moderate,expletive
+271,Hindi,सूअर,suar,pig (used as insult),बड़ा सूअर है तू,vulgar,severe,profanity
+272,English,imbecile,imbecile,very stupid person,You absolute imbecile,vulgar,moderate,insult
+273,English,shit,shit,feces/expletive,Shut up you shit,vulgar,mild,expletive
+274,Hindi,मुंहझौंसी,munhjhonsi,burnt-face insult,तू मुंहझौंसी है,vulgar,moderate,profanity
+275,English,asshole,asshole,anus/vulgar insult,Don't be a asshole,vulgar,mild,profanity
+276,Gujarati,ઠગ,thag,swindler/fraudster,જા અહીંથી ઠગ,vulgar,severe,insult
+277,English,imbecile,imbecile,very stupid person,Don't be a imbecile,vulgar,severe,sexual
+278,Gujarati,ઉઠમણું,uthamanun,one who runs away,આ ઉઠમણું શું કરે છે,vulgar,severe,slur
+279,Hindi,गदहा,gadha,stupid/donkey,जा यहाँ से गदहा,vulgar,mild,insult
+280,Hindi,निकम्मा,nikamma,useless/worthless,ये निकम्मा क्या कर रहा है,vulgar,mild,profanity
+281,Hindi,रंडी,randi,prostitute/female insult,ये रंडी क्या कर रहा है,vulgar,moderate,profanity
+282,Marathi,शेण,shen,animal dung,गप रे शेण,vulgar,moderate,profanity
+283,Gujarati,સડેલો,sadelo,rotten/corrupt person,જા અહીંથી સડેલો,vulgar,moderate,expletive
+284,English,freak,freak,abnormal/strange person,Such a freak,vulgar,mild,sexual
+285,Hindi,रंडी,randi,prostitute/female insult,तेरी रंडी,vulgar,severe,profanity
+286,Gujarati,ચોર,chor,thief,તારો ચોર,vulgar,mild,profanity
+287,Hindi,बकवास,bakwaas,nonsense (mild vulgar),तू बकवास है,vulgar,severe,slur
+288,Gujarati,ખલ,khal,villain,તું ખલ છો,vulgar,severe,profanity
+289,Hindi,हरामी,harami,bastard/scoundrel,बंद कर हरामी,vulgar,mild,sexual
+290,Hindi,हरामज़ादा,haramzada,illegitimate/bastard,ये हरामज़ादा क्या कर रहा है,vulgar,mild,expletive
+291,Gujarati,રાંડ,raand,prostitute/widow insult,તું રાંડ છો,vulgar,severe,profanity
+292,Hindi,फ़ालतू,faltu,worthless/useless,एकदम फ़ालतू है,vulgar,mild,sexual
+293,Marathi,कमी नालायक,kami naalaayak,low/worthless person,साल्या कमी नालायक,vulgar,severe,insult
+294,Hindi,बदनसीब,badnasib,unlucky wretch,साला बदनसीब,vulgar,severe,insult
+295,Marathi,बहिणीचा,bahineecha,sister abuser,हा बहिणीचा काय करतोय,vulgar,severe,insult
+296,Marathi,उंदीर,undir,rat/sneaky person,गप रे उंदीर,vulgar,moderate,profanity
+297,Marathi,कुत्र्या,kutrya,son of a dog,तू कुत्र्या आहेस,vulgar,moderate,expletive
+298,Marathi,लुच्चा,luchcha,rogue/cunning scoundrel,तुझा लुच्चा,vulgar,moderate,insult
+299,Hindi,पापी,paapi,sinner,तू पापी है,vulgar,moderate,slur
+300,Gujarati,ઢ,dha,dunce/fool,એકદમ ઢ છો,vulgar,moderate,expletive
+301,Marathi,मेल्या,melya,dead one (curse),मोठा मेल्या आहे,vulgar,severe,profanity
+302,English,shit,shit,feces/expletive,Stop being a shit,vulgar,severe,sexual
+303,English,trash,trash,worthless/rubbish person,Don't be a trash,vulgar,moderate,slur
+304,Gujarati,દારૂડો,daaRudo,drunkard,એકદમ દારૂડો છો,vulgar,moderate,insult
+305,English,stupid,stupid,lacking intelligence,You absolute stupid,vulgar,mild,insult
+306,Hindi,अवारा,awaara,vagrant/lowlife,साला अवारा,vulgar,mild,expletive
+307,Marathi,घोटाळेबाज,ghotaalebaz,scammer/fraudster,तू घोटाळेबाज आहेस,vulgar,mild,expletive
+308,English,shithead,shithead,stupid vulgar person,Shut up you shithead,vulgar,moderate,expletive
+309,Marathi,फुदी,phudee,female genitalia,अरे फुदी,vulgar,mild,profanity
+310,Marathi,कमी नालायक,kami naalaayak,low/worthless person,तू कमी नालायक आहेस,vulgar,moderate,sexual
+311,Hindi,रण्डीबाज़,randibaz,womanizer/vulgar,बड़ा रण्डीबाज़ है तू,vulgar,moderate,slur
+312,English,creep,creep,unsettling/disgusting person,Such a creep,vulgar,severe,slur
+313,English,hell,hell,mild expletive,Shut up you hell,vulgar,moderate,profanity
+314,English,rat,rat,traitor/snitch,Stop being a rat,vulgar,moderate,profanity
+315,Marathi,उचापती,uchaapti,troublemaker,अरे उचापती,vulgar,severe,sexual
+316,Gujarati,નાલાયક,naalaayak,worthless/useless,ચૂપ નાલાયક,vulgar,mild,expletive
+317,Hindi,बदनसीब,badnasib,unlucky wretch,तेरी बदनसीब,vulgar,mild,sexual
+318,Gujarati,ડફોળ,dafol,idiot/blockhead,તું ડફોળ છો,vulgar,moderate,sexual
+319,Marathi,घाणेरडा,ghanerda,dirty/filthy person,साल्या घाणेरडा,vulgar,severe,sexual
+320,Hindi,रण्डीबाज़,randibaz,womanizer/vulgar,बंद कर रण्डीबाज़,vulgar,severe,expletive
+321,Marathi,ओबडधोबड,obaddhobad,clumsy/uncouth,चल येथून ओबडधोबड,vulgar,moderate,slur
+322,English,damn,damn,mild expletive,You absolute damn,vulgar,severe,sexual
+323,English,screw you,screw you,rude dismissal,You absolute screw you,vulgar,mild,sexual
+324,Hindi,फ़ालतू,faltu,worthless/useless,बंद कर फ़ालतू,vulgar,moderate,slur
+325,Gujarati,બેશરમ,besharam,shameless,આ બેશરમ શું કરે છે,vulgar,mild,sexual
+326,Hindi,बहनचोद,bahanchod,sister abuser,बड़ा बहनचोद है तू,vulgar,moderate,sexual
+327,English,dumbass,dumbass,stupid person,Stop being a dumbass,vulgar,moderate,slur
+328,Marathi,गांड,gaand,buttocks/anus,चल येथून गांड,vulgar,mild,slur
+329,Hindi,फ़ालतू,faltu,worthless/useless,जा यहाँ से फ़ालतू,vulgar,moderate,insult
+330,English,pervert,pervert,sexually deviant person,Shut up you pervert,vulgar,severe,expletive
+331,Gujarati,ભૂંડ,bhuund,pig (insult),ચૂપ ભૂંડ,vulgar,moderate,profanity
+332,Gujarati,ઢોળ,dhol,lazy/useless,ચૂપ ઢોળ,vulgar,mild,slur
+333,Hindi,चूत,chut,female genitalia,क्या चूत हो तुम,vulgar,mild,profanity
+334,Hindi,झाटू,jhaatu,pubic hair (insult),साला झाटू,vulgar,mild,profanity
+335,Marathi,माकड,maakad,monkey/idiot,तुझा माकड,vulgar,severe,sexual
+336,Gujarati,ફૂદી,phudi,female genitalia,સાળા ફૂદી,vulgar,mild,profanity
+337,Marathi,माकड,maakad,monkey/idiot,मोठा माकड आहे,vulgar,severe,sexual
+338,English,scoundrel,scoundrel,dishonest/unscrupulous person,Don't be a scoundrel,vulgar,moderate,profanity
+339,Marathi,गाढव,gaadav,donkey/idiot,मोठा गाढव आहे,vulgar,severe,insult
+340,Marathi,भडव्या,bhadavya,pimp (male insult),तू भडव्या आहेस,vulgar,severe,slur
+341,Marathi,खड्यात जा,khadyaat ja,go to hell (lit: go in a pit),अरे खड्यात जा,vulgar,severe,sexual
+342,English,shit,shit,feces/expletive,You stupid shit,vulgar,severe,slur
+343,Hindi,शैतान,shaitan,devil/evil,एकदम शैतान है,vulgar,moderate,slur
+344,Marathi,डुकर,dukar,pig (insult),तुझा डुकर,vulgar,moderate,slur
+345,Marathi,आंधळा,aandhla,blind (used as insult),मोठा आंधळा आहे,vulgar,severe,expletive
+346,English,fuck,fuck,sexual expletive,You absolute fuck,vulgar,severe,profanity
+347,Gujarati,ભ્રષ્ટ,bhrasht,wicked/evil,સાળા ભ્રષ્ટ,vulgar,moderate,insult
+348,Gujarati,ઢોળ,dhol,lazy/useless,સાળા ઢોળ,vulgar,mild,profanity
+349,Marathi,उंदीर,undir,rat/sneaky person,मोठा उंदीर आहे,vulgar,moderate,slur
+350,Hindi,कमीना,kameena,scoundrel/vile person,अरे कमीना,vulgar,severe,expletive
+351,Marathi,बहिणीचा,bahineecha,sister abuser,गप रे बहिणीचा,vulgar,moderate,insult
+352,Hindi,अधर्मी,adharmee,immoral/sinner,एकदम अधर्मी है,vulgar,severe,insult
+353,Hindi,घटिया,ghatiya,cheap/low quality,साला घटिया,vulgar,mild,sexual
+354,Gujarati,સાળો,saalo,brother-in-law (insult),ચૂપ સાળો,vulgar,moderate,slur
+355,English,imbecile,imbecile,very stupid person,Such a imbecile,vulgar,severe,sexual
+356,English,motherfucker,motherfucker,extreme vulgar insult,Don't be a motherfucker,vulgar,mild,sexual
+357,Hindi,टट्टी,tatti,feces,ये टट्टी क्या कर रहा है,vulgar,severe,expletive
+358,Marathi,कुत्र्या,kutrya,son of a dog,अरे कुत्र्या,vulgar,moderate,slur
+359,Hindi,कलमुंही,kalmuhi,dark-faced (female insult),क्या कलमुंही हो तुम,vulgar,severe,profanity
+360,Gujarati,લૌડો,laudo,male genitalia,અરે લૌડો,vulgar,mild,expletive
+361,Hindi,ढेंचू,dhenchu,idiot (slang),एकदम ढेंचू है,vulgar,severe,profanity
+362,Marathi,हरामी,haraami,bastard/scoundrel,मोठा हरामी आहे,vulgar,severe,slur
+363,Marathi,नालायक,naalaayak,worthless/useless,गप रे नालायक,vulgar,mild,sexual
+364,English,fucking,fucking,intensifier expletive,Get lost you fucking,vulgar,severe,expletive
+365,Marathi,बेईमान,beimaan,dishonest,अरे बेईमान,vulgar,moderate,slur
+366,Hindi,मादरचोद,madarchod,mother abuser,ये मादरचोद क्या कर रहा है,vulgar,moderate,slur
+367,Hindi,हरामज़ादा,haramzada,illegitimate/bastard,अरे हरामज़ादा,vulgar,mild,sexual
+368,Marathi,गांड,gaand,buttocks/anus,तू गांड आहेस,vulgar,moderate,sexual
+369,Gujarati,ઠઠ,thath,pompous/arrogant fool,મોટો ઠઠ છો,vulgar,severe,slur
+370,Marathi,बेशरम,besharam,shameless,चल येथून बेशरम,vulgar,mild,sexual
+371,Marathi,भोसडीच्या,bhosadichya,vulgar insult,अरे भोसडीच्या,vulgar,severe,expletive
+372,Hindi,नालायक,naalaayak,worthless/incompetent,तेरी नालायक,vulgar,severe,profanity
+373,Gujarati,ઉઠાઈ,uthai,petty thief,તું ઉઠાઈ છો,vulgar,moderate,slur
+374,Hindi,लौड़ा,lauda,male genitalia,तेरी लौड़ा,vulgar,severe,profanity
+375,English,pussy,pussy,female genitalia/coward,Shut up you pussy,vulgar,moderate,slur
+376,Marathi,नालायक,naalaayak,worthless/useless,मोठा नालायक आहे,vulgar,moderate,slur
+377,Marathi,लवडा,lavdaa,male genitalia,तू लवडा आहेस,vulgar,severe,insult
+378,English,cock,cock,male genitalia,You are a cock,vulgar,moderate,slur
+379,Hindi,चूतिया,chutiya,idiot/vulgar insult,बड़ा चूतिया है तू,vulgar,moderate,profanity
+380,Marathi,टवाळ,tavaal,mischief-maker/rogue,तू टवाळ आहेस,vulgar,severe,expletive
+381,Gujarati,ખલ,khal,villain,એકદમ ખલ છો,vulgar,moderate,insult
+382,English,go to hell,go to hell,rude dismissal,Get lost you go to hell,vulgar,moderate,insult
+383,Marathi,बेईमान,beimaan,dishonest,मोठा बेईमान आहे,vulgar,moderate,profanity
+384,Marathi,फुदी,phudee,female genitalia,काय फुदी आहेस तू,vulgar,severe,sexual
+385,Gujarati,ભ્રષ્ટ,bhrasht,corrupt/depraved,તારો ભ્રષ્ટ,vulgar,severe,expletive
+386,Gujarati,ઉઠાઈ ગીર,uthai gir,pickpocket/lowlife,આ ઉઠાઈ ગીર શું કરે છે,vulgar,moderate,slur
+387,Hindi,फ़ालतू,faltu,worthless/useless,तेरी फ़ालतू,vulgar,mild,expletive
+388,English,stupid,stupid,lacking intelligence,What a stupid,vulgar,moderate,insult
+389,Gujarati,ઊઠ,uuth,get up/worthless person,મોટો ઊઠ છો,vulgar,moderate,slur
+390,Marathi,माकड,maakad,monkey/idiot,काय माकड आहेस तू,vulgar,moderate,expletive
+391,Hindi,मुंहझौंसी,munhjhonsi,burnt-face insult,अरे मुंहझौंसी,vulgar,mild,profanity
+392,Hindi,पापी,paapi,sinner,ये पापी क्या कर रहा है,vulgar,mild,slur
+393,English,scoundrel,scoundrel,dishonest/unscrupulous person,You stupid scoundrel,vulgar,moderate,profanity
+394,Marathi,बेईमान,beimaan,dishonest,चल येथून बेईमान,vulgar,moderate,profanity
+395,Marathi,रस्त्यावरचा,rastaavarchaa,street person (derogatory),गप रे रस्त्यावरचा,vulgar,severe,sexual
+396,English,bloody hell,bloody hell,British expletive used in India,Don't be a bloody hell,vulgar,moderate,sexual
+397,Gujarati,લફંગો,lafango,rogue/street thug,ચૂપ લફંગો,vulgar,moderate,slur
+398,Marathi,चोर,chor,thief,गप रे चोर,vulgar,mild,slur
+399,Gujarati,ઘટીયો,ghatiyo,cheap/low quality,તારો ઘટીયો,vulgar,moderate,sexual
+400,Marathi,पाजी,paaji,scoundrel,साल्या पाजी,vulgar,moderate,sexual
+401,English,dumbass,dumbass,stupid person,Shut up you dumbass,vulgar,moderate,profanity
+402,Hindi,उल्लू,ullu,owl/idiot,बंद कर उल्लू,vulgar,moderate,insult
+403,Gujarati,ભૂંડ,bhuund,pig (insult),શું ભૂંડ છો,vulgar,severe,insult
+404,Hindi,बेशरम,besharam,shameless,साला बेशरम,vulgar,mild,profanity
+405,Marathi,बेशरम,besharam,shameless,तुझा बेशरम,vulgar,moderate,slur
+406,English,moron,moron,extreme fool,Shut up you moron,vulgar,mild,expletive
+407,English,jerk,jerk,rude/obnoxious person,Stop being a jerk,vulgar,severe,insult
+408,Marathi,टवाळ,tavaal,mischief-maker/rogue,तुझा टवाळ,vulgar,moderate,expletive
+409,English,bullshit,bullshit,nonsense/lies,What a bullshit,vulgar,mild,insult
+410,Gujarati,કૂતરો,kuutro,dog (insult),ચૂપ કૂતરો,vulgar,moderate,expletive
+411,Gujarati,ભોસડો,bhosdo,vulgar insult,તું ભોસડો છો,vulgar,severe,sexual
+412,Marathi,चिल्लर,chillar,small change/petty person,साल्या चिल्लर,vulgar,mild,insult
+413,English,bloody,bloody,British vulgar intensifier,Get lost you bloody,vulgar,moderate,insult
+414,Marathi,सुटलेला,sutlela,escaped (derogatory),एकदम सुटलेला आहे,vulgar,severe,profanity
+415,Gujarati,ડ્રગ,drug,drug addict,તું ડ્રગ છો,vulgar,moderate,sexual
+416,English,whore,whore,prostitute/female insult,Stop being a whore,vulgar,moderate,slur
+417,Marathi,हरामखोर,haaramkhor,bastard/scoundrel,एकदम हरामखोर आहे,vulgar,mild,profanity
+418,Gujarati,કમીનો,kameeno,scoundrel/vile person,આ કમીનો શું કરે છે,vulgar,moderate,profanity
+419,English,jackass,jackass,stupid/rude person,Such a jackass,vulgar,moderate,profanity
+420,Hindi,रद्दी,raddi,trash/garbage,बड़ा रद्दी है तू,vulgar,severe,slur
+421,Hindi,मूत,moot,urine,तू मूत है,vulgar,severe,expletive
+422,English,motherfucking,motherfucking,intensifier expletive,Don't be a motherfucking,vulgar,mild,profanity
+423,Gujarati,ઘેટો,gheto,sheep/follower insult,તારો ઘેટો,vulgar,severe,sexual
+424,Gujarati,ડફોળ,dafol,idiot/blockhead,શું ડફોળ છો,vulgar,mild,sexual
+425,Hindi,बेशरम,besharam,shameless,क्या बेशरम हो तुम,vulgar,moderate,insult
+426,Gujarati,નાલાયક,naalaayak,worthless/useless,મોટો નાલાયક છો,vulgar,mild,insult
+427,Hindi,हरामी,harami,bastard/scoundrel,ये हरामी क्या कर रहा है,vulgar,mild,insult
+428,Marathi,खुनशी,khunshi,malicious/vindictive,एकदम खुनशी आहे,vulgar,severe,slur
+429,Hindi,भड़वा,bhadwa,pimp/male insult,बंद कर भड़वा,vulgar,severe,slur
+430,Gujarati,ગાંડ,gaand,buttocks/anus,જા અહીંથી ગાંડ,vulgar,mild,slur
+431,Marathi,ओबडधोबड,obaddhobad,clumsy/uncouth,अरे ओबडधोबड,vulgar,moderate,expletive
+432,English,stupid,stupid,lacking intelligence,Stop being a stupid,vulgar,severe,profanity
+433,Gujarati,ભૂંડ,bhuund,pig (insult),તું ભૂંડ છો,vulgar,mild,sexual
+434,Marathi,बदमाश,badmaash,criminal/ruffian,काय बदमाश आहेस तू,vulgar,moderate,expletive
+435,Hindi,निकम्मा,nikamma,useless/worthless,साला निकम्मा,vulgar,severe,expletive
+436,Gujarati,ઘટીયો,ghatiyo,cheap/low quality,સાળા ઘટીયો,vulgar,severe,sexual
+437,Hindi,उल्लू,ullu,owl/idiot,तू उल्लू है,vulgar,moderate,profanity
+438,English,bastard,bastard,illegitimate/vulgar insult,Stop being a bastard,vulgar,severe,slur
+439,Hindi,कमीना,kameena,scoundrel/vile person,तू कमीना है,vulgar,severe,profanity
+440,Hindi,कलमुंही,kalmuhi,dark-faced (female insult),बड़ा कलमुंही है तू,vulgar,moderate,expletive
+441,Hindi,साला,saala,brother-in-law (used as insult),एकदम साला है,vulgar,mild,insult
+442,Marathi,पाजी,paaji,scoundrel,तू पाजी आहेस,vulgar,severe,sexual
+443,Marathi,झवाड्या,zhavaadya,someone who has sex (male insult),काय झवाड्या आहेस तू,vulgar,moderate,profanity
+444,Hindi,धंधेवाली,dhandhewaali,prostitute,बड़ा धंधेवाली है तू,vulgar,severe,insult
+445,Marathi,गांड,gaand,buttocks/anus,हा गांड काय करतोय,vulgar,mild,sexual
+446,Hindi,बेवकूफ,bewakoof,stupid/fool,ये बेवकूफ क्या कर रहा है,vulgar,severe,slur
+447,Gujarati,ઠોઠ,thoth,dull/blockhead,મોટો ઠોઠ છો,vulgar,severe,profanity
+448,English,cock,cock,male genitalia,What a cock,vulgar,moderate,insult
+449,Marathi,शेण,shen,animal dung,साल्या शेण,vulgar,mild,sexual
+450,English,dick,dick,male genitalia,Shut up you dick,vulgar,mild,slur
+451,Gujarati,નાલાયક,naalaayak,worthless/useless,અરે નાલાયક,vulgar,mild,slur
+452,Gujarati,દારૂડો,daaRudo,drunkard,શું દારૂડો છો,vulgar,mild,expletive
+453,Hindi,भोसड़ीके,bhosadike,vulgar insult,तू भोसड़ीके है,vulgar,moderate,insult
+454,Marathi,आंधळा,aandhla,blind (used as insult),हा आंधळा काय करतोय,vulgar,mild,slur
+455,Marathi,आंधळा,aandhla,blind (used as insult),गप रे आंधळा,vulgar,severe,sexual
+456,Marathi,आईघाल्या,aaighaalya,mother abuser,चल येथून आईघाल्या,vulgar,moderate,expletive
+457,Hindi,टट्टी,tatti,feces,एकदम टट्टी है,vulgar,moderate,insult
+458,Hindi,पापी,paapi,sinner,क्या पापी हो तुम,vulgar,moderate,sexual
+459,Hindi,मादरचोद,madarchod,mother abuser,क्या मादरचोद हो तुम,vulgar,severe,sexual
+460,Marathi,मूर्ख,murkh,fool/idiot,साल्या मूर्ख,vulgar,mild,insult
+461,English,scoundrel,scoundrel,dishonest/unscrupulous person,Such a scoundrel,vulgar,mild,sexual
+462,Marathi,भोसडीच्या,bhosadichya,vulgar insult,एकदम भोसडीच्या आहे,vulgar,severe,sexual
+463,Hindi,कलमुंही,kalmuhi,dark-faced (female insult),जा यहाँ से कलमुंही,vulgar,severe,sexual
+464,English,bastard,bastard,illegitimate/vulgar insult,You are a bastard,vulgar,moderate,insult
+465,Marathi,गांड,gaand,buttocks/anus,एकदम गांड आहे,vulgar,mild,expletive
+466,Gujarati,સાળો,saalo,brother-in-law (insult),એકદમ સાળો છો,vulgar,severe,insult
+467,Gujarati,ચોર,chor,thief,આ ચોર શું કરે છે,vulgar,severe,insult
+468,English,crap,crap,feces/rubbish (mild),What a crap,vulgar,mild,sexual
+469,Gujarati,ભ્રમ,bhram,delusional person,તારો ભ્રમ,vulgar,severe,insult
+470,English,bastardo,bastardo,anglicized bastard,You are a bastardo,vulgar,mild,profanity
+471,English,loser,loser,failure/worthless person,What a loser,vulgar,moderate,slur
+472,Hindi,गुंडा,gunda,thug/gangster,एकदम गुंडा है,vulgar,moderate,insult
+473,Gujarati,ભ્રમ,bhram,delusional person,જા અહીંથી ભ્રમ,vulgar,severe,expletive
+474,Marathi,कुत्रा,kutraa,dog (insult),एकदम कुत्रा आहे,vulgar,mild,expletive
+475,Marathi,वेडा,veda,crazy/mad,हा वेडा काय करतोय,vulgar,severe,profanity
+476,English,rat,rat,traitor/snitch,You are a rat,vulgar,mild,expletive
+477,English,bloody,bloody,British vulgar intensifier,You are a bloody,vulgar,severe,expletive
+478,Gujarati,ઘેટ,ghet,sheep/mindless follower,શું ઘેટ છો,vulgar,severe,slur
+479,Gujarati,ગધેડો,gadhedo,donkey/idiot,તું ગધેડો છો,vulgar,severe,profanity
+480,English,shithead,shithead,stupid vulgar person,You absolute shithead,vulgar,severe,insult
+481,English,cunt,cunt,female genitalia/insult,Don't be a cunt,vulgar,mild,sexual
+482,Gujarati,ખામ,khaam,raw/immature idiot,શું ખામ છો,vulgar,mild,insult
+483,Gujarati,ભડવો,bhadvo,pimp (male insult),એકદમ ભડવો છો,vulgar,severe,slur
+484,Hindi,अधर्मी,adharmee,immoral/sinner,ये अधर्मी क्या कर रहा है,vulgar,mild,sexual
+485,English,idiot,idiot,fool/stupid person,Get lost you idiot,vulgar,moderate,expletive
+486,Gujarati,ભ્રષ્ટાચારી,bhrashtachaari,corrupt individual,આ ભ્રષ્ટાચારી શું કરે છે,vulgar,severe,insult
+487,Gujarati,ડ્રગ,drug,drug addict,જા અહીંથી ડ્રગ,vulgar,severe,profanity
+488,Gujarati,ઢોળ,dhol,lazy/useless,શું ઢોળ છો,vulgar,moderate,slur
+489,Hindi,हरामी,harami,bastard/scoundrel,बड़ा हरामी है तू,vulgar,severe,slur
+490,English,prick,prick,male genitalia/unpleasant person,What a prick,vulgar,severe,insult
+491,Marathi,हलकट,halkat,lowlife/scoundrel,साल्या हलकट,vulgar,moderate,profanity
+492,Hindi,अधर्मी,adharmee,immoral/sinner,बड़ा अधर्मी है तू,vulgar,mild,slur
+493,Gujarati,ભોસડો,bhosdo,vulgar insult,સાળા ભોસડો,vulgar,moderate,slur
+494,Gujarati,ઊઠ,uuth,good-for-nothing,ચૂપ ઊઠ,vulgar,moderate,insult
+495,Gujarati,ઠઠ,thath,pompous/arrogant fool,ચૂપ ઠઠ,vulgar,moderate,sexual
+496,English,dick,dick,male genitalia,Don't be a dick,vulgar,severe,profanity
+497,Marathi,वेडा,veda,crazy/mad,तुझा वेडा,vulgar,severe,profanity
+498,English,prick,prick,male genitalia/unpleasant person,Don't be a prick,vulgar,moderate,expletive
+499,Marathi,साल्या,saalya,brother-in-law (insult),काय साल्या आहेस तू,vulgar,moderate,profanity
+500,Gujarati,ગૂ,gu,feces/excrement,તું ગૂ છો,vulgar,severe,sexual
+501,Hindi,फुदी,phudi,female genitalia (regional),साला फुदी,vulgar,mild,slur
+502,English,moron,moron,extreme fool,What a moron,vulgar,mild,insult
+503,Marathi,फुदी,phudee,female genitalia,चल येथून फुदी,vulgar,severe,expletive
+504,Marathi,उचापती,uchaapti,troublemaker,गप रे उचापती,vulgar,mild,profanity
+505,Gujarati,ગૂ,gu,feces/excrement,મોટો ગૂ છો,vulgar,moderate,insult
+506,Gujarati,ઉઠમણું,uthamanun,one who runs away,સાળા ઉઠમણું,vulgar,moderate,sexual
+507,Hindi,मादरचोद,madarchod,mother abuser,जा यहाँ से मादरचोद,vulgar,moderate,expletive
+508,Gujarati,ભટક્તો,bhatakto,wanderer/vagrant,જા અહીંથી ભટક્તો,vulgar,severe,profanity
+509,Gujarati,ઉઠાઈ ગીર,uthai gir,pickpocket/lowlife,તું ઉઠાઈ ગીર છો,vulgar,moderate,sexual
+510,English,loser,loser,failure/worthless person,Total loser you are,vulgar,mild,sexual
+511,English,jerk,jerk,rude/obnoxious person,Total jerk you are,vulgar,severe,insult
+512,Marathi,बेईमान,beimaan,dishonest,हा बेईमान काय करतोय,vulgar,moderate,sexual
+513,Marathi,टवाळ,tavaal,mischief-maker/rogue,चल येथून टवाळ,vulgar,moderate,insult
+514,English,turd,turd,feces/contemptible person,You absolute turd,vulgar,severe,expletive
+515,English,imbecile,imbecile,very stupid person,You are a imbecile,vulgar,severe,insult
+516,Marathi,पाजी,paaji,scoundrel,हा पाजी काय करतोय,vulgar,severe,profanity
+517,Marathi,डोंबल,dombal,navel (used as insult),अरे डोंबल,vulgar,mild,insult
+518,English,rat,rat,traitor/snitch,You stupid rat,vulgar,severe,expletive
+519,Gujarati,ગૂ,gu,feces/excrement,એકદમ ગૂ છો,vulgar,mild,profanity
+520,Marathi,रांड,raand,prostitute/widow insult,मोठा रांड आहे,vulgar,moderate,sexual
+521,Gujarati,ભૂ,bhu,blockhead (regional),જા અહીંથી ભૂ,vulgar,mild,sexual
+522,Hindi,फुदी,phudi,female genitalia (regional),अरे फुदी,vulgar,mild,profanity
+523,Hindi,हरामज़ादा,haramzada,illegitimate/bastard,साला हरामज़ादा,vulgar,mild,profanity
+524,Gujarati,લૌડો,laudo,male genitalia,ચૂપ લૌડો,vulgar,severe,expletive
+525,Hindi,निकम्मा,nikamma,useless/worthless,तेरी निकम्मा,vulgar,moderate,profanity
+526,English,cock,cock,male genitalia,Stop being a cock,vulgar,mild,expletive
+527,Gujarati,ચોર,chor,thief,તું ચોર છો,vulgar,mild,slur
+528,English,bloody hell,bloody hell,British expletive used in India,Shut up you bloody hell,vulgar,mild,sexual
+529,Hindi,लौड़ा,lauda,male genitalia,साला लौड़ा,vulgar,severe,insult
+530,Gujarati,ઠગ,thag,swindler/fraudster,તારો ઠગ,vulgar,moderate,expletive
+531,Hindi,गदहा,gadha,stupid/donkey,साला गदहा,vulgar,moderate,profanity
+532,Hindi,दल्ला,dalla,pimp,जा यहाँ से दल्ला,vulgar,moderate,profanity
+533,Hindi,मुंहझौंसी,munhjhonsi,burnt-face insult,क्या मुंहझौंसी हो तुम,vulgar,severe,expletive
+534,English,shithead,shithead,stupid vulgar person,Get lost you shithead,vulgar,mild,insult
+535,English,wanker,wanker,masturbator/idiot (British usage),Get lost you wanker,vulgar,moderate,profanity
+536,English,fucker,fucker,general vulgar insult,Such a fucker,vulgar,moderate,profanity
+537,Hindi,भड़वा,bhadwa,pimp/male insult,तेरी भड़वा,vulgar,severe,expletive
+538,Gujarati,ગુંડો,gundo,thug/gangster,મોટો ગુંડો છો,vulgar,mild,profanity
+539,Marathi,चोर,chor,thief,हा चोर काय करतोय,vulgar,moderate,slur
+540,Marathi,टोणगा,tonga,stupid/blockhead,काय टोणगा आहेस तू,vulgar,mild,sexual
+541,Marathi,भडव्या,bhadavya,pimp (male insult),हा भडव्या काय करतोय,vulgar,severe,sexual
+542,Gujarati,હરામી,haraami,bastard/scoundrel,તું હરામી છો,vulgar,mild,sexual
+543,Hindi,साला,saala,brother-in-law (used as insult),तेरी साला,vulgar,moderate,profanity
+544,English,pig,pig,greedy/dirty person,Get lost you pig,vulgar,mild,sexual
+545,English,douchebag,douchebag,obnoxious person,You stupid douchebag,vulgar,moderate,slur
+546,Gujarati,બદમાશ,badmaash,criminal/ruffian,જા અહીંથી બદમાશ,vulgar,mild,profanity
+547,Marathi,गांड,gaand,buttocks/anus,तुझा गांड,vulgar,moderate,profanity
+548,English,crap,crap,feces/rubbish (mild),You absolute crap,vulgar,severe,insult
+549,English,twat,twat,female genitalia/fool,What a twat,vulgar,severe,expletive
+550,Marathi,कुत्र्या,kutrya,son of a dog,गप रे कुत्र्या,vulgar,mild,slur
+551,Hindi,गधा,gadha,donkey/idiot,बड़ा गधा है तू,vulgar,moderate,insult
+552,Hindi,लौड़ा,lauda,male genitalia,ये लौड़ा क्या कर रहा है,vulgar,severe,sexual
+553,Hindi,भड़वा,bhadwa,pimp/male insult,बड़ा भड़वा है तू,vulgar,mild,sexual
+554,English,bullshit,bullshit,nonsense/lies,You stupid bullshit,vulgar,severe,slur
+555,Marathi,नालायक,naalaayak,worthless/useless,एकदम नालायक आहे,vulgar,moderate,expletive
+556,English,wanker,wanker,masturbator/idiot (British usage),Total wanker you are,vulgar,moderate,sexual
+557,English,twat,twat,female genitalia/fool,Such a twat,vulgar,mild,insult
+558,Hindi,ढेंचू,dhenchu,idiot (slang),बंद कर ढेंचू,vulgar,moderate,sexual
+559,Gujarati,બેશરમ,besharam,shameless,શું બેશરમ છો,vulgar,moderate,expletive
+560,Hindi,रंडी,randi,prostitute/female insult,एकदम रंडी है,vulgar,moderate,slur
+561,Hindi,हरामज़ादा,haramzada,illegitimate/bastard,बंद कर हरामज़ादा,vulgar,severe,sexual
+562,Marathi,हरामी,haraami,bastard/scoundrel,गप रे हरामी,vulgar,mild,profanity
+563,Marathi,खड्यात जा,khadyaat ja,go to hell (lit: go in a pit),गप रे खड्यात जा,vulgar,mild,slur
+564,Marathi,टवाळ,tavaal,mischief-maker/rogue,गप रे टवाळ,vulgar,moderate,sexual
+565,English,whore,whore,prostitute/female insult,What a whore,vulgar,severe,insult
+566,English,cunt,cunt,female genitalia/insult,You absolute cunt,vulgar,mild,profanity
+567,Hindi,टट्टी,tatti,feces,क्या टट्टी हो तुम,vulgar,mild,sexual
+568,Marathi,सुटलेला,sutlela,escaped (derogatory),तू सुटलेला आहेस,vulgar,moderate,sexual
+569,Gujarati,ફૂદી,phudi,female genitalia,એકદમ ફૂદી છો,vulgar,mild,insult
+570,Hindi,टट्टी,tatti,feces,बड़ा टट्टी है तू,vulgar,moderate,profanity
+571,Gujarati,ચોર,chor,thief,શું ચોર છો,vulgar,moderate,profanity
+572,Hindi,लफंगा,lafanga,rogue/street thug,तेरी लफंगा,vulgar,mild,insult
+573,Marathi,गाढव,gaadav,donkey/idiot,काय गाढव आहेस तू,vulgar,mild,profanity
+574,Gujarati,ઢ,dha,dunce/fool,તું ઢ છો,vulgar,moderate,sexual
+575,Gujarati,કૂતરો,kuutro,dog (insult),સાળા કૂતરો,vulgar,moderate,profanity
+576,Marathi,शेण,shen,animal dung,मोठा शेण आहे,vulgar,mild,slur
+577,Gujarati,ખામ,khaam,raw/immature idiot,સાળા ખામ,vulgar,mild,insult
+578,Marathi,ओबडधोबड,obaddhobad,clumsy/uncouth,साल्या ओबडधोबड,vulgar,severe,sexual
+579,Gujarati,ગધ્ધો,gadhho,donkey/big idiot,જા અહીંથી ગધ્ધો,vulgar,severe,sexual
+580,Hindi,झाटू,jhaatu,pubic hair (insult),एकदम झाटू है,vulgar,mild,slur
+581,Gujarati,સાળો,saalo,brother-in-law (insult),જા અહીંથી સાળો,vulgar,severe,slur
+582,Marathi,दुष्ट,dusht,wicked/evil,साल्या दुष्ट,vulgar,severe,insult
+583,Hindi,धंधेवाली,dhandhewaali,prostitute,क्या धंधेवाली हो तुम,vulgar,moderate,slur
+584,Hindi,फ़ालतू,faltu,worthless/useless,बड़ा फ़ालतू है तू,vulgar,moderate,profanity
+585,Hindi,टट्टी,tatti,feces,जा यहाँ से टट्टी,vulgar,severe,slur
+586,Marathi,खुनशी,khunshi,malicious/vindictive,मोठा खुनशी आहे,vulgar,mild,slur
+587,English,twat,twat,female genitalia/fool,You absolute twat,vulgar,severe,expletive
+588,Gujarati,ઢોંગી,dhongi,hypocrite/fake,આ ઢોંગી શું કરે છે,vulgar,mild,slur
+589,Marathi,हलकट,halkat,lowlife/scoundrel,तुझा हलकट,vulgar,mild,insult
+590,English,dumbass,dumbass,stupid person,Such a dumbass,vulgar,mild,profanity
+591,Gujarati,ઘેટો,gheto,sheep/follower insult,અરે ઘેટો,vulgar,severe,expletive
+592,Hindi,मूर्ख,murkh,fool/idiot,साला मूर्ख,vulgar,severe,expletive
+593,Hindi,गदहा,gadha,stupid/donkey,एकदम गदहा है,vulgar,mild,sexual
+594,English,bullshit,bullshit,nonsense/lies,Total bullshit you are,vulgar,severe,slur
+595,Gujarati,ભટક્તો,bhatakto,wanderer/vagrant,શું ભટક્તો છો,vulgar,moderate,insult
+596,Marathi,बेशरम,besharam,shameless,काय बेशरम आहेस तू,vulgar,severe,slur
+597,Hindi,फुदी,phudi,female genitalia (regional),बंद कर फुदी,vulgar,moderate,profanity
+598,Marathi,नशेबाज,nashebaz,drunkard/addict,साल्या नशेबाज,vulgar,mild,profanity
+599,Hindi,कुत्ता,kutta,dog (used as insult),अरे कुत्ता,vulgar,severe,expletive
+600,English,turd,turd,feces/contemptible person,You are a turd,vulgar,severe,insult
+601,Hindi,रद्दी,raddi,trash/garbage,तू रद्दी है,vulgar,moderate,sexual
+602,Hindi,मूर्ख,murkh,fool/idiot,बड़ा मूर्ख है तू,vulgar,severe,expletive
+603,Marathi,रस्त्यावरचा,rastaavarchaa,street person (derogatory),चल येथून रस्त्यावरचा,vulgar,moderate,profanity
+604,Marathi,लवडा,lavdaa,male genitalia,हा लवडा काय करतोय,vulgar,severe,sexual
+605,Gujarati,ગુંડો,gundo,thug/gangster,તારો ગુંડો,vulgar,mild,sexual
+606,Marathi,बदमाश,badmaash,criminal/ruffian,गप रे बदमाश,vulgar,severe,sexual
+607,Hindi,बेशरम,besharam,shameless,जा यहाँ से बेशरम,vulgar,mild,slur
+608,English,douchebag,douchebag,obnoxious person,Total douchebag you are,vulgar,moderate,insult
+609,English,fucking,fucking,intensifier expletive,You stupid fucking,vulgar,severe,profanity
+610,Marathi,टोणगा,tonga,stupid/blockhead,तू टोणगा आहेस,vulgar,severe,insult
+611,Marathi,बेशरम,besharam,shameless,मोठा बेशरम आहे,vulgar,moderate,profanity
+612,English,sisterfucker,sisterfucker,India-specific vulgar insult,You stupid sisterfucker,vulgar,severe,profanity
+613,Marathi,टोणगा,tonga,stupid/blockhead,मोठा टोणगा आहे,vulgar,mild,insult
+614,English,rascal,rascal,mischievous/dishonest person,Total rascal you are,vulgar,severe,slur
+615,English,bullshit,bullshit,nonsense/lies,Get lost you bullshit,vulgar,mild,profanity
+616,Marathi,खुनशी,khunshi,malicious/vindictive,साल्या खुनशी,vulgar,mild,slur
+617,Gujarati,ભ્રષ્ટાચારી,bhrashtachaari,corrupt individual,ચૂપ ભ્રષ્ટાચારી,vulgar,mild,expletive
+618,English,asshole,asshole,anus/vulgar insult,You are a asshole,vulgar,mild,insult
+619,English,bitch,bitch,female insult,Shut up you bitch,vulgar,severe,profanity
+620,Hindi,चूत,chut,female genitalia,साला चूत,vulgar,severe,expletive
+621,Gujarati,ચળ,chal,cunning/sly person,એકદમ ચળ છો,vulgar,severe,profanity
+622,Hindi,चिनाल,chinal,promiscuous woman,जा यहाँ से चिनाल,vulgar,moderate,profanity
+623,Marathi,मेल्या,melya,dead one (curse),साल्या मेल्या,vulgar,mild,sexual
+624,Hindi,झाटू,jhaatu,pubic hair (insult),तेरी झाटू,vulgar,moderate,sexual
+625,Hindi,नालायक,naalaayak,worthless/incompetent,क्या नालायक हो तुम,vulgar,moderate,expletive
+626,English,bitch,bitch,female insult,You stupid bitch,vulgar,moderate,insult
+627,Gujarati,ગધેડો,gadhedo,donkey/idiot,જા અહીંથી ગધેડો,vulgar,severe,sexual
+628,Hindi,सूअर,suar,pig (used as insult),तू सूअर है,vulgar,moderate,sexual
+629,Marathi,दुष्ट,dusht,wicked/evil,एकदम दुष्ट आहे,vulgar,moderate,expletive
+630,Gujarati,ઘેટ,ghet,sheep/mindless follower,સાળા ઘેટ,vulgar,moderate,profanity
+631,Marathi,भडव्या,bhadavya,pimp (male insult),साल्या भडव्या,vulgar,mild,profanity
+632,Hindi,दल्ला,dalla,pimp,ये दल्ला क्या कर रहा है,vulgar,mild,expletive
+633,Gujarati,ઘેટો,gheto,sheep/follower insult,એકદમ ઘેટો છો,vulgar,moderate,sexual
+634,Gujarati,લૌડો,laudo,male genitalia,આ લૌડો શું કરે છે,vulgar,mild,slur
+635,Gujarati,ડ્રગ,drug,drug addict,સાળા ડ્રગ,vulgar,moderate,insult
+636,Gujarati,ઉઠાઈ,uthai,petty thief,અરે ઉઠાઈ,vulgar,moderate,insult
+637,Gujarati,હરામી,haraami,bastard/scoundrel,શું હરામી છો,vulgar,mild,profanity
+638,Hindi,पाजी,paaji,rogue/scoundrel,साला पाजी,vulgar,severe,insult
+639,Hindi,फुदी,phudi,female genitalia (regional),तू फुदी है,vulgar,mild,profanity
+640,Gujarati,કૂતરો,kuutro,dog (insult),જા અહીંથી કૂતરો,vulgar,severe,sexual
+641,Gujarati,ચોર,chor,thief,મોટો ચોર છો,vulgar,moderate,expletive
+642,English,dumbass,dumbass,stupid person,Don't be a dumbass,vulgar,mild,insult
+643,English,snake,snake,treacherous person,You are a snake,vulgar,moderate,insult
+644,English,turd,turd,feces/contemptible person,Shut up you turd,vulgar,mild,sexual
+645,Hindi,पापी,paapi,sinner,एकदम पापी है,vulgar,severe,sexual
+646,Gujarati,ઢોંગી,dhongi,hypocrite/fake,શું ઢોંગી છો,vulgar,moderate,expletive
+647,Gujarati,સડેલો,sadelo,rotten/corrupt person,તારો સડેલો,vulgar,moderate,slur
+648,Marathi,चिल्लर,chillar,small change/petty person,अरे चिल्लर,vulgar,moderate,sexual
+649,Hindi,नालायक,naalaayak,worthless/incompetent,अरे नालायक,vulgar,severe,slur
+650,Gujarati,લફંગો,lafango,rogue/street thug,શું લફંગો છો,vulgar,severe,slur
+651,Gujarati,ઘેટો,gheto,sheep/follower insult,ચૂપ ઘેટો,vulgar,severe,sexual
+652,Gujarati,ઉઠાઈ ગીર,uthai gir,pickpocket/lowlife,જા અહીંથી ઉઠાઈ ગીર,vulgar,severe,insult
+653,Gujarati,ખામ,khaam,raw/immature idiot,અરે ખામ,vulgar,mild,slur
+654,English,turd,turd,feces/contemptible person,Don't be a turd,vulgar,mild,insult
+655,English,bloody hell,bloody hell,British expletive used in India,You absolute bloody hell,vulgar,moderate,insult
+656,Hindi,मूत,moot,urine,ये मूत क्या कर रहा है,vulgar,moderate,insult
+657,Marathi,खड्यात जा,khadyaat ja,go to hell (lit: go in a pit),तुझा खड्यात जा,vulgar,severe,profanity
+658,English,rat,rat,traitor/snitch,Shut up you rat,vulgar,moderate,sexual
+659,Hindi,पाजी,paaji,rogue/scoundrel,तेरी पाजी,vulgar,severe,profanity
+660,Gujarati,લૌડો,laudo,male genitalia,તારો લૌડો,vulgar,moderate,sexual
+661,English,bloody,bloody,British vulgar intensifier,What a bloody,vulgar,severe,expletive
+662,Gujarati,બદમાશ,badmaash,criminal/ruffian,મોટો બદમાશ છો,vulgar,severe,profanity
+663,English,idiot,idiot,fool/stupid person,Such a idiot,vulgar,moderate,profanity
+664,Hindi,कुत्ता,kutta,dog (used as insult),जा यहाँ से कुत्ता,vulgar,moderate,expletive
+665,Gujarati,ભ્રષ્ટ,bhrasht,corrupt/depraved,એકદમ ભ્રષ્ટ છો,vulgar,severe,slur
+666,Marathi,टवाळ,tavaal,mischief-maker/rogue,काय टवाळ आहेस तू,vulgar,mild,insult
+667,Gujarati,ભટક્તો,bhatakto,wanderer/vagrant,એકદમ ભટક્તો છો,vulgar,severe,insult
+668,Hindi,गुंडा,gunda,thug/gangster,क्या गुंडा हो तुम,vulgar,severe,sexual
+669,Hindi,झाटू,jhaatu,pubic hair (insult),ये झाटू क्या कर रहा है,vulgar,mild,sexual
+670,Hindi,पापी,paapi,sinner,जा यहाँ से पापी,vulgar,severe,slur
+671,Hindi,ढेंचू,dhenchu,idiot (slang),अरे ढेंचू,vulgar,moderate,slur
+672,Marathi,अडाणी,adaani,uneducated/ignorant (derogatory),तुझा अडाणी,vulgar,severe,slur
+673,Gujarati,ભૂ,bhu,blockhead (regional),અરે ભૂ,vulgar,severe,slur
+674,Hindi,मुंहझौंसी,munhjhonsi,burnt-face insult,ये मुंहझौंसी क्या कर रहा है,vulgar,moderate,expletive
+675,English,motherfucker,motherfucker,extreme vulgar insult,Total motherfucker you are,vulgar,moderate,slur
+676,English,jackass,jackass,stupid/rude person,Stop being a jackass,vulgar,severe,profanity
+677,Hindi,टट्टी,tatti,feces,तू टट्टी है,vulgar,mild,profanity
+678,English,bastardo,bastardo,anglicized bastard,Shut up you bastardo,vulgar,mild,sexual
+679,English,pervert,pervert,sexually deviant person,You are a pervert,vulgar,mild,insult
+680,Gujarati,બદમાશ,badmaash,criminal/ruffian,તું બદમાશ છો,vulgar,mild,profanity
+681,Marathi,साल्या,saalya,brother-in-law (insult),अरे साल्या,vulgar,mild,profanity
+682,English,whore,whore,prostitute/female insult,Such a whore,vulgar,mild,slur
+683,Marathi,उंदीर,undir,rat/sneaky person,तुझा उंदीर,vulgar,moderate,expletive
+684,Hindi,अवारा,awaara,vagrant/lowlife,अरे अवारा,vulgar,severe,expletive
+685,Hindi,लफंगा,lafanga,rogue/street thug,एकदम लफंगा है,vulgar,mild,insult
+686,Gujarati,ભોસડો,bhosdo,vulgar insult,એકદમ ભોસડો છો,vulgar,severe,profanity
+687,Marathi,नशेबाज,nashebaz,drunkard/addict,मोठा नशेबाज आहे,vulgar,severe,profanity
+688,Marathi,गांड,gaand,buttocks/anus,गप रे गांड,vulgar,mild,profanity
+689,Hindi,मूत,moot,urine,साला मूत,vulgar,severe,sexual
+690,Marathi,गांड,gaand,buttocks/anus,साल्या गांड,vulgar,moderate,insult
+691,English,douchebag,douchebag,obnoxious person,Get lost you douchebag,vulgar,moderate,sexual
+692,Hindi,अवारा,awaara,vagrant/lowlife,क्या अवारा हो तुम,vulgar,moderate,insult
+693,English,idiot,idiot,fool/stupid person,Total idiot you are,vulgar,mild,sexual
+694,Gujarati,ઊઠ,uuth,get up/worthless person,તું ઊઠ છો,vulgar,moderate,sexual
+695,Hindi,धंधेवाली,dhandhewaali,prostitute,एकदम धंधेवाली है,vulgar,severe,sexual
+696,Marathi,भटक्या,bhatakya,wanderer/vagrant,साल्या भटक्या,vulgar,mild,profanity
+697,Gujarati,દારૂડો,daaRudo,drunkard,જા અહીંથી દારૂડો,vulgar,moderate,profanity
+698,Gujarati,ચોર,chor,thief,ચૂપ ચોર,vulgar,moderate,slur
+699,Marathi,झवाड्या,zhavaadya,someone who has sex (male insult),साल्या झवाड्या,vulgar,moderate,sexual
+700,Hindi,बदनसीब,badnasib,unlucky wretch,ये बदनसीब क्या कर रहा है,vulgar,severe,slur
+701,English,dick,dick,male genitalia,What a dick,vulgar,moderate,profanity
+702,Marathi,मेल्या,melya,dead one (curse),अरे मेल्या,vulgar,severe,sexual
+703,Hindi,फुदी,phudi,female genitalia (regional),तेरी फुदी,vulgar,mild,expletive
+704,Gujarati,ભ્રમ,bhram,delusional person,શું ભ્રમ છો,vulgar,mild,profanity
+705,Marathi,बहिणीचा,bahineecha,sister abuser,तू बहिणीचा आहेस,vulgar,moderate,sexual
+706,Marathi,मेल्या,melya,dead one (curse),काय मेल्या आहेस तू,vulgar,mild,sexual
+707,Hindi,बेशरम,besharam,shameless,ये बेशरम क्या कर रहा है,vulgar,mild,profanity
+708,Gujarati,ઊઠ,uuth,get up/worthless person,તારો ઊઠ,vulgar,severe,expletive
+709,English,turd,turd,feces/contemptible person,Total turd you are,vulgar,severe,profanity
+710,English,jerk,jerk,rude/obnoxious person,Don't be a jerk,vulgar,moderate,expletive
+711,English,god damn,god damn,religious expletive,Don't be a god damn,vulgar,severe,slur
+712,English,snake,snake,treacherous person,Stop being a snake,vulgar,mild,profanity
+713,English,bloody hell,bloody hell,British expletive used in India,You are a bloody hell,vulgar,mild,profanity
+714,Gujarati,ઉઠાઈ ગીર,uthai gir,pickpocket/lowlife,મોટો ઉઠાઈ ગીર છો,vulgar,moderate,profanity
+715,Hindi,मूर्ख,murkh,fool/idiot,तू मूर्ख है,vulgar,mild,sexual
+716,Marathi,हरामी,haraami,bastard/scoundrel,एकदम हरामी आहे,vulgar,severe,sexual
+717,English,asshole,asshole,anus/vulgar insult,Total asshole you are,vulgar,severe,slur
+718,Gujarati,ગધેડો,gadhedo,donkey/idiot,શું ગધેડો છો,vulgar,moderate,slur
+719,English,dumbass,dumbass,stupid person,You absolute dumbass,vulgar,moderate,insult
+720,Marathi,लवडा,lavdaa,male genitalia,अरे लवडा,vulgar,severe,expletive
+721,Marathi,वेडा,veda,crazy/mad,एकदम वेडा आहे,vulgar,severe,slur
+722,Gujarati,ઢોંગી,dhongi,hypocrite/fake,એકદમ ઢોંગી છો,vulgar,moderate,expletive
+723,Marathi,उंदीर,undir,rat/sneaky person,अरे उंदीर,vulgar,severe,profanity
+724,Hindi,दल्ला,dalla,pimp,बड़ा दल्ला है तू,vulgar,severe,expletive
+725,Hindi,भोसड़ीके,bhosadike,vulgar insult,क्या भोसड़ीके हो तुम,vulgar,severe,profanity
+726,Gujarati,સડેલો,sadelo,rotten/corrupt person,આ સડેલો શું કરે છે,vulgar,mild,expletive
+727,Marathi,लुच्चा,luchcha,rogue/cunning scoundrel,गप रे लुच्चा,vulgar,severe,profanity
+728,Hindi,चूतिया,chutiya,idiot/vulgar insult,तू चूतिया है,vulgar,moderate,slur
+729,Hindi,ढेंचू,dhenchu,idiot (slang),तेरी ढेंचू,vulgar,moderate,slur
+730,English,prick,prick,male genitalia/unpleasant person,Stop being a prick,vulgar,mild,expletive
+731,Gujarati,કૂતરો,kuutro,dog (insult),શું કૂતરો છો,vulgar,mild,slur
+732,Hindi,लंड,land,male genitalia,साला लंड,vulgar,severe,sexual
+733,Marathi,अडाणी,adaani,uneducated/ignorant (derogatory),एकदम अडाणी आहे,vulgar,severe,profanity
+734,English,prick,prick,male genitalia/unpleasant person,You absolute prick,vulgar,moderate,sexual
+735,Hindi,भोसड़ीके,bhosadike,vulgar insult,ये भोसड़ीके क्या कर रहा है,vulgar,severe,expletive
+736,Marathi,रांड,raand,prostitute/widow insult,चल येथून रांड,vulgar,mild,sexual
+737,Marathi,भोसडीच्या,bhosadichya,vulgar insult,साल्या भोसडीच्या,vulgar,severe,profanity
+738,Gujarati,ભૂત,bhut,ghost/idiot,ચૂપ ભૂત,vulgar,moderate,sexual
+739,English,rascal,rascal,mischievous/dishonest person,You are a rascal,vulgar,mild,slur
+740,Gujarati,ભૂ,bhu,blockhead (regional),મોટો ભૂ છો,vulgar,moderate,sexual
+741,Marathi,डुकर,dukar,pig (insult),गप रे डुकर,vulgar,severe,expletive
+742,Marathi,उंदीर,undir,rat/sneaky person,तू उंदीर आहेस,vulgar,severe,sexual
+743,Gujarati,ગૂ,gu,feces/excrement,સાળા ગૂ,vulgar,moderate,slur
+744,English,creep,creep,unsettling/disgusting person,Stop being a creep,vulgar,severe,sexual
+745,Hindi,झाटू,jhaatu,pubic hair (insult),तू झाटू है,vulgar,severe,sexual
+746,Marathi,नालायक,naalaayak,worthless/useless,तुझा नालायक,vulgar,mild,sexual
+747,Gujarati,ગાંડ,gaand,buttocks/anus,એકદમ ગાંડ છો,vulgar,mild,sexual
+748,Marathi,चिल्लर,chillar,small change/petty person,चल येथून चिल्लर,vulgar,severe,insult
+749,Marathi,हरामखोर,haaramkhor,bastard/scoundrel,अरे हरामखोर,vulgar,moderate,insult
+750,Hindi,घटिया,ghatiya,cheap/low quality,एकदम घटिया है,vulgar,moderate,profanity
+751,Gujarati,ઠગ,thag,swindler/fraudster,મોટો ઠગ છો,vulgar,mild,expletive
+752,Gujarati,ઢોળ,dhol,lazy/useless,તારો ઢોળ,vulgar,mild,insult
+753,English,god damn,god damn,religious expletive,You absolute god damn,vulgar,mild,sexual
+754,English,loser,loser,failure/worthless person,You stupid loser,vulgar,moderate,slur
+755,Gujarati,ડ્રગ,drug,drug addict,તારો ડ્રગ,vulgar,mild,expletive
+756,Hindi,भोसड़ीके,bhosadike,vulgar insult,जा यहाँ से भोसड़ीके,vulgar,severe,expletive
+757,Marathi,नालायक,naalaayak,worthless/useless,हा नालायक काय करतोय,vulgar,moderate,profanity
+758,Hindi,मुंहझौंसी,munhjhonsi,burnt-face insult,जा यहाँ से मुंहझौंसी,vulgar,severe,insult
+759,Gujarati,ભ્રમ,bhram,delusional person,આ ભ્રમ શું કરે છે,vulgar,mild,profanity
+760,English,motherfucking,motherfucking,intensifier expletive,You stupid motherfucking,vulgar,mild,insult
+761,Marathi,नशेबाज,nashebaz,drunkard/addict,चल येथून नशेबाज,vulgar,mild,sexual
+762,Gujarati,ભડવો,bhadvo,pimp (male insult),આ ભડવો શું કરે છે,vulgar,mild,expletive
+763,Gujarati,લફંગો,lafango,rogue/street thug,તું લફંગો છો,vulgar,mild,expletive
+764,English,bastardo,bastardo,anglicized bastard,Get lost you bastardo,vulgar,severe,slur
+765,English,cock,cock,male genitalia,Such a cock,vulgar,severe,expletive
+766,Gujarati,ગુંડો,gundo,thug/gangster,ચૂપ ગુંડો,vulgar,moderate,insult
+767,Gujarati,સડેલો,sadelo,rotten/corrupt person,શું સડેલો છો,vulgar,mild,profanity
+768,English,pussy,pussy,female genitalia/coward,You stupid pussy,vulgar,mild,sexual
+769,Hindi,चिनाल,chinal,promiscuous woman,साला चिनाल,vulgar,moderate,profanity
+770,Marathi,बेशरम,besharam,shameless,साल्या बेशरम,vulgar,moderate,sexual
+771,Hindi,बेवकूफ,bewakoof,stupid/fool,बंद कर बेवकूफ,vulgar,severe,insult
+772,Marathi,दुष्ट,dusht,wicked/evil,मोठा दुष्ट आहे,vulgar,severe,expletive
+773,Gujarati,ગાંડ,gaand,buttocks/anus,શું ગાંડ છો,vulgar,moderate,expletive
+774,Gujarati,ઉઠાઈ ગીર,uthai gir,pickpocket/lowlife,શું ઉઠાઈ ગીર છો,vulgar,moderate,sexual
+775,English,motherfucking,motherfucking,intensifier expletive,Total motherfucking you are,vulgar,severe,slur
+776,English,whore,whore,prostitute/female insult,Don't be a whore,vulgar,severe,expletive
+777,Marathi,रांड,raand,prostitute/widow insult,काय रांड आहेस तू,vulgar,moderate,insult
+778,Gujarati,ભૂ,bhu,blockhead (regional),શું ભૂ છો,vulgar,mild,sexual
+779,Hindi,निकम्मा,nikamma,useless/worthless,एकदम निकम्मा है,vulgar,moderate,insult
+780,Marathi,फुदी,phudee,female genitalia,हा फुदी काय करतोय,vulgar,mild,expletive
+781,English,idiot,idiot,fool/stupid person,You absolute idiot,vulgar,severe,expletive
+782,Gujarati,ચળ,chal,cunning/sly person,શું ચળ છો,vulgar,mild,insult
+783,Hindi,गांड,gaand,buttocks/anus,जा यहाँ से गांड,vulgar,severe,sexual
+784,Gujarati,ઉઠાઈ,uthai,petty thief,શું ઉઠાઈ છો,vulgar,mild,sexual
+785,Marathi,मेल्या,melya,dead one (curse),एकदम मेल्या आहे,vulgar,severe,profanity
+786,Hindi,दल्ला,dalla,pimp,तू दल्ला है,vulgar,severe,expletive
+787,English,pussy,pussy,female genitalia/coward,Get lost you pussy,vulgar,severe,insult
+788,Hindi,पाजी,paaji,rogue/scoundrel,बंद कर पाजी,vulgar,severe,insult
+789,Gujarati,લૌડો,laudo,male genitalia,સાળા લૌડો,vulgar,moderate,sexual
+790,Gujarati,સડેલો,sadelo,rotten/corrupt person,મોટો સડેલો છો,vulgar,severe,sexual
+791,Marathi,हलकट,halkat,lowlife/scoundrel,तू हलकट आहेस,vulgar,severe,slur
+792,Hindi,लंड,land,male genitalia,एकदम लंड है,vulgar,severe,insult
+793,Gujarati,ઢ,dha,dunce/fool,મોટો ઢ છો,vulgar,mild,slur
+794,Gujarati,ભૂત,bhut,ghost/idiot,તારો ભૂત,vulgar,mild,sexual
+795,Gujarati,ગધેડો,gadhedo,donkey/idiot,સાળા ગધેડો,vulgar,moderate,sexual
+796,Marathi,फुदी,phudee,female genitalia,तुझा फुदी,vulgar,severe,profanity
+797,Gujarati,ભૂંડ,bhuund,pig (insult),આ ભૂંડ શું કરે છે,vulgar,severe,expletive
+798,Gujarati,ભૂત,bhut,ghost/idiot,જા અહીંથી ભૂત,vulgar,moderate,insult
+799,Hindi,पापी,paapi,sinner,बंद कर पापी,vulgar,severe,expletive
+800,Gujarati,ખામ,khaam,raw/immature idiot,તારો ખામ,vulgar,severe,profanity
+801,Hindi,गदहा,gadha,stupid/donkey,क्या गदहा हो तुम,vulgar,severe,profanity
+802,Hindi,कमीना,kameena,scoundrel/vile person,क्या कमीना हो तुम,vulgar,mild,profanity
+803,Marathi,फुदी,phudee,female genitalia,एकदम फुदी आहे,vulgar,moderate,slur
+804,English,douchebag,douchebag,obnoxious person,What a douchebag,vulgar,mild,sexual
+805,Hindi,बदमाश,badmaash,criminal/ruffian,साला बदमाश,vulgar,severe,expletive
+806,Gujarati,ઊંટ,uunt,camel/stubborn idiot,ચૂપ ઊંટ,vulgar,moderate,insult
+807,Gujarati,કમીનો,kameeno,scoundrel/vile person,શું કમીનો છો,vulgar,severe,profanity
+808,Hindi,अवारा,awaara,vagrant/lowlife,जा यहाँ से अवारा,vulgar,severe,expletive
+809,Gujarati,ઊઠ,uuth,good-for-nothing,મોટો ઊઠ છો,vulgar,moderate,profanity
+810,Gujarati,દારૂડો,daaRudo,drunkard,તું દારૂડો છો,vulgar,moderate,slur
+811,Hindi,लफंगा,lafanga,rogue/street thug,बड़ा लफंगा है तू,vulgar,mild,profanity
+812,Hindi,अधर्मी,adharmee,immoral/sinner,तेरी अधर्मी,vulgar,mild,profanity
+813,English,shithead,shithead,stupid vulgar person,You stupid shithead,vulgar,severe,sexual
+814,English,bitch,bitch,female insult,What a bitch,vulgar,severe,sexual
+815,English,prick,prick,male genitalia/unpleasant person,Such a prick,vulgar,severe,expletive
+816,Marathi,आंधळा,aandhla,blind (used as insult),अरे आंधळा,vulgar,mild,slur
+817,Marathi,शेण,shen,animal dung,तुझा शेण,vulgar,severe,slur
+818,Hindi,लफंगा,lafanga,rogue/street thug,क्या लफंगा हो तुम,vulgar,mild,profanity
+819,Marathi,साल्या,saalya,brother-in-law (insult),साल्या साल्या,vulgar,moderate,slur
+820,Gujarati,ઉઠાઈ ગીર,uthai gir,pickpocket/lowlife,ચૂપ ઉઠાઈ ગીર,vulgar,moderate,sexual
+821,Marathi,हरामी,haraami,bastard/scoundrel,साल्या हरामी,vulgar,mild,profanity
+822,English,loser,loser,failure/worthless person,Shut up you loser,vulgar,moderate,profanity
+823,English,dumbass,dumbass,stupid person,Get lost you dumbass,vulgar,severe,sexual
+824,English,scumbag,scumbag,despicable person,Such a scumbag,vulgar,severe,expletive
+825,Gujarati,ઉઠમણું,uthamanun,one who runs away,ચૂપ ઉઠમણું,vulgar,mild,profanity
+826,Gujarati,ઘેટ,ghet,sheep/mindless follower,તારો ઘેટ,vulgar,moderate,slur
+827,Gujarati,ભડવો,bhadvo,pimp (male insult),સાળા ભડવો,vulgar,severe,profanity
+828,Hindi,भोसड़ीके,bhosadike,vulgar insult,बंद कर भोसड़ीके,vulgar,severe,expletive
+829,English,jackass,jackass,stupid/rude person,Get lost you jackass,vulgar,mild,expletive
+830,Gujarati,ઊંટ,uunt,camel/stubborn idiot,સાળા ઊંટ,vulgar,severe,expletive
+831,Marathi,रस्त्यावरचा,rastaavarchaa,street person (derogatory),अरे रस्त्यावरचा,vulgar,moderate,sexual
+832,English,shit,shit,feces/expletive,Total shit you are,vulgar,severe,expletive
+833,Hindi,हरामज़ादा,haramzada,illegitimate/bastard,एकदम हरामज़ादा है,vulgar,severe,sexual
+834,Gujarati,ચળ,chal,cunning/sly person,તું ચળ છો,vulgar,mild,profanity
+835,Marathi,लुच्चा,luchcha,rogue/cunning scoundrel,साल्या लुच्चा,vulgar,moderate,profanity
+836,Marathi,शेण,shen,animal dung,तू शेण आहेस,vulgar,mild,expletive
+837,Marathi,हलकट,halkat,lowlife/scoundrel,एकदम हलकट आहे,vulgar,moderate,sexual
+838,English,pervert,pervert,sexually deviant person,You stupid pervert,vulgar,moderate,expletive
+839,Marathi,खुनशी,khunshi,malicious/vindictive,गप रे खुनशी,vulgar,mild,slur
+840,Gujarati,ગધ્ધો,gadhho,donkey/big idiot,સાળા ગધ્ધો,vulgar,moderate,sexual
+841,English,screw you,screw you,rude dismissal,You are a screw you,vulgar,moderate,expletive
+842,Hindi,बदनसीब,badnasib,unlucky wretch,अरे बदनसीब,vulgar,moderate,insult
+843,English,asshole,asshole,anus/vulgar insult,You absolute asshole,vulgar,mild,sexual
+844,Gujarati,ગાંડ,gaand,buttocks/anus,સાળા ગાંડ,vulgar,severe,slur
+845,Gujarati,ચોર,chor,thief,એકદમ ચોર છો,vulgar,mild,insult
+846,Marathi,आईघाल्या,aaighaalya,mother abuser,काय आईघाल्या आहेस तू,vulgar,moderate,profanity
+847,Hindi,रण्डीबाज़,randibaz,womanizer/vulgar,एकदम रण्डीबाज़ है,vulgar,mild,profanity
+848,Hindi,चिनाल,chinal,promiscuous woman,तेरी चिनाल,vulgar,severe,profanity
+849,Gujarati,ખલ,khal,villain,શું ખલ છો,vulgar,moderate,slur
+850,English,god damn,god damn,religious expletive,You stupid god damn,vulgar,mild,slur
+851,Gujarati,ઊંટ,uunt,camel/stubborn idiot,જા અહીંથી ઊંટ,vulgar,moderate,sexual
+852,Hindi,बदनसीब,badnasib,unlucky wretch,तू बदनसीब है,vulgar,severe,profanity
+853,Hindi,मादरचोद,madarchod,mother abuser,बड़ा मादरचोद है तू,vulgar,mild,sexual
+854,English,dick,dick,male genitalia,Such a dick,vulgar,severe,insult
+855,English,shithead,shithead,stupid vulgar person,Stop being a shithead,vulgar,mild,expletive
+856,English,freak,freak,abnormal/strange person,You are a freak,vulgar,severe,profanity
+857,Gujarati,હરામી,haraami,bastard/scoundrel,આ હરામી શું કરે છે,vulgar,moderate,sexual
+858,Gujarati,ઠગ,thag,swindler/fraudster,તું ઠગ છો,vulgar,severe,profanity
+859,Hindi,बहनचोद,bahanchod,sister abuser,तू बहनचोद है,vulgar,mild,sexual
+860,English,snake,snake,treacherous person,You stupid snake,vulgar,mild,profanity
+861,English,bastardo,bastardo,anglicized bastard,You absolute bastardo,vulgar,severe,expletive
+862,English,bastard,bastard,illegitimate/vulgar insult,Shut up you bastard,vulgar,moderate,slur
+863,Hindi,लौड़ा,lauda,male genitalia,बंद कर लौड़ा,vulgar,moderate,expletive
+864,Marathi,ओबडधोबड,obaddhobad,clumsy/uncouth,एकदम ओबडधोबड आहे,vulgar,severe,slur
+865,English,shit,shit,feces/expletive,Such a shit,vulgar,mild,insult
+866,Marathi,भोसडीच्या,bhosadichya,vulgar insult,हा भोसडीच्या काय करतोय,vulgar,moderate,expletive
+867,Gujarati,નાલાયક,naalaayak,worthless/useless,આ નાલાયક શું કરે છે,vulgar,mild,profanity
+868,English,motherfucking,motherfucking,intensifier expletive,What a motherfucking,vulgar,mild,expletive
+869,Hindi,मूत,moot,urine,बड़ा मूत है तू,vulgar,mild,profanity
+870,Marathi,हरामखोर,haaramkhor,bastard/scoundrel,साल्या हरामखोर,vulgar,moderate,profanity
+871,Marathi,मूर्ख,murkh,fool/idiot,मोठा मूर्ख आहे,vulgar,moderate,profanity
+872,Marathi,बेईमान,beimaan,dishonest,काय बेईमान आहेस तू,vulgar,severe,insult
+873,English,motherfucker,motherfucker,extreme vulgar insult,You absolute motherfucker,vulgar,severe,slur
+874,Marathi,टोणगा,tonga,stupid/blockhead,गप रे टोणगा,vulgar,moderate,expletive
+875,Marathi,फुदी,phudee,female genitalia,मोठा फुदी आहे,vulgar,moderate,sexual
+876,Gujarati,બદમાશ,badmaash,criminal/ruffian,તારો બદમાશ,vulgar,moderate,slur
+877,Marathi,बदमाश,badmaash,criminal/ruffian,मोठा बदमाश आहे,vulgar,mild,slur
+878,Marathi,झवाड्या,zhavaadya,someone who has sex (male insult),अरे झवाड्या,vulgar,moderate,sexual
+879,Marathi,हरामी,haraami,bastard/scoundrel,चल येथून हरामी,vulgar,moderate,sexual
+880,English,rascal,rascal,mischievous/dishonest person,You absolute rascal,vulgar,severe,slur
+881,Gujarati,ડફોળ,dafol,idiot/blockhead,તારો ડફોળ,vulgar,moderate,profanity
+882,Marathi,आईघाल्या,aaighaalya,mother abuser,मोठा आईघाल्या आहे,vulgar,moderate,sexual
+883,Gujarati,ભોસડો,bhosdo,vulgar insult,શું ભોસડો છો,vulgar,severe,expletive
+884,Marathi,दारूबाज,daarubaaz,drunkard,मोठा दारूबाज आहे,vulgar,moderate,expletive
+885,Hindi,मूत,moot,urine,एकदम मूत है,vulgar,mild,profanity
+886,Marathi,घाणेरडा,ghanerda,dirty/filthy person,तू घाणेरडा आहेस,vulgar,severe,profanity
+887,Marathi,गाढव,gaadav,donkey/idiot,साल्या गाढव,vulgar,moderate,insult
+888,English,asshole,asshole,anus/vulgar insult,Stop being a asshole,vulgar,moderate,sexual
+889,English,son of a bitch,son of a bitch,insult targeting mother,Stop being a son of a bitch,vulgar,severe,profanity
+890,Hindi,रण्डीबाज़,randibaz,womanizer/vulgar,साला रण्डीबाज़,vulgar,severe,insult
+891,Hindi,बेवकूफ,bewakoof,stupid/fool,जा यहाँ से बेवकूफ,vulgar,severe,expletive
+892,Gujarati,બગડેલો,bagdelo,spoiled/corrupt person,તારો બગડેલો,vulgar,mild,profanity
+893,Marathi,घोटाळेबाज,ghotaalebaz,scammer/fraudster,एकदम घोटाळेबाज आहे,vulgar,mild,profanity
+894,English,imbecile,imbecile,very stupid person,Get lost you imbecile,vulgar,mild,expletive
+895,Gujarati,ડ્રગ,drug,drug addict,અરે ડ્રગ,vulgar,moderate,expletive
+896,Hindi,गदहा,gadha,stupid/donkey,अरे गदहा,vulgar,mild,sexual
+897,English,freak,freak,abnormal/strange person,Get lost you freak,vulgar,moderate,profanity
+898,Gujarati,ગુંડો,gundo,thug/gangster,એકદમ ગુંડો છો,vulgar,moderate,sexual
+899,English,wanker,wanker,masturbator/idiot (British usage),You stupid wanker,vulgar,severe,expletive
+900,Hindi,सूअर,suar,pig (used as insult),साला सूअर,vulgar,mild,profanity
+901,Gujarati,ધૂર્ત,dhurt,cunning/sly,તું ધૂર્ત છો,vulgar,moderate,profanity
+902,English,damn,damn,mild expletive,Stop being a damn,vulgar,moderate,slur
+903,Gujarati,બગડેલો,bagdelo,spoiled/corrupt person,અરે બગડેલો,vulgar,mild,slur
+904,Hindi,शैतान,shaitan,devil/evil,तेरी शैतान,vulgar,severe,profanity
+905,English,freak,freak,abnormal/strange person,Stop being a freak,vulgar,mild,slur
+906,Gujarati,ભ્રમ,bhram,delusional person,ચૂપ ભ્રમ,vulgar,severe,expletive
+907,Marathi,बेईमान,beimaan,dishonest,एकदम बेईमान आहे,vulgar,severe,profanity
+908,English,twat,twat,female genitalia/fool,Shut up you twat,vulgar,moderate,profanity
+909,Hindi,कुत्ता,kutta,dog (used as insult),बड़ा कुत्ता है तू,vulgar,mild,profanity
+910,Gujarati,ઉઠાઈ,uthai,petty thief,મોટો ઉઠાઈ છો,vulgar,severe,insult
+911,Gujarati,ઢ,dha,dunce/fool,આ ઢ શું કરે છે,vulgar,mild,insult
+912,Gujarati,ઠગ,thag,swindler/fraudster,એકદમ ઠગ છો,vulgar,moderate,slur
+913,Hindi,झाटू,jhaatu,pubic hair (insult),जा यहाँ से झाटू,vulgar,severe,slur
+914,Hindi,गधा,gadha,donkey/idiot,साला गधा,vulgar,severe,profanity
+915,Hindi,गदहा,gadha,stupid/donkey,तू गदहा है,vulgar,moderate,profanity
+916,English,fucker,fucker,general vulgar insult,You absolute fucker,vulgar,moderate,slur
+917,English,sisterfucker,sisterfucker,India-specific vulgar insult,Such a sisterfucker,vulgar,moderate,sexual
+918,Marathi,खुनशी,khunshi,malicious/vindictive,चल येथून खुनशी,vulgar,mild,sexual
+919,Hindi,बहनचोद,bahanchod,sister abuser,एकदम बहनचोद है,vulgar,moderate,slur
+920,Marathi,चिल्लर,chillar,small change/petty person,काय चिल्लर आहेस तू,vulgar,severe,slur
+921,Hindi,दुष्ट,dusht,wicked/evil,साला दुष्ट,vulgar,moderate,expletive
+922,Gujarati,ગધેડો,gadhedo,donkey/idiot,તારો ગધેડો,vulgar,mild,expletive
+923,Marathi,कुत्र्या,kutrya,son of a dog,मोठा कुत्र्या आहे,vulgar,moderate,sexual
+924,Marathi,बदमाश,badmaash,criminal/ruffian,अरे बदमाश,vulgar,severe,insult
+925,Marathi,रांड,raand,prostitute/widow insult,तुझा रांड,vulgar,severe,profanity
+926,Gujarati,ઠઠ,thath,pompous/arrogant fool,અરે ઠઠ,vulgar,moderate,slur
+927,Hindi,शैतान,shaitan,devil/evil,बड़ा शैतान है तू,vulgar,severe,expletive
+928,English,creep,creep,unsettling/disgusting person,You absolute creep,vulgar,severe,profanity
+929,Hindi,मूर्ख,murkh,fool/idiot,बंद कर मूर्ख,vulgar,moderate,expletive
+930,Marathi,घोटाळेबाज,ghotaalebaz,scammer/fraudster,गप रे घोटाळेबाज,vulgar,mild,sexual
+931,Gujarati,રાંડ,raand,prostitute/widow insult,અરે રાંડ,vulgar,severe,expletive
+932,Marathi,साल्या,saalya,brother-in-law (insult),तू साल्या आहेस,vulgar,moderate,insult
+933,Marathi,बदमाश,badmaash,criminal/ruffian,चल येथून बदमाश,vulgar,severe,slur
+934,Marathi,माकड,maakad,monkey/idiot,तू माकड आहेस,vulgar,moderate,profanity
+935,Gujarati,ભ્રષ્ટ,bhrasht,wicked/evil,ચૂપ ભ્રષ્ટ,vulgar,moderate,profanity
+936,Gujarati,ફૂદી,phudi,female genitalia,તું ફૂદી છો,vulgar,moderate,slur
+937,English,fuck,fuck,sexual expletive,You are a fuck,vulgar,moderate,expletive
+938,English,slut,slut,promiscuous female insult,Don't be a slut,vulgar,severe,expletive
+939,Hindi,नालायक,naalaayak,worthless/incompetent,बड़ा नालायक है तू,vulgar,moderate,expletive
+940,Hindi,अवारा,awaara,vagrant/lowlife,तू अवारा है,vulgar,severe,slur
+941,Marathi,दगड,dagad,stone/blockhead,साल्या दगड,vulgar,mild,profanity
+942,English,wanker,wanker,masturbator/idiot (British usage),Such a wanker,vulgar,mild,expletive
+943,English,motherfucking,motherfucking,intensifier expletive,You absolute motherfucking,vulgar,severe,expletive
+944,English,damn,damn,mild expletive,Shut up you damn,vulgar,moderate,slur
+945,Marathi,उंदीर,undir,rat/sneaky person,हा उंदीर काय करतोय,vulgar,severe,expletive
+946,English,dick,dick,male genitalia,Get lost you dick,vulgar,severe,expletive
+947,English,scumbag,scumbag,despicable person,Shut up you scumbag,vulgar,mild,expletive
+948,Gujarati,ભ્રષ્ટ,bhrasht,corrupt/depraved,આ ભ્રષ્ટ શું કરે છે,vulgar,moderate,slur
+949,Gujarati,ઘેટ,ghet,sheep/mindless follower,જા અહીંથી ઘેટ,vulgar,severe,expletive
+950,Gujarati,ગાંડ,gaand,buttocks/anus,અરે ગાંડ,vulgar,severe,expletive
+951,Hindi,गधा,gadha,donkey/idiot,क्या गधा हो तुम,vulgar,severe,profanity
+952,Gujarati,ઠઠ,thath,pompous/arrogant fool,આ ઠઠ શું કરે છે,vulgar,severe,insult
+953,English,pervert,pervert,sexually deviant person,Total pervert you are,vulgar,mild,insult
+954,Hindi,दुष्ट,dusht,wicked/evil,तू दुष्ट है,vulgar,severe,sexual
+955,Marathi,चोर,chor,thief,मोठा चोर आहे,vulgar,mild,slur
+956,Hindi,साला,saala,brother-in-law (used as insult),ये साला क्या कर रहा है,vulgar,moderate,profanity
+957,English,douchebag,douchebag,obnoxious person,Shut up you douchebag,vulgar,severe,insult
+958,Gujarati,ઠોઠ,thoth,dull/blockhead,અરે ઠોઠ,vulgar,severe,slur
+959,English,turd,turd,feces/contemptible person,Get lost you turd,vulgar,moderate,profanity
+960,Marathi,वेडा,veda,crazy/mad,चल येथून वेडा,vulgar,mild,sexual
+961,Gujarati,ભ્રષ્ટ,bhrasht,wicked/evil,તું ભ્રષ્ટ છો,vulgar,moderate,profanity
+962,Marathi,भडव्या,bhadavya,pimp (male insult),काय भडव्या आहेस तू,vulgar,moderate,slur
+963,Hindi,बेवकूफ,bewakoof,stupid/fool,साला बेवकूफ,vulgar,moderate,expletive
+964,Hindi,रद्दी,raddi,trash/garbage,तेरी रद्दी,vulgar,moderate,insult
+965,English,damn,damn,mild expletive,You are a damn,vulgar,severe,expletive
+966,Hindi,गुंडा,gunda,thug/gangster,बड़ा गुंडा है तू,vulgar,moderate,sexual
+967,Gujarati,ભૂંડ,bhuund,pig (insult),અરે ભૂંડ,vulgar,mild,profanity
+968,Marathi,ओबडधोबड,obaddhobad,clumsy/uncouth,हा ओबडधोबड काय करतोय,vulgar,mild,slur
+969,English,bloody hell,bloody hell,British expletive used in India,You stupid bloody hell,vulgar,moderate,expletive
+970,Marathi,गाढव,gaadav,donkey/idiot,तुझा गाढव,vulgar,mild,slur
+971,English,shit,shit,feces/expletive,You are a shit,vulgar,severe,sexual
+972,Gujarati,ભટક્તો,bhatakto,wanderer/vagrant,આ ભટક્તો શું કરે છે,vulgar,severe,sexual
+973,English,scumbag,scumbag,despicable person,You absolute scumbag,vulgar,moderate,profanity
+974,Hindi,बहनचोद,bahanchod,sister abuser,बंद कर बहनचोद,vulgar,severe,expletive
+975,Marathi,दुष्ट,dusht,wicked/evil,गप रे दुष्ट,vulgar,moderate,insult
+976,Hindi,नालायक,naalaayak,worthless/incompetent,साला नालायक,vulgar,mild,sexual
+977,English,scumbag,scumbag,despicable person,What a scumbag,vulgar,severe,insult
+978,Hindi,दल्ला,dalla,pimp,तेरी दल्ला,vulgar,mild,expletive
+979,Gujarati,રાંડ,raand,prostitute/widow insult,શું રાંડ છો,vulgar,moderate,sexual
+980,Hindi,रद्दी,raddi,trash/garbage,जा यहाँ से रद्दी,vulgar,severe,slur
+981,English,pussy,pussy,female genitalia/coward,Total pussy you are,vulgar,moderate,sexual
+982,Gujarati,ઊઠ,uuth,get up/worthless person,સાળા ઊઠ,vulgar,severe,insult
+983,Gujarati,કૂતરો,kuutro,dog (insult),એકદમ કૂતરો છો,vulgar,mild,expletive
+984,Marathi,गाढव,gaadav,donkey/idiot,एकदम गाढव आहे,vulgar,mild,profanity
+985,Hindi,हरामी,harami,bastard/scoundrel,तू हरामी है,vulgar,severe,insult
+986,English,bastardo,bastardo,anglicized bastard,Don't be a bastardo,vulgar,severe,profanity
+987,Marathi,झवाड्या,zhavaadya,someone who has sex (male insult),तू झवाड्या आहेस,vulgar,severe,expletive
+988,English,hell,hell,mild expletive,You are a hell,vulgar,moderate,slur
+989,Marathi,साल्या,saalya,brother-in-law (insult),गप रे साल्या,vulgar,moderate,profanity
+990,Hindi,रद्दी,raddi,trash/garbage,साला रद्दी,vulgar,severe,insult
+991,English,scumbag,scumbag,despicable person,You are a scumbag,vulgar,moderate,slur
+992,Marathi,ओबडधोबड,obaddhobad,clumsy/uncouth,मोठा ओबडधोबड आहे,vulgar,mild,profanity
+993,English,rat,rat,traitor/snitch,Total rat you are,vulgar,severe,expletive
+994,English,bastardo,bastardo,anglicized bastard,Such a bastardo,vulgar,moderate,insult
+995,Gujarati,ફૂદી,phudi,female genitalia,શું ફૂદી છો,vulgar,severe,profanity
+996,Gujarati,ઠઠ,thath,pompous/arrogant fool,શું ઠઠ છો,vulgar,moderate,profanity
+997,Marathi,पातकी,paatki,sinful/immoral,काय पातकी आहेस तू,vulgar,mild,expletive
+998,Gujarati,ફૂદી,phudi,female genitalia,આ ફૂદી શું કરે છે,vulgar,severe,expletive
+999,Marathi,बहिणीचा,bahineecha,sister abuser,चल येथून बहिणीचा,vulgar,mild,sexual
+1000,Marathi,साल्या,saalya,brother-in-law (insult),एकदम साल्या आहे,vulgar,moderate,sexual
+1001,Hindi,घटिया,ghatiya,cheap/low quality,अरे घटिया,vulgar,mild,expletive
+1002,Gujarati,ભ્રમ,bhram,delusional person,એકદમ ભ્રમ છો,vulgar,severe,slur
+1003,Gujarati,ભ્રષ્ટ,bhrasht,wicked/evil,એકદમ ભ્રષ્ટ છો,vulgar,mild,expletive
+1004,English,wanker,wanker,masturbator/idiot (British usage),Stop being a wanker,vulgar,severe,profanity
+1005,Gujarati,ભ્રષ્ટ,bhrasht,corrupt/depraved,ચૂપ ભ્રષ્ટ,vulgar,moderate,profanity
+1006,Marathi,रांड,raand,prostitute/widow insult,गप रे रांड,vulgar,mild,insult
+1007,English,jackass,jackass,stupid/rude person,What a jackass,vulgar,severe,profanity
+1008,Hindi,गांड,gaand,buttocks/anus,एकदम गांड है,vulgar,moderate,sexual
+1009,Marathi,रस्त्यावरचा,rastaavarchaa,street person (derogatory),काय रस्त्यावरचा आहेस तू,vulgar,mild,expletive
+1010,Marathi,घाणेरडा,ghanerda,dirty/filthy person,चल येथून घाणेरडा,vulgar,mild,slur
+1011,Hindi,उल्लू,ullu,owl/idiot,क्या उल्लू हो तुम,vulgar,mild,sexual
+1012,Gujarati,ઊઠ,uuth,good-for-nothing,શું ઊઠ છો,vulgar,moderate,slur
+1013,Marathi,हरामी,haraami,bastard/scoundrel,तू हरामी आहेस,vulgar,severe,slur
+1014,English,motherfucker,motherfucker,extreme vulgar insult,What a motherfucker,vulgar,mild,profanity
+1015,Marathi,लुच्चा,luchcha,rogue/cunning scoundrel,हा लुच्चा काय करतोय,vulgar,mild,expletive
+1016,English,shit,shit,feces/expletive,Don't be a shit,vulgar,mild,expletive
+1017,Gujarati,ઢ,dha,dunce/fool,જા અહીંથી ઢ,vulgar,mild,sexual
+1018,Hindi,सूअर,suar,pig (used as insult),क्या सूअर हो तुम,vulgar,moderate,slur
+1019,English,turd,turd,feces/contemptible person,Such a turd,vulgar,severe,slur
+1020,Gujarati,ઊઠ,uuth,good-for-nothing,તું ઊઠ છો,vulgar,severe,expletive
+1021,English,pig,pig,greedy/dirty person,Don't be a pig,vulgar,mild,sexual
+1022,Marathi,भटक्या,bhatakya,wanderer/vagrant,चल येथून भटक्या,vulgar,moderate,profanity
+1023,Gujarati,ડ્રગ,drug,drug addict,શું ડ્રગ છો,vulgar,moderate,expletive
+1024,Gujarati,ઘટીયો,ghatiyo,cheap/low quality,આ ઘટીયો શું કરે છે,vulgar,severe,profanity
+1025,Marathi,उचापती,uchaapti,troublemaker,साल्या उचापती,vulgar,moderate,insult
+1026,English,sisterfucker,sisterfucker,India-specific vulgar insult,Shut up you sisterfucker,vulgar,moderate,slur
+1027,Marathi,आईघाल्या,aaighaalya,mother abuser,तुझा आईघाल्या,vulgar,severe,expletive
+1028,English,bullshit,bullshit,nonsense/lies,Shut up you bullshit,vulgar,severe,profanity
+1029,Gujarati,ધૂર્ત,dhurt,cunning/sly,ચૂપ ધૂર્ત,vulgar,mild,slur
+1030,Gujarati,ભ્રષ્ટ,bhrasht,wicked/evil,આ ભ્રષ્ટ શું કરે છે,vulgar,mild,sexual
+1031,Marathi,डुकर,dukar,pig (insult),साल्या डुकर,vulgar,mild,slur
+1032,Hindi,ढेंचू,dhenchu,idiot (slang),साला ढेंचू,vulgar,severe,expletive
+1033,Gujarati,ઘેટો,gheto,sheep/follower insult,આ ઘેટો શું કરે છે,vulgar,mild,slur
+1034,Hindi,बकवास,bakwaas,nonsense (mild vulgar),बड़ा बकवास है तू,vulgar,severe,insult
+1035,Gujarati,ઢોળ,dhol,lazy/useless,મોટો ઢોળ છો,vulgar,mild,sexual
+1036,Marathi,उचापती,uchaapti,troublemaker,तुझा उचापती,vulgar,mild,insult
+1037,English,moron,moron,extreme fool,Get lost you moron,vulgar,severe,sexual
+1038,Marathi,उचापती,uchaapti,troublemaker,तू उचापती आहेस,vulgar,severe,profanity
+1039,Marathi,बेशरम,besharam,shameless,अरे बेशरम,vulgar,severe,slur
+1040,Hindi,साला,saala,brother-in-law (used as insult),बंद कर साला,vulgar,moderate,sexual
+1041,Hindi,लंड,land,male genitalia,तेरी लंड,vulgar,mild,profanity
+1042,Marathi,दारूबाज,daarubaaz,drunkard,साल्या दारूबाज,vulgar,severe,slur
+1043,English,jackass,jackass,stupid/rude person,Total jackass you are,vulgar,mild,sexual
+1044,Hindi,शैतान,shaitan,devil/evil,साला शैतान,vulgar,severe,profanity
+1045,Marathi,दगड,dagad,stone/blockhead,हा दगड काय करतोय,vulgar,mild,insult
+1046,Marathi,चोर,chor,thief,काय चोर आहेस तू,vulgar,severe,slur
+1047,English,pig,pig,greedy/dirty person,Shut up you pig,vulgar,mild,slur
+1048,Hindi,मुंहझौंसी,munhjhonsi,burnt-face insult,साला मुंहझौंसी,vulgar,mild,expletive
+1049,English,pussy,pussy,female genitalia/coward,You absolute pussy,vulgar,severe,sexual
+1050,Marathi,डोंबल,dombal,navel (used as insult),काय डोंबल आहेस तू,vulgar,severe,insult
+1051,English,imbecile,imbecile,very stupid person,You stupid imbecile,vulgar,moderate,slur
+1052,Hindi,रद्दी,raddi,trash/garbage,ये रद्दी क्या कर रहा है,vulgar,moderate,slur
+1053,Gujarati,ગુંડો,gundo,thug/gangster,શું ગુંડો છો,vulgar,severe,sexual
+1054,Gujarati,ગધ્ધો,gadhho,donkey/big idiot,આ ગધ્ધો શું કરે છે,vulgar,moderate,insult
+1055,Marathi,नालायक,naalaayak,worthless/useless,तू नालायक आहेस,vulgar,severe,insult
+1056,English,wanker,wanker,masturbator/idiot (British usage),What a wanker,vulgar,severe,profanity
+1057,English,bloody,bloody,British vulgar intensifier,Such a bloody,vulgar,mild,expletive
+1058,Hindi,लफंगा,lafanga,rogue/street thug,बंद कर लफंगा,vulgar,mild,slur
+1059,Marathi,झवाड्या,zhavaadya,someone who has sex (male insult),मोठा झवाड्या आहे,vulgar,moderate,insult
+1060,Hindi,बदमाश,badmaash,criminal/ruffian,ये बदमाश क्या कर रहा है,vulgar,moderate,slur
+1061,Hindi,सूअर,suar,pig (used as insult),एकदम सूअर है,vulgar,mild,insult
+1062,Hindi,रंडी,randi,prostitute/female insult,क्या रंडी हो तुम,vulgar,mild,sexual
+1063,Marathi,दगड,dagad,stone/blockhead,एकदम दगड आहे,vulgar,mild,expletive
+1064,English,idiot,idiot,fool/stupid person,Don't be a idiot,vulgar,severe,profanity
+1065,Hindi,बकवास,bakwaas,nonsense (mild vulgar),जा यहाँ से बकवास,vulgar,moderate,insult
+1066,English,moron,moron,extreme fool,You stupid moron,vulgar,severe,sexual
+1067,English,motherfucker,motherfucker,extreme vulgar insult,You stupid motherfucker,vulgar,severe,expletive
+1068,Hindi,रण्डीबाज़,randibaz,womanizer/vulgar,क्या रण्डीबाज़ हो तुम,vulgar,severe,profanity
+1069,English,freak,freak,abnormal/strange person,Shut up you freak,vulgar,moderate,insult
+1070,Gujarati,ભ્રષ્ટ,bhrasht,wicked/evil,મોટો ભ્રષ્ટ છો,vulgar,severe,insult
+1071,Marathi,भडव्या,bhadavya,pimp (male insult),एकदम भडव्या आहे,vulgar,severe,profanity
+1072,Marathi,झवाड्या,zhavaadya,someone who has sex (male insult),गप रे झवाड्या,vulgar,severe,sexual
+1073,English,wanker,wanker,masturbator/idiot (British usage),You are a wanker,vulgar,mild,slur
+1074,Hindi,बदनसीब,badnasib,unlucky wretch,क्या बदनसीब हो तुम,vulgar,severe,slur
+1075,Marathi,उचापती,uchaapti,troublemaker,चल येथून उचापती,vulgar,moderate,sexual
+1076,Gujarati,ગધ્ધો,gadhho,donkey/big idiot,એકદમ ગધ્ધો છો,vulgar,mild,expletive
+1077,English,snake,snake,treacherous person,Don't be a snake,vulgar,mild,sexual
+1078,English,twat,twat,female genitalia/fool,You are a twat,vulgar,moderate,profanity
+1079,Gujarati,ઠોઠ,thoth,dull/blockhead,તારો ઠોઠ,vulgar,mild,expletive
+1080,English,imbecile,imbecile,very stupid person,Shut up you imbecile,vulgar,mild,expletive
+1081,Gujarati,ખલ,khal,villain,મોટો ખલ છો,vulgar,mild,profanity
+1082,Hindi,लफंगा,lafanga,rogue/street thug,ये लफंगा क्या कर रहा है,vulgar,moderate,sexual
+1083,Marathi,रांड,raand,prostitute/widow insult,साल्या रांड,vulgar,severe,sexual
+1084,English,damn,damn,mild expletive,What a damn,vulgar,moderate,insult
+1085,Gujarati,ઢોંગી,dhongi,hypocrite/fake,તારો ઢોંગી,vulgar,severe,profanity
+1086,English,stupid,stupid,lacking intelligence,Don't be a stupid,vulgar,mild,sexual
+1087,English,slut,slut,promiscuous female insult,What a slut,vulgar,moderate,insult
+1088,English,damn,damn,mild expletive,Such a damn,vulgar,moderate,sexual
+1089,Gujarati,ઘેટ,ghet,sheep/mindless follower,એકદમ ઘેટ છો,vulgar,mild,expletive
+1090,English,fucking,fucking,intensifier expletive,Such a fucking,vulgar,moderate,slur
+1091,Marathi,माकड,maakad,monkey/idiot,साल्या माकड,vulgar,moderate,insult
+1092,Hindi,फ़ालतू,faltu,worthless/useless,तू फ़ालतू है,vulgar,moderate,sexual
+1093,Gujarati,ભ્રષ્ટ,bhrasht,corrupt/depraved,અરે ભ્રષ્ટ,vulgar,moderate,sexual
+1094,English,shithead,shithead,stupid vulgar person,Such a shithead,vulgar,severe,insult
+1095,Gujarati,ઢ,dha,dunce/fool,શું ઢ છો,vulgar,severe,insult
+1096,Gujarati,ભટક્તો,bhatakto,wanderer/vagrant,તારો ભટક્તો,vulgar,severe,expletive
+1097,Marathi,डोंबल,dombal,navel (used as insult),तू डोंबल आहेस,vulgar,mild,slur
+1098,Marathi,डोंबल,dombal,navel (used as insult),चल येथून डोंबल,vulgar,severe,expletive
+1099,Marathi,खड्यात जा,khadyaat ja,go to hell (lit: go in a pit),साल्या खड्यात जा,vulgar,severe,expletive
+1100,Gujarati,ભ્રષ્ટાચારી,bhrashtachaari,corrupt individual,મોટો ભ્રષ્ટાચારી છો,vulgar,moderate,insult
+1101,Hindi,घटिया,ghatiya,cheap/low quality,बंद कर घटिया,vulgar,mild,expletive
+1102,Marathi,बदमाश,badmaash,criminal/ruffian,तू बदमाश आहेस,vulgar,mild,sexual
+1103,English,god damn,god damn,religious expletive,What a god damn,vulgar,mild,slur
+1104,Gujarati,ગુંડો,gundo,thug/gangster,અરે ગુંડો,vulgar,mild,expletive
+1105,Hindi,बदतमीज़,badtameez,ill-mannered/rude,ये बदतमीज़ क्या कर रहा है,vulgar,moderate,insult
+1106,English,pervert,pervert,sexually deviant person,You absolute pervert,vulgar,moderate,expletive
+1107,Gujarati,ઘેટ,ghet,sheep/mindless follower,ચૂપ ઘેટ,vulgar,severe,insult
+1108,Hindi,फ़ालतू,faltu,worthless/useless,अरे फ़ालतू,vulgar,moderate,expletive
+1109,English,hell,hell,mild expletive,What a hell,vulgar,mild,slur
+1110,English,cunt,cunt,female genitalia/insult,What a cunt,vulgar,moderate,slur
+1111,Gujarati,ચોર,chor,thief,અરે ચોર,vulgar,mild,profanity
+1112,English,trash,trash,worthless/rubbish person,Get lost you trash,vulgar,moderate,insult
+1113,Hindi,घटिया,ghatiya,cheap/low quality,ये घटिया क्या कर रहा है,vulgar,mild,slur
+1114,Gujarati,ઠગ,thag,swindler/fraudster,આ ઠગ શું કરે છે,vulgar,moderate,sexual
+1115,Hindi,उल्लू,ullu,owl/idiot,अरे उल्लू,vulgar,mild,insult
+1116,Hindi,बकवास,bakwaas,nonsense (mild vulgar),ये बकवास क्या कर रहा है,vulgar,severe,sexual
+1117,Hindi,गांड,gaand,buttocks/anus,तेरी गांड,vulgar,mild,sexual
+1118,Gujarati,ધૂર્ત,dhurt,cunning/sly,શું ધૂર્ત છો,vulgar,severe,expletive
+1119,Hindi,चूत,chut,female genitalia,जा यहाँ से चूत,vulgar,mild,expletive
+1120,Hindi,घटिया,ghatiya,cheap/low quality,बड़ा घटिया है तू,vulgar,moderate,insult
+1121,Marathi,घोटाळेबाज,ghotaalebaz,scammer/fraudster,अरे घोटाळेबाज,vulgar,severe,insult
+1122,Marathi,टोणगा,tonga,stupid/blockhead,तुझा टोणगा,vulgar,moderate,slur
+1123,Gujarati,ઊંટ,uunt,camel/stubborn idiot,શું ઊંટ છો,vulgar,severe,slur
+1124,Gujarati,ભ્રષ્ટ,bhrasht,wicked/evil,શું ભ્રષ્ટ છો,vulgar,moderate,sexual
+1125,Marathi,पाजी,paaji,scoundrel,एकदम पाजी आहे,vulgar,moderate,expletive
+1126,Gujarati,ઊઠ,uuth,get up/worthless person,ચૂપ ઊઠ,vulgar,severe,slur
+1127,Gujarati,ફૂદી,phudi,female genitalia,તારો ફૂદી,vulgar,moderate,profanity
+1128,Gujarati,ચળ,chal,cunning/sly person,સાળા ચળ,vulgar,severe,insult
+1129,Marathi,मूर्ख,murkh,fool/idiot,तुझा मूर्ख,vulgar,mild,insult
+1130,Gujarati,ઘટીયો,ghatiyo,cheap/low quality,અરે ઘટીયો,vulgar,mild,insult
+1131,Marathi,रांड,raand,prostitute/widow insult,हा रांड काय करतोय,vulgar,severe,expletive
+1132,Hindi,उल्लू,ullu,owl/idiot,एकदम उल्लू है,vulgar,moderate,slur
+1133,English,creep,creep,unsettling/disgusting person,Shut up you creep,vulgar,severe,slur
+1134,Gujarati,ભ્રષ્ટ,bhrasht,wicked/evil,જા અહીંથી ભ્રષ્ટ,vulgar,severe,profanity
+1135,Marathi,दगड,dagad,stone/blockhead,काय दगड आहेस तू,vulgar,mild,profanity
+1136,Gujarati,ગુંડો,gundo,thug/gangster,સાળા ગુંડો,vulgar,mild,sexual
+1137,Marathi,डुकर,dukar,pig (insult),एकदम डुकर आहे,vulgar,severe,expletive
+1138,Hindi,लौड़ा,lauda,male genitalia,तू लौड़ा है,vulgar,mild,profanity
+1139,English,bloody hell,bloody hell,British expletive used in India,Total bloody hell you are,vulgar,moderate,profanity
+1140,English,bloody,bloody,British vulgar intensifier,Don't be a bloody,vulgar,mild,insult
+1141,English,dumbass,dumbass,stupid person,Total dumbass you are,vulgar,moderate,slur
+1142,Gujarati,ભૂંડ,bhuund,pig (insult),સાળા ભૂંડ,vulgar,mild,expletive
+1143,English,screw you,screw you,rude dismissal,Don't be a screw you,vulgar,moderate,expletive
+1144,Gujarati,ઢોળ,dhol,lazy/useless,અરે ઢોળ,vulgar,mild,insult
+1145,Gujarati,ઘેટો,gheto,sheep/follower insult,સાળા ઘેટો,vulgar,mild,expletive
+1146,Gujarati,ભટક્તો,bhatakto,wanderer/vagrant,ચૂપ ભટક્તો,vulgar,severe,expletive
+1147,English,go to hell,go to hell,rude dismissal,Total go to hell you are,vulgar,moderate,slur
+1148,Marathi,रांड,raand,prostitute/widow insult,तू रांड आहेस,vulgar,mild,expletive
+1149,Gujarati,ઘેટ,ghet,sheep/mindless follower,મોટો ઘેટ છો,vulgar,severe,profanity
+1150,Marathi,वेडा,veda,crazy/mad,गप रे वेडा,vulgar,moderate,insult
+1151,Hindi,हरामी,harami,bastard/scoundrel,अरे हरामी,vulgar,mild,expletive
+1152,Marathi,टवाळ,tavaal,mischief-maker/rogue,हा टवाळ काय करतोय,vulgar,mild,insult
+1153,Hindi,लंड,land,male genitalia,जा यहाँ से लंड,vulgar,severe,slur
+1154,English,fucker,fucker,general vulgar insult,Don't be a fucker,vulgar,mild,insult
+1155,Hindi,बहनचोद,bahanchod,sister abuser,अरे बहनचोद,vulgar,severe,expletive
+1156,English,slut,slut,promiscuous female insult,Shut up you slut,vulgar,moderate,slur
+1157,Marathi,कुत्रा,kutraa,dog (insult),गप रे कुत्रा,vulgar,moderate,sexual
+1158,Gujarati,સાળો,saalo,brother-in-law (insult),શું સાળો છો,vulgar,severe,profanity
+1159,Gujarati,બગડેલો,bagdelo,spoiled/corrupt person,જા અહીંથી બગડેલો,vulgar,moderate,sexual
+1160,Hindi,हरामज़ादा,haramzada,illegitimate/bastard,तू हरामज़ादा है,vulgar,severe,profanity
+1161,Gujarati,ભૂ,bhu,blockhead (regional),તારો ભૂ,vulgar,moderate,slur
+1162,Hindi,लौड़ा,lauda,male genitalia,क्या लौड़ा हो तुम,vulgar,moderate,profanity
+1163,Gujarati,ઠઠ,thath,pompous/arrogant fool,જા અહીંથી ઠઠ,vulgar,severe,profanity
+1164,Marathi,कुत्रा,kutraa,dog (insult),काय कुत्रा आहेस तू,vulgar,mild,profanity
+1165,Gujarati,ઘટીયો,ghatiyo,cheap/low quality,ચૂપ ઘટીયો,vulgar,moderate,profanity
+1166,Marathi,हलकट,halkat,lowlife/scoundrel,काय हलकट आहेस तू,vulgar,moderate,sexual
+1167,Marathi,कमी नालायक,kami naalaayak,low/worthless person,चल येथून कमी नालायक,vulgar,moderate,expletive
+1168,Gujarati,ગૂ,gu,feces/excrement,તારો ગૂ,vulgar,moderate,sexual
+1169,Marathi,चिल्लर,chillar,small change/petty person,हा चिल्लर काय करतोय,vulgar,mild,expletive
+1170,English,sisterfucker,sisterfucker,India-specific vulgar insult,You absolute sisterfucker,vulgar,mild,profanity
+1171,Marathi,उचापती,uchaapti,troublemaker,एकदम उचापती आहे,vulgar,severe,sexual
+1172,English,cock,cock,male genitalia,Don't be a cock,vulgar,moderate,profanity
+1173,Marathi,सुटलेला,sutlela,escaped (derogatory),चल येथून सुटलेला,vulgar,mild,insult
+1174,English,shit,shit,feces/expletive,Get lost you shit,vulgar,moderate,insult
+1175,English,loser,loser,failure/worthless person,Get lost you loser,vulgar,mild,profanity
+1176,English,fucking,fucking,intensifier expletive,Shut up you fucking,vulgar,severe,insult
+1177,Marathi,साल्या,saalya,brother-in-law (insult),मोठा साल्या आहे,vulgar,mild,insult
+1178,Gujarati,ઠોઠ,thoth,dull/blockhead,સાળા ઠોઠ,vulgar,moderate,insult
+1179,Gujarati,ભ્રષ્ટ,bhrasht,corrupt/depraved,જા અહીંથી ભ્રષ્ટ,vulgar,moderate,sexual
+1180,Hindi,रद्दी,raddi,trash/garbage,एकदम रद्दी है,vulgar,severe,slur
+1181,English,bullshit,bullshit,nonsense/lies,Stop being a bullshit,vulgar,mild,profanity
+1182,English,hell,hell,mild expletive,Don't be a hell,vulgar,moderate,sexual
+1183,Marathi,कुत्र्या,kutrya,son of a dog,चल येथून कुत्र्या,vulgar,severe,slur
+1184,Hindi,साला,saala,brother-in-law (used as insult),जा यहाँ से साला,vulgar,moderate,insult
+1185,Hindi,गांड,gaand,buttocks/anus,बड़ा गांड है तू,vulgar,moderate,slur
+1186,Hindi,दुष्ट,dusht,wicked/evil,जा यहाँ से दुष्ट,vulgar,severe,expletive
+1187,Hindi,साला,saala,brother-in-law (used as insult),क्या साला हो तुम,vulgar,severe,slur
+1188,Hindi,निकम्मा,nikamma,useless/worthless,बंद कर निकम्मा,vulgar,mild,slur
+1189,Hindi,लौड़ा,lauda,male genitalia,बड़ा लौड़ा है तू,vulgar,moderate,insult
+1190,English,cunt,cunt,female genitalia/insult,Get lost you cunt,vulgar,moderate,insult
+1191,Marathi,लुच्चा,luchcha,rogue/cunning scoundrel,अरे लुच्चा,vulgar,severe,sexual
+1192,English,damn,damn,mild expletive,Total damn you are,vulgar,mild,insult
+1193,Marathi,भोसडीच्या,bhosadichya,vulgar insult,तुझा भोसडीच्या,vulgar,moderate,sexual
+1194,Hindi,चिनाल,chinal,promiscuous woman,बड़ा चिनाल है तू,vulgar,mild,profanity
+1195,Hindi,बेवकूफ,bewakoof,stupid/fool,अरे बेवकूफ,vulgar,moderate,slur
+1196,Gujarati,ભડવો,bhadvo,pimp (male insult),ચૂપ ભડવો,vulgar,moderate,expletive
+1197,English,imbecile,imbecile,very stupid person,What a imbecile,vulgar,severe,profanity
+1198,Marathi,हरामखोर,haaramkhor,bastard/scoundrel,काय हरामखोर आहेस तू,vulgar,severe,insult
+1199,Hindi,टट्टी,tatti,feces,साला टट्टी,vulgar,moderate,slur
+1200,Marathi,भोसडीच्या,bhosadichya,vulgar insult,तू भोसडीच्या आहेस,vulgar,moderate,profanity
+1201,Gujarati,ભૂ,bhu,blockhead (regional),એકદમ ભૂ છો,vulgar,severe,slur
+1202,English,stupid,stupid,lacking intelligence,Total stupid you are,vulgar,mild,insult
+1203,Gujarati,નાલાયક,naalaayak,worthless/useless,જા અહીંથી નાલાયક,vulgar,moderate,expletive
+1204,Gujarati,બદમાશ,badmaash,criminal/ruffian,સાળા બદમાશ,vulgar,mild,sexual
+1205,English,rat,rat,traitor/snitch,Such a rat,vulgar,severe,sexual
+1206,Marathi,पाजी,paaji,scoundrel,चल येथून पाजी,vulgar,mild,insult
+1207,Hindi,धंधेवाली,dhandhewaali,prostitute,अरे धंधेवाली,vulgar,moderate,profanity
+1208,English,bloody hell,bloody hell,British expletive used in India,Such a bloody hell,vulgar,mild,profanity
+1209,Gujarati,ખલ,khal,villain,આ ખલ શું કરે છે,vulgar,moderate,sexual
+1210,Hindi,अधर्मी,adharmee,immoral/sinner,तू अधर्मी है,vulgar,moderate,sexual
+1211,Marathi,झवाड्या,zhavaadya,someone who has sex (male insult),एकदम झवाड्या आहे,vulgar,mild,insult
+1212,Gujarati,ભોસડો,bhosdo,vulgar insult,તારો ભોસડો,vulgar,mild,profanity
+1213,Marathi,टोणगा,tonga,stupid/blockhead,साल्या टोणगा,vulgar,severe,profanity
+1214,Gujarati,ભૂત,bhut,ghost/idiot,શું ભૂત છો,vulgar,mild,sexual
+1215,Hindi,पागल,paagal,crazy/insane,बड़ा पागल है तू,vulgar,severe,insult
+1216,Marathi,भटक्या,bhatakya,wanderer/vagrant,काय भटक्या आहेस तू,vulgar,mild,sexual
+1217,Hindi,बकवास,bakwaas,nonsense (mild vulgar),क्या बकवास हो तुम,vulgar,severe,sexual
+1218,Hindi,भड़वा,bhadwa,pimp/male insult,क्या भड़वा हो तुम,vulgar,mild,sexual
+1219,English,twat,twat,female genitalia/fool,You stupid twat,vulgar,mild,insult
+1220,Hindi,भोसड़ीके,bhosadike,vulgar insult,तेरी भोसड़ीके,vulgar,mild,sexual
+1221,Hindi,मूर्ख,murkh,fool/idiot,क्या मूर्ख हो तुम,vulgar,moderate,insult
+1222,Hindi,चिनाल,chinal,promiscuous woman,एकदम चिनाल है,vulgar,mild,profanity
+1223,Gujarati,ઠોઠ,thoth,dull/blockhead,એકદમ ઠોઠ છો,vulgar,mild,slur
+1224,English,motherfucker,motherfucker,extreme vulgar insult,You are a motherfucker,vulgar,mild,slur
+1225,Gujarati,ઠઠ,thath,pompous/arrogant fool,તું ઠઠ છો,vulgar,mild,profanity
+1226,Marathi,हलकट,halkat,lowlife/scoundrel,मोठा हलकट आहे,vulgar,severe,profanity
+1227,Gujarati,ગૂ,gu,feces/excrement,અરે ગૂ,vulgar,severe,sexual
+1228,Marathi,पाजी,paaji,scoundrel,गप रे पाजी,vulgar,mild,expletive
+1229,Marathi,नशेबाज,nashebaz,drunkard/addict,तू नशेबाज आहेस,vulgar,moderate,insult
+1230,Hindi,नालायक,naalaayak,worthless/incompetent,तू नालायक है,vulgar,severe,slur
+1231,Marathi,झवाड्या,zhavaadya,someone who has sex (male insult),तुझा झवाड्या,vulgar,moderate,sexual
+1232,English,rascal,rascal,mischievous/dishonest person,Such a rascal,vulgar,moderate,insult
+1233,Gujarati,સડેલો,sadelo,rotten/corrupt person,અરે સડેલો,vulgar,severe,slur
+1234,English,snake,snake,treacherous person,Total snake you are,vulgar,moderate,sexual
+1235,Gujarati,ગધ્ધો,gadhho,donkey/big idiot,તું ગધ્ધો છો,vulgar,moderate,slur
+1236,Marathi,चिल्लर,chillar,small change/petty person,एकदम चिल्लर आहे,vulgar,mild,profanity
+1237,English,screw you,screw you,rude dismissal,You stupid screw you,vulgar,mild,insult
+1238,Marathi,उंदीर,undir,rat/sneaky person,साल्या उंदीर,vulgar,severe,sexual
+1239,English,jerk,jerk,rude/obnoxious person,Get lost you jerk,vulgar,mild,slur
+1240,Gujarati,ઢોંગી,dhongi,hypocrite/fake,મોટો ઢોંગી છો,vulgar,severe,profanity
+1241,Hindi,अवारा,awaara,vagrant/lowlife,बड़ा अवारा है तू,vulgar,mild,slur
+1242,Gujarati,ઠોઠ,thoth,dull/blockhead,આ ઠોઠ શું કરે છે,vulgar,moderate,expletive
+1243,Marathi,उचापती,uchaapti,troublemaker,मोठा उचापती आहे,vulgar,mild,sexual
+1244,Hindi,फुदी,phudi,female genitalia (regional),ये फुदी क्या कर रहा है,vulgar,mild,slur
+1245,English,god damn,god damn,religious expletive,Total god damn you are,vulgar,severe,slur
+1246,Marathi,अडाणी,adaani,uneducated/ignorant (derogatory),मोठा अडाणी आहे,vulgar,mild,slur
+1247,Hindi,लौड़ा,lauda,male genitalia,जा यहाँ से लौड़ा,vulgar,severe,profanity
+1248,English,asshole,asshole,anus/vulgar insult,Such a asshole,vulgar,moderate,profanity
+1249,Marathi,दगड,dagad,stone/blockhead,मोठा दगड आहे,vulgar,severe,slur
+1250,English,bloody hell,bloody hell,British expletive used in India,Stop being a bloody hell,vulgar,severe,profanity
+1251,Hindi,दुष्ट,dusht,wicked/evil,ये दुष्ट क्या कर रहा है,vulgar,severe,profanity
+1252,Marathi,टोणगा,tonga,stupid/blockhead,हा टोणगा काय करतोय,vulgar,severe,sexual
+1253,Hindi,गुंडा,gunda,thug/gangster,अरे गुंडा,vulgar,moderate,sexual
+1254,English,slut,slut,promiscuous female insult,Get lost you slut,vulgar,moderate,profanity
+1255,Gujarati,ઊઠ,uuth,good-for-nothing,આ ઊઠ શું કરે છે,vulgar,severe,profanity
+1256,English,turd,turd,feces/contemptible person,You stupid turd,vulgar,moderate,slur
+1257,Gujarati,ગુંડો,gundo,thug/gangster,તું ગુંડો છો,vulgar,moderate,sexual
+1258,Hindi,चूत,chut,female genitalia,तेरी चूत,vulgar,severe,insult
+1259,Marathi,चिल्लर,chillar,small change/petty person,मोठा चिल्लर आहे,vulgar,severe,sexual
+1260,Marathi,लवडा,lavdaa,male genitalia,गप रे लवडा,vulgar,severe,profanity
+1261,Gujarati,ભ્રષ્ટાચારી,bhrashtachaari,corrupt individual,જા અહીંથી ભ્રષ્ટાચારી,vulgar,mild,sexual
+1262,Gujarati,ઉઠમણું,uthamanun,one who runs away,તું ઉઠમણું છો,vulgar,mild,profanity
+1263,English,pussy,pussy,female genitalia/coward,What a pussy,vulgar,mild,profanity
+1264,Gujarati,ભૂંડ,bhuund,pig (insult),એકદમ ભૂંડ છો,vulgar,severe,profanity
+1265,Marathi,घोटाळेबाज,ghotaalebaz,scammer/fraudster,तुझा घोटाळेबाज,vulgar,severe,insult
+1266,Hindi,झाटू,jhaatu,pubic hair (insult),क्या झाटू हो तुम,vulgar,severe,profanity
+1267,Marathi,भोसडीच्या,bhosadichya,vulgar insult,गप रे भोसडीच्या,vulgar,mild,expletive
+1268,English,moron,moron,extreme fool,Such a moron,vulgar,severe,sexual
+1269,English,pervert,pervert,sexually deviant person,What a pervert,vulgar,severe,profanity
+1270,Hindi,रंडी,randi,prostitute/female insult,साला रंडी,vulgar,moderate,profanity
+1271,Marathi,चोर,chor,thief,अरे चोर,vulgar,mild,sexual
+1272,English,pervert,pervert,sexually deviant person,Stop being a pervert,vulgar,moderate,sexual
+1273,Hindi,चूत,chut,female genitalia,तू चूत है,vulgar,mild,profanity
+1274,English,cunt,cunt,female genitalia/insult,Total cunt you are,vulgar,mild,slur
+1275,Marathi,कुत्र्या,kutrya,son of a dog,साल्या कुत्र्या,vulgar,mild,expletive
+1276,English,cock,cock,male genitalia,You absolute cock,vulgar,moderate,profanity
+1277,Marathi,फुदी,phudee,female genitalia,साल्या फुदी,vulgar,severe,expletive
+1278,English,bastardo,bastardo,anglicized bastard,What a bastardo,vulgar,moderate,insult
+1279,Gujarati,ઘેટો,gheto,sheep/follower insult,જા અહીંથી ઘેટો,vulgar,severe,sexual
+1280,Gujarati,સાળો,saalo,brother-in-law (insult),મોટો સાળો છો,vulgar,moderate,slur
+1281,Marathi,रस्त्यावरचा,rastaavarchaa,street person (derogatory),तुझा रस्त्यावरचा,vulgar,severe,slur
+1282,Hindi,कलमुंही,kalmuhi,dark-faced (female insult),बंद कर कलमुंही,vulgar,severe,expletive
+1283,English,bitch,bitch,female insult,You absolute bitch,vulgar,severe,sexual
+1284,English,bloody,bloody,British vulgar intensifier,You absolute bloody,vulgar,moderate,insult
+1285,Gujarati,ઠોઠ,thoth,dull/blockhead,જા અહીંથી ઠોઠ,vulgar,moderate,slur
+1286,Marathi,घोटाळेबाज,ghotaalebaz,scammer/fraudster,साल्या घोटाळेबाज,vulgar,moderate,expletive
+1287,English,crap,crap,feces/rubbish (mild),You are a crap,vulgar,mild,insult
+1288,Gujarati,ગુંડો,gundo,thug/gangster,આ ગુંડો શું કરે છે,vulgar,severe,expletive
+1289,Hindi,बेशरम,besharam,shameless,एकदम बेशरम है,vulgar,mild,profanity
+1290,Gujarati,રાંડ,raand,prostitute/widow insult,ચૂપ રાંડ,vulgar,mild,profanity
+1291,English,snake,snake,treacherous person,You absolute snake,vulgar,moderate,insult
+1292,Gujarati,લૌડો,laudo,male genitalia,એકદમ લૌડો છો,vulgar,moderate,slur
+1293,Marathi,पाजी,paaji,scoundrel,काय पाजी आहेस तू,vulgar,mild,profanity
+1294,Marathi,मेल्या,melya,dead one (curse),चल येथून मेल्या,vulgar,mild,insult
+1295,Hindi,बदनसीब,badnasib,unlucky wretch,एकदम बदनसीब है,vulgar,mild,profanity
+1296,Marathi,फुदी,phudee,female genitalia,तू फुदी आहेस,vulgar,severe,insult
+1297,Hindi,पापी,paapi,sinner,साला पापी,vulgar,severe,sexual
+1298,Marathi,डोंबल,dombal,navel (used as insult),गप रे डोंबल,vulgar,mild,sexual
+1299,Marathi,वेडा,veda,crazy/mad,साल्या वेडा,vulgar,severe,insult
+1300,English,fucking,fucking,intensifier expletive,You are a fucking,vulgar,severe,expletive
+1301,English,hell,hell,mild expletive,Get lost you hell,vulgar,moderate,slur
+1302,English,bullshit,bullshit,nonsense/lies,You are a bullshit,vulgar,severe,expletive
+1303,English,hell,hell,mild expletive,Stop being a hell,vulgar,moderate,sexual
+1304,English,son of a bitch,son of a bitch,insult targeting mother,What a son of a bitch,vulgar,severe,expletive
+1305,Marathi,दुष्ट,dusht,wicked/evil,अरे दुष्ट,vulgar,severe,sexual
+1306,Hindi,पाजी,paaji,rogue/scoundrel,क्या पाजी हो तुम,vulgar,severe,slur
+1307,English,motherfucker,motherfucker,extreme vulgar insult,Get lost you motherfucker,vulgar,moderate,profanity
+1308,English,wanker,wanker,masturbator/idiot (British usage),Shut up you wanker,vulgar,moderate,expletive
+1309,English,asshole,asshole,anus/vulgar insult,You stupid asshole,vulgar,severe,profanity
+1310,Gujarati,ભૂત,bhut,ghost/idiot,મોટો ભૂત છો,vulgar,severe,slur
+1311,Hindi,नालायक,naalaayak,worthless/incompetent,एकदम नालायक है,vulgar,mild,insult
+1312,Gujarati,ધૂર્ત,dhurt,cunning/sly,તારો ધૂર્ત,vulgar,mild,sexual
+1313,English,screw you,screw you,rude dismissal,Such a screw you,vulgar,mild,expletive
+1314,English,pussy,pussy,female genitalia/coward,Don't be a pussy,vulgar,mild,sexual
+1315,English,slut,slut,promiscuous female insult,You absolute slut,vulgar,severe,insult
+1316,Gujarati,ભ્રષ્ટ,bhrasht,wicked/evil,અરે ભ્રષ્ટ,vulgar,moderate,expletive
+1317,Hindi,दल्ला,dalla,pimp,बंद कर दल्ला,vulgar,moderate,insult
+1318,English,crap,crap,feces/rubbish (mild),You stupid crap,vulgar,moderate,sexual
+1319,English,crap,crap,feces/rubbish (mild),Total crap you are,vulgar,moderate,profanity
+1320,English,cunt,cunt,female genitalia/insult,Such a cunt,vulgar,moderate,slur
+1321,Marathi,कुत्रा,kutraa,dog (insult),साल्या कुत्रा,vulgar,mild,expletive
+1322,Hindi,अवारा,awaara,vagrant/lowlife,बंद कर अवारा,vulgar,severe,insult
+1323,Gujarati,ભૂ,bhu,blockhead (regional),ચૂપ ભૂ,vulgar,moderate,profanity
+1324,Marathi,कुत्रा,kutraa,dog (insult),हा कुत्रा काय करतोय,vulgar,severe,profanity
+1325,Gujarati,ઢોંગી,dhongi,hypocrite/fake,અરે ઢોંગી,vulgar,mild,slur
+1326,English,creep,creep,unsettling/disgusting person,What a creep,vulgar,mild,sexual
+1327,Gujarati,રાંડ,raand,prostitute/widow insult,આ રાંડ શું કરે છે,vulgar,mild,sexual
+1328,Marathi,चोर,chor,thief,एकदम चोर आहे,vulgar,moderate,expletive
+1329,Hindi,बदमाश,badmaash,criminal/ruffian,तू बदमाश है,vulgar,severe,expletive
+1330,Gujarati,ઉઠમણું,uthamanun,one who runs away,મોટો ઉઠમણું છો,vulgar,severe,slur
+1331,English,trash,trash,worthless/rubbish person,Stop being a trash,vulgar,severe,slur
+1332,Marathi,दारूबाज,daarubaaz,drunkard,एकदम दारूबाज आहे,vulgar,severe,sexual
+1333,English,son of a bitch,son of a bitch,insult targeting mother,You are a son of a bitch,vulgar,severe,expletive
+1334,Marathi,चोर,chor,thief,चल येथून चोर,vulgar,moderate,profanity
+1335,Gujarati,ઉઠમણું,uthamanun,one who runs away,અરે ઉઠમણું,vulgar,moderate,insult
+1336,English,bitch,bitch,female insult,Don't be a bitch,vulgar,mild,insult
+1337,Hindi,मूर्ख,murkh,fool/idiot,तेरी मूर्ख,vulgar,severe,expletive
+1338,Hindi,झाटू,jhaatu,pubic hair (insult),बड़ा झाटू है तू,vulgar,moderate,sexual
+1339,Gujarati,ડફોળ,dafol,idiot/blockhead,અરે ડફોળ,vulgar,severe,slur
+1340,English,cunt,cunt,female genitalia/insult,Stop being a cunt,vulgar,mild,profanity
+1341,English,bastardo,bastardo,anglicized bastard,Stop being a bastardo,vulgar,moderate,profanity
+1342,Hindi,बदमाश,badmaash,criminal/ruffian,एकदम बदमाश है,vulgar,severe,sexual
+1343,Marathi,दारूबाज,daarubaaz,drunkard,अरे दारूबाज,vulgar,mild,insult
+1344,Hindi,गधा,gadha,donkey/idiot,अरे गधा,vulgar,severe,expletive
+1345,Marathi,लवडा,lavdaa,male genitalia,तुझा लवडा,vulgar,mild,profanity
+1346,Hindi,दुष्ट,dusht,wicked/evil,बड़ा दुष्ट है तू,vulgar,mild,sexual
+1347,Hindi,गदहा,gadha,stupid/donkey,बंद कर गदहा,vulgar,severe,sexual
+1348,English,whore,whore,prostitute/female insult,Total whore you are,vulgar,mild,profanity
+1349,English,douchebag,douchebag,obnoxious person,You absolute douchebag,vulgar,mild,expletive
+1350,Marathi,बहिणीचा,bahineecha,sister abuser,एकदम बहिणीचा आहे,vulgar,moderate,sexual
+1351,Gujarati,રાંડ,raand,prostitute/widow insult,જા અહીંથી રાંડ,vulgar,moderate,insult
+1352,English,go to hell,go to hell,rude dismissal,Shut up you go to hell,vulgar,severe,slur
+1353,Marathi,आंधळा,aandhla,blind (used as insult),तू आंधळा आहेस,vulgar,moderate,insult
+1354,Gujarati,ગાંડ,gaand,buttocks/anus,આ ગાંડ શું કરે છે,vulgar,mild,slur
+1355,Hindi,पाजी,paaji,rogue/scoundrel,अरे पाजी,vulgar,severe,sexual
+1356,English,motherfucker,motherfucker,extreme vulgar insult,Such a motherfucker,vulgar,mild,profanity
+1357,English,fucker,fucker,general vulgar insult,Shut up you fucker,vulgar,moderate,expletive
+1358,Marathi,पातकी,paatki,sinful/immoral,अरे पातकी,vulgar,severe,profanity
+1359,Marathi,मूर्ख,murkh,fool/idiot,अरे मूर्ख,vulgar,severe,profanity
+1360,English,twat,twat,female genitalia/fool,Stop being a twat,vulgar,moderate,expletive
+1361,Gujarati,ઉઠાઈ ગીર,uthai gir,pickpocket/lowlife,સાળા ઉઠાઈ ગીર,vulgar,moderate,profanity
+1362,English,douchebag,douchebag,obnoxious person,Don't be a douchebag,vulgar,moderate,sexual
+1363,English,fucking,fucking,intensifier expletive,You absolute fucking,vulgar,severe,expletive
+1364,Gujarati,લફંગો,lafango,rogue/street thug,જા અહીંથી લફંગો,vulgar,moderate,expletive
+1365,Gujarati,ભોસડો,bhosdo,vulgar insult,જા અહીંથી ભોસડો,vulgar,severe,insult
+1366,Hindi,कुत्ता,kutta,dog (used as insult),साला कुत्ता,vulgar,mild,expletive
+1367,Gujarati,બેશરમ,besharam,shameless,ચૂપ બેશરમ,vulgar,severe,insult
+1368,Marathi,मूर्ख,murkh,fool/idiot,हा मूर्ख काय करतोय,vulgar,severe,insult
+1369,Hindi,बेवकूफ,bewakoof,stupid/fool,तेरी बेवकूफ,vulgar,severe,sexual
+1370,Marathi,अडाणी,adaani,uneducated/ignorant (derogatory),अरे अडाणी,vulgar,severe,sexual
+1371,Hindi,सूअर,suar,pig (used as insult),जा यहाँ से सूअर,vulgar,mild,sexual
+1372,Marathi,शेण,shen,animal dung,अरे शेण,vulgar,severe,expletive
+1373,Marathi,नशेबाज,nashebaz,drunkard/addict,गप रे नशेबाज,vulgar,severe,profanity
+1374,English,creep,creep,unsettling/disgusting person,You stupid creep,vulgar,moderate,expletive
+1375,Hindi,गांड,gaand,buttocks/anus,अरे गांड,vulgar,moderate,sexual
+1376,Gujarati,લૌડો,laudo,male genitalia,જા અહીંથી લૌડો,vulgar,mild,profanity
+1377,Gujarati,સડેલો,sadelo,rotten/corrupt person,સાળા સડેલો,vulgar,moderate,profanity
+1378,Hindi,लंड,land,male genitalia,क्या लंड हो तुम,vulgar,moderate,insult
+1379,Marathi,ओबडधोबड,obaddhobad,clumsy/uncouth,तू ओबडधोबड आहेस,vulgar,severe,sexual
+1380,Hindi,बदतमीज़,badtameez,ill-mannered/rude,एकदम बदतमीज़ है,vulgar,mild,slur
+1381,Marathi,माकड,maakad,monkey/idiot,अरे माकड,vulgar,moderate,slur
+1382,Hindi,मूत,moot,urine,जा यहाँ से मूत,vulgar,mild,profanity
+1383,Gujarati,ઢોળ,dhol,lazy/useless,આ ઢોળ શું કરે છે,vulgar,moderate,sexual
+1384,Hindi,चूतिया,chutiya,idiot/vulgar insult,एकदम चूतिया है,vulgar,severe,slur
+1385,Gujarati,ઉઠાઈ ગીર,uthai gir,pickpocket/lowlife,તારો ઉઠાઈ ગીર,vulgar,severe,insult
+1386,Gujarati,બગડેલો,bagdelo,spoiled/corrupt person,તું બગડેલો છો,vulgar,mild,sexual
+1387,Gujarati,કમીનો,kameeno,scoundrel/vile person,જા અહીંથી કમીનો,vulgar,severe,expletive
+1388,Hindi,मादरचोद,madarchod,mother abuser,एकदम मादरचोद है,vulgar,severe,slur
+1389,Marathi,माकड,maakad,monkey/idiot,गप रे माकड,vulgar,moderate,insult
+1390,Hindi,कमीना,kameena,scoundrel/vile person,बंद कर कमीना,vulgar,moderate,sexual
+1391,English,trash,trash,worthless/rubbish person,Total trash you are,vulgar,mild,profanity
+1392,English,douchebag,douchebag,obnoxious person,Stop being a douchebag,vulgar,severe,expletive
+1393,Gujarati,ઉઠાઈ,uthai,petty thief,સાળા ઉઠાઈ,vulgar,moderate,slur
+1394,Marathi,दुष्ट,dusht,wicked/evil,हा दुष्ट काय करतोय,vulgar,severe,slur
+1395,Marathi,कमी नालायक,kami naalaayak,low/worthless person,मोठा कमी नालायक आहे,vulgar,mild,slur
+1396,English,god damn,god damn,religious expletive,Shut up you god damn,vulgar,severe,sexual
+1397,English,dick,dick,male genitalia,You absolute dick,vulgar,mild,insult
+1398,Marathi,घाणेरडा,ghanerda,dirty/filthy person,गप रे घाणेरडा,vulgar,moderate,insult
+1399,Marathi,दारूबाज,daarubaaz,drunkard,काय दारूबाज आहेस तू,vulgar,severe,insult
+1400,Gujarati,બગડેલો,bagdelo,spoiled/corrupt person,સાળા બગડેલો,vulgar,mild,insult
+1401,Gujarati,બગડેલો,bagdelo,spoiled/corrupt person,શું બગડેલો છો,vulgar,mild,expletive
+1402,English,bitch,bitch,female insult,Such a bitch,vulgar,mild,expletive
+1403,Gujarati,ભડવો,bhadvo,pimp (male insult),શું ભડવો છો,vulgar,moderate,expletive
+1404,Gujarati,ગાંડ,gaand,buttocks/anus,ચૂપ ગાંડ,vulgar,severe,sexual
+1405,Gujarati,લૌડો,laudo,male genitalia,શું લૌડો છો,vulgar,moderate,slur
+1406,English,rat,rat,traitor/snitch,You absolute rat,vulgar,moderate,slur
+1407,Hindi,पागल,paagal,crazy/insane,साला पागल,vulgar,mild,sexual
+1408,Gujarati,બદમાશ,badmaash,criminal/ruffian,આ બદમાશ શું કરે છે,vulgar,moderate,insult
+1409,English,god damn,god damn,religious expletive,You are a god damn,vulgar,mild,sexual
+1410,English,fucker,fucker,general vulgar insult,You are a fucker,vulgar,moderate,insult
+1411,Marathi,भडव्या,bhadavya,pimp (male insult),अरे भडव्या,vulgar,mild,expletive
+1412,Hindi,मुंहझौंसी,munhjhonsi,burnt-face insult,एकदम मुंहझौंसी है,vulgar,mild,profanity
+1413,Hindi,दुष्ट,dusht,wicked/evil,बंद कर दुष्ट,vulgar,mild,slur
+1414,Gujarati,રાંડ,raand,prostitute/widow insult,તારો રાંડ,vulgar,severe,profanity
+1415,Marathi,पातकी,paatki,sinful/immoral,तुझा पातकी,vulgar,moderate,sexual
+1416,Gujarati,બેશરમ,besharam,shameless,અરે બેશરમ,vulgar,severe,slur
+1417,Gujarati,ગધેડો,gadhedo,donkey/idiot,એકદમ ગધેડો છો,vulgar,severe,expletive
+1418,Gujarati,ગધ્ધો,gadhho,donkey/big idiot,તારો ગધ્ધો,vulgar,mild,expletive
+1419,English,damn,damn,mild expletive,Don't be a damn,vulgar,severe,expletive
+1420,Hindi,गांड,gaand,buttocks/anus,क्या गांड हो तुम,vulgar,severe,sexual
+1421,English,go to hell,go to hell,rude dismissal,What a go to hell,vulgar,mild,sexual
+1422,Gujarati,હરામી,haraami,bastard/scoundrel,જા અહીંથી હરામી,vulgar,severe,profanity
+1423,Marathi,भटक्या,bhatakya,wanderer/vagrant,तू भटक्या आहेस,vulgar,mild,slur
+1424,Hindi,दुष्ट,dusht,wicked/evil,तेरी दुष्ट,vulgar,moderate,slur
+1425,Hindi,उल्लू,ullu,owl/idiot,जा यहाँ से उल्लू,vulgar,moderate,sexual
+1426,English,rat,rat,traitor/snitch,Don't be a rat,vulgar,severe,slur
+1427,Hindi,फ़ालतू,faltu,worthless/useless,साला फ़ालतू,vulgar,mild,sexual
+1428,Gujarati,ગધેડો,gadhedo,donkey/idiot,ચૂપ ગધેડો,vulgar,moderate,slur
+1429,English,god damn,god damn,religious expletive,Such a god damn,vulgar,severe,slur
+1430,Hindi,निकम्मा,nikamma,useless/worthless,अरे निकम्मा,vulgar,moderate,sexual
+1431,English,bloody,bloody,British vulgar intensifier,Stop being a bloody,vulgar,moderate,sexual
+1432,Hindi,अधर्मी,adharmee,immoral/sinner,बंद कर अधर्मी,vulgar,mild,slur
+1433,Gujarati,ભૂંડ,bhuund,pig (insult),મોટો ભૂંડ છો,vulgar,moderate,profanity
+1434,English,bastard,bastard,illegitimate/vulgar insult,Total bastard you are,vulgar,moderate,profanity
+1435,Gujarati,ઠોઠ,thoth,dull/blockhead,ચૂપ ઠોઠ,vulgar,moderate,profanity
+1436,Hindi,भड़वा,bhadwa,pimp/male insult,अरे भड़वा,vulgar,severe,insult
+1437,Marathi,दगड,dagad,stone/blockhead,तुझा दगड,vulgar,severe,sexual
+1438,Hindi,रण्डीबाज़,randibaz,womanizer/vulgar,तू रण्डीबाज़ है,vulgar,mild,sexual
+1439,Gujarati,ભડવો,bhadvo,pimp (male insult),મોટો ભડવો છો,vulgar,severe,insult
+1440,English,bitch,bitch,female insult,Stop being a bitch,vulgar,severe,slur
+1441,Hindi,बहनचोद,bahanchod,sister abuser,तेरी बहनचोद,vulgar,moderate,profanity
+1442,English,son of a bitch,son of a bitch,insult targeting mother,Such a son of a bitch,vulgar,moderate,sexual
+1443,English,cunt,cunt,female genitalia/insult,You are a cunt,vulgar,severe,slur
+1444,Hindi,नालायक,naalaayak,worthless/incompetent,बंद कर नालायक,vulgar,moderate,insult
+1445,Marathi,पातकी,paatki,sinful/immoral,एकदम पातकी आहे,vulgar,mild,profanity
+1446,Hindi,दुष्ट,dusht,wicked/evil,एकदम दुष्ट है,vulgar,mild,profanity
+1447,Marathi,अडाणी,adaani,uneducated/ignorant (derogatory),गप रे अडाणी,vulgar,mild,insult
+1448,Gujarati,ખલ,khal,villain,સાળા ખલ,vulgar,mild,slur
+1449,Marathi,घोटाळेबाज,ghotaalebaz,scammer/fraudster,मोठा घोटाळेबाज आहे,vulgar,mild,profanity
+1450,Gujarati,બગડેલો,bagdelo,spoiled/corrupt person,આ બગડેલો શું કરે છે,vulgar,severe,profanity
+1451,Gujarati,ખામ,khaam,raw/immature idiot,મોટો ખામ છો,vulgar,mild,insult
+1452,Marathi,भटक्या,bhatakya,wanderer/vagrant,गप रे भटक्या,vulgar,mild,profanity
+1453,Marathi,लवडा,lavdaa,male genitalia,चल येथून लवडा,vulgar,severe,expletive
+1454,Hindi,पागल,paagal,crazy/insane,ये पागल क्या कर रहा है,vulgar,mild,expletive
+1455,English,bastard,bastard,illegitimate/vulgar insult,What a bastard,vulgar,severe,expletive
+1456,English,scumbag,scumbag,despicable person,Don't be a scumbag,vulgar,mild,profanity
+1457,Marathi,डुकर,dukar,pig (insult),तू डुकर आहेस,vulgar,mild,sexual
+1458,Gujarati,ડફોળ,dafol,idiot/blockhead,મોટો ડફોળ છો,vulgar,mild,insult
+1459,Marathi,दगड,dagad,stone/blockhead,चल येथून दगड,vulgar,severe,insult
+1460,Marathi,आंधळा,aandhla,blind (used as insult),साल्या आंधळा,vulgar,moderate,insult
+1461,Hindi,कमीना,kameena,scoundrel/vile person,तेरी कमीना,vulgar,severe,slur
+1462,Marathi,लुच्चा,luchcha,rogue/cunning scoundrel,चल येथून लुच्चा,vulgar,moderate,profanity
+1463,English,moron,moron,extreme fool,Don't be a moron,vulgar,moderate,insult
+1464,English,whore,whore,prostitute/female insult,You stupid whore,vulgar,severe,profanity
+1465,Hindi,सूअर,suar,pig (used as insult),ये सूअर क्या कर रहा है,vulgar,severe,slur
+1466,Marathi,सुटलेला,sutlela,escaped (derogatory),अरे सुटलेला,vulgar,moderate,sexual
+1467,Marathi,सुटलेला,sutlela,escaped (derogatory),गप रे सुटलेला,vulgar,mild,expletive
+1468,Hindi,अधर्मी,adharmee,immoral/sinner,अरे अधर्मी,vulgar,severe,expletive
+1469,Gujarati,ડ્રગ,drug,drug addict,મોટો ડ્રગ છો,vulgar,mild,sexual
+1470,English,dick,dick,male genitalia,You stupid dick,vulgar,severe,sexual
+1471,English,dick,dick,male genitalia,Total dick you are,vulgar,mild,slur
+1472,Hindi,पागल,paagal,crazy/insane,तेरी पागल,vulgar,severe,expletive
+1473,Hindi,बेवकूफ,bewakoof,stupid/fool,क्या बेवकूफ हो तुम,vulgar,moderate,slur
+1474,Marathi,आईघाल्या,aaighaalya,mother abuser,एकदम आईघाल्या आहे,vulgar,mild,slur
+1475,Marathi,पाजी,paaji,scoundrel,अरे पाजी,vulgar,moderate,insult
+1476,Hindi,मूत,moot,urine,बंद कर मूत,vulgar,severe,sexual
+1477,Hindi,दल्ला,dalla,pimp,साला दल्ला,vulgar,severe,sexual
+1478,Marathi,खड्यात जा,khadyaat ja,go to hell (lit: go in a pit),हा खड्यात जा काय करतोय,vulgar,mild,insult
+1479,Gujarati,ભટક્તો,bhatakto,wanderer/vagrant,અરે ભટક્તો,vulgar,severe,profanity
+1480,Marathi,बदमाश,badmaash,criminal/ruffian,तुझा बदमाश,vulgar,mild,insult
+1481,Marathi,अडाणी,adaani,uneducated/ignorant (derogatory),काय अडाणी आहेस तू,vulgar,moderate,sexual
+1482,Marathi,बहिणीचा,bahineecha,sister abuser,तुझा बहिणीचा,vulgar,moderate,sexual
+1483,Marathi,खड्यात जा,khadyaat ja,go to hell (lit: go in a pit),तू खड्यात जा आहेस,vulgar,severe,slur
+1484,Marathi,घाणेरडा,ghanerda,dirty/filthy person,काय घाणेरडा आहेस तू,vulgar,severe,expletive
+1485,Marathi,नालायक,naalaayak,worthless/useless,अरे नालायक,vulgar,moderate,expletive
+1486,English,pussy,pussy,female genitalia/coward,Such a pussy,vulgar,moderate,insult
+1487,Gujarati,ભોસડો,bhosdo,vulgar insult,ચૂપ ભોસડો,vulgar,mild,profanity
+1488,Gujarati,ઉઠમણું,uthamanun,one who runs away,તારો ઉઠમણું,vulgar,mild,insult
+1489,Hindi,कुत्ता,kutta,dog (used as insult),एकदम कुत्ता है,vulgar,mild,profanity
+1490,Gujarati,બદમાશ,badmaash,criminal/ruffian,એકદમ બદમાશ છો,vulgar,mild,expletive
+1491,Marathi,आईघाल्या,aaighaalya,mother abuser,गप रे आईघाल्या,vulgar,moderate,sexual
+1492,Marathi,आईघाल्या,aaighaalya,mother abuser,तू आईघाल्या आहेस,vulgar,severe,insult
+1493,Marathi,ओबडधोबड,obaddhobad,clumsy/uncouth,तुझा ओबडधोबड,vulgar,mild,expletive
+1494,Hindi,उल्लू,ullu,owl/idiot,ये उल्लू क्या कर रहा है,vulgar,moderate,slur
+1495,Marathi,खड्यात जा,khadyaat ja,go to hell (lit: go in a pit),चल येथून खड्यात जा,vulgar,moderate,profanity
+1496,Marathi,हरामखोर,haaramkhor,bastard/scoundrel,गप रे हरामखोर,vulgar,severe,profanity
+1497,Marathi,भडव्या,bhadavya,pimp (male insult),गप रे भडव्या,vulgar,mild,sexual
+1498,Marathi,पातकी,paatki,sinful/immoral,मोठा पातकी आहे,vulgar,mild,profanity
+1499,English,jerk,jerk,rude/obnoxious person,What a jerk,vulgar,moderate,sexual
+1500,English,sisterfucker,sisterfucker,India-specific vulgar insult,Get lost you sisterfucker,vulgar,severe,slur
+1501,Gujarati,બગડેલો,bagdelo,spoiled/corrupt person,ચૂપ બગડેલો,vulgar,moderate,sexual
+1502,English,twat,twat,female genitalia/fool,Total twat you are,vulgar,moderate,expletive
+1503,Gujarati,ઘટીયો,ghatiyo,cheap/low quality,તું ઘટીયો છો,vulgar,moderate,slur
+1504,Gujarati,ઢોંગી,dhongi,hypocrite/fake,ચૂપ ઢોંગી,vulgar,mild,slur
+1505,Marathi,झवाड्या,zhavaadya,someone who has sex (male insult),चल येथून झवाड्या,vulgar,severe,sexual
+1506,Hindi,कुत्ता,kutta,dog (used as insult),बंद कर कुत्ता,vulgar,moderate,sexual
+1507,Gujarati,દારૂડો,daaRudo,drunkard,મોટો દારૂડો છો,vulgar,severe,insult
+1508,Hindi,बदनसीब,badnasib,unlucky wretch,जा यहाँ से बदनसीब,vulgar,moderate,slur
+1509,Marathi,भडव्या,bhadavya,pimp (male insult),तुझा भडव्या,vulgar,mild,sexual
+1510,Marathi,टवाळ,tavaal,mischief-maker/rogue,अरे टवाळ,vulgar,mild,profanity
+1511,English,bloody,bloody,British vulgar intensifier,Shut up you bloody,vulgar,mild,slur
+1512,Hindi,लफंगा,lafanga,rogue/street thug,जा यहाँ से लफंगा,vulgar,moderate,sexual
+1513,Marathi,बदमाश,badmaash,criminal/ruffian,हा बदमाश काय करतोय,vulgar,mild,profanity
+1514,Hindi,कमीना,kameena,scoundrel/vile person,ये कमीना क्या कर रहा है,vulgar,mild,sexual
+1515,English,son of a bitch,son of a bitch,insult targeting mother,Shut up you son of a bitch,vulgar,moderate,profanity
+1516,Gujarati,ઉઠાઈ ગીર,uthai gir,pickpocket/lowlife,અરે ઉઠાઈ ગીર,vulgar,moderate,slur
+1517,English,bastard,bastard,illegitimate/vulgar insult,Such a bastard,vulgar,mild,slur
+1518,Marathi,नालायक,naalaayak,worthless/useless,काय नालायक आहेस तू,vulgar,mild,expletive
+1519,Gujarati,ભૂત,bhut,ghost/idiot,સાળા ભૂત,vulgar,moderate,profanity
+1520,English,creep,creep,unsettling/disgusting person,You are a creep,vulgar,moderate,slur
+1521,English,son of a bitch,son of a bitch,insult targeting mother,Don't be a son of a bitch,vulgar,moderate,slur
+1522,Gujarati,ધૂર્ત,dhurt,cunning/sly,સાળા ધૂર્ત,vulgar,moderate,insult
+1523,Marathi,शेण,shen,animal dung,चल येथून शेण,vulgar,moderate,slur
+1524,English,dick,dick,male genitalia,You are a dick,vulgar,moderate,slur
+1525,Gujarati,ભટક્તો,bhatakto,wanderer/vagrant,મોટો ભટક્તો છો,vulgar,severe,profanity
+1526,Hindi,फुदी,phudi,female genitalia (regional),क्या फुदी हो तुम,vulgar,mild,expletive
+1527,Hindi,मूर्ख,murkh,fool/idiot,ये मूर्ख क्या कर रहा है,vulgar,severe,insult
+1528,Gujarati,લૌડો,laudo,male genitalia,તું લૌડો છો,vulgar,moderate,expletive
+1529,Marathi,हरामखोर,haaramkhor,bastard/scoundrel,मोठा हरामखोर आहे,vulgar,moderate,insult
+1530,Gujarati,ઘેટો,gheto,sheep/follower insult,મોટો ઘેટો છો,vulgar,moderate,sexual
+1531,Gujarati,હરામી,haraami,bastard/scoundrel,મોટો હરામી છો,vulgar,mild,profanity
+1532,Marathi,कुत्र्या,kutrya,son of a dog,हा कुत्र्या काय करतोय,vulgar,mild,insult
+1533,English,prick,prick,male genitalia/unpleasant person,You stupid prick,vulgar,severe,insult
+1534,English,damn,damn,mild expletive,You stupid damn,vulgar,mild,expletive
+1535,English,stupid,stupid,lacking intelligence,You are a stupid,vulgar,severe,profanity
+1536,English,snake,snake,treacherous person,Shut up you snake,vulgar,severe,slur
+1537,Gujarati,ઘટીયો,ghatiyo,cheap/low quality,શું ઘટીયો છો,vulgar,severe,profanity
+1538,Hindi,मादरचोद,madarchod,mother abuser,अरे मादरचोद,vulgar,moderate,sexual
+1539,Marathi,भटक्या,bhatakya,wanderer/vagrant,तुझा भटक्या,vulgar,moderate,sexual
+1540,Hindi,टट्टी,tatti,feces,तेरी टट्टी,vulgar,moderate,insult
+1541,Marathi,घाणेरडा,ghanerda,dirty/filthy person,अरे घाणेरडा,vulgar,mild,sexual
+1542,Marathi,हरामखोर,haaramkhor,bastard/scoundrel,तुझा हरामखोर,vulgar,moderate,profanity
+1543,Gujarati,ભ્રષ્ટાચારી,bhrashtachaari,corrupt individual,એકદમ ભ્રષ્ટાચારી છો,vulgar,moderate,profanity
+1544,Hindi,बेशरम,besharam,shameless,तेरी बेशरम,vulgar,moderate,insult
+1545,Marathi,दारूबाज,daarubaaz,drunkard,तू दारूबाज आहेस,vulgar,mild,profanity
+1546,Hindi,गधा,gadha,donkey/idiot,तेरी गधा,vulgar,moderate,expletive
+1547,English,god damn,god damn,religious expletive,Get lost you god damn,vulgar,mild,insult
+1548,Marathi,भोसडीच्या,bhosadichya,vulgar insult,मोठा भोसडीच्या आहे,vulgar,mild,insult
+1549,Hindi,बदतमीज़,badtameez,ill-mannered/rude,क्या बदतमीज़ हो तुम,vulgar,mild,slur
+1550,English,douchebag,douchebag,obnoxious person,Such a douchebag,vulgar,severe,sexual
+1551,English,scoundrel,scoundrel,dishonest/unscrupulous person,Stop being a scoundrel,vulgar,severe,slur
+1552,Gujarati,બગડેલો,bagdelo,spoiled/corrupt person,મોટો બગડેલો છો,vulgar,moderate,profanity
+1553,English,loser,loser,failure/worthless person,You absolute loser,vulgar,mild,profanity
+1554,Gujarati,ખલ,khal,villain,તારો ખલ,vulgar,mild,profanity
+1555,Marathi,नशेबाज,nashebaz,drunkard/addict,हा नशेबाज काय करतोय,vulgar,moderate,expletive
+1556,Hindi,लंड,land,male genitalia,बंद कर लंड,vulgar,mild,sexual
+1557,Hindi,चूतिया,chutiya,idiot/vulgar insult,बंद कर चूतिया,vulgar,severe,sexual
+1558,Gujarati,ઘેટો,gheto,sheep/follower insult,તું ઘેટો છો,vulgar,mild,profanity
+1559,Gujarati,બેશરમ,besharam,shameless,સાળા બેશરમ,vulgar,moderate,slur
+1560,Hindi,कुत्ता,kutta,dog (used as insult),क्या कुत्ता हो तुम,vulgar,severe,expletive
+1561,Gujarati,કૂતરો,kuutro,dog (insult),મોટો કૂતરો છો,vulgar,moderate,slur
+1562,English,jerk,jerk,rude/obnoxious person,You absolute jerk,vulgar,moderate,expletive
+1563,Marathi,टवाळ,tavaal,mischief-maker/rogue,साल्या टवाळ,vulgar,mild,expletive
+1564,Hindi,चूत,chut,female genitalia,ये चूत क्या कर रहा है,vulgar,severe,slur
+1565,English,bullshit,bullshit,nonsense/lies,Don't be a bullshit,vulgar,severe,insult
+1566,Hindi,गांड,gaand,buttocks/anus,ये गांड क्या कर रहा है,vulgar,moderate,slur
+1567,Hindi,चूत,chut,female genitalia,बंद कर चूत,vulgar,severe,slur
+1568,Hindi,चूतिया,chutiya,idiot/vulgar insult,तेरी चूतिया,vulgar,moderate,slur
+1569,Marathi,शेण,shen,animal dung,हा शेण काय करतोय,vulgar,severe,profanity
+1570,Gujarati,ભ્રષ્ટાચારી,bhrashtachaari,corrupt individual,તું ભ્રષ્ટાચારી છો,vulgar,mild,expletive
+1571,English,crap,crap,feces/rubbish (mild),Such a crap,vulgar,severe,expletive
+1572,Gujarati,ખલ,khal,villain,ચૂપ ખલ,vulgar,severe,expletive
+1573,Marathi,टवाळ,tavaal,mischief-maker/rogue,एकदम टवाळ आहे,vulgar,severe,profanity
+1574,Hindi,पागल,paagal,crazy/insane,क्या पागल हो तुम,vulgar,severe,profanity
+1575,Marathi,कुत्रा,kutraa,dog (insult),मोठा कुत्रा आहे,vulgar,severe,slur
+1576,Hindi,बदतमीज़,badtameez,ill-mannered/rude,तेरी बदतमीज़,vulgar,moderate,sexual
+1577,Marathi,आईघाल्या,aaighaalya,mother abuser,हा आईघाल्या काय करतोय,vulgar,mild,slur
+1578,Marathi,डोंबल,dombal,navel (used as insult),एकदम डोंबल आहे,vulgar,mild,insult
+1579,Marathi,गांड,gaand,buttocks/anus,काय गांड आहेस तू,vulgar,mild,slur
+1580,Gujarati,ગાંડ,gaand,buttocks/anus,તારો ગાંડ,vulgar,severe,expletive
+1581,Gujarati,ભડવો,bhadvo,pimp (male insult),અરે ભડવો,vulgar,moderate,insult
+1582,Marathi,रस्त्यावरचा,rastaavarchaa,street person (derogatory),मोठा रस्त्यावरचा आहे,vulgar,mild,sexual
+1583,Gujarati,ઠગ,thag,swindler/fraudster,શું ઠગ છો,vulgar,moderate,profanity
+1584,Marathi,मेल्या,melya,dead one (curse),तू मेल्या आहेस,vulgar,mild,slur
+1585,Marathi,डुकर,dukar,pig (insult),मोठा डुकर आहे,vulgar,mild,expletive
+1586,Hindi,बेवकूफ,bewakoof,stupid/fool,एकदम बेवकूफ है,vulgar,severe,sexual
+1587,Hindi,उल्लू,ullu,owl/idiot,साला उल्लू,vulgar,severe,slur
+1588,Hindi,भोसड़ीके,bhosadike,vulgar insult,साला भोसड़ीके,vulgar,moderate,sexual
+1589,Gujarati,ઢ,dha,dunce/fool,અરે ઢ,vulgar,severe,sexual
+1590,Gujarati,ગધેડો,gadhedo,donkey/idiot,અરે ગધેડો,vulgar,moderate,insult
+1591,English,fuck,fuck,sexual expletive,Shut up you fuck,vulgar,mild,insult
+1592,English,prick,prick,male genitalia/unpleasant person,Shut up you prick,vulgar,mild,insult
+1593,Gujarati,ભ્રમ,bhram,delusional person,તું ભ્રમ છો,vulgar,severe,expletive
+1594,Hindi,चूत,chut,female genitalia,एकदम चूत है,vulgar,severe,expletive
+1595,Gujarati,ડફોળ,dafol,idiot/blockhead,એકદમ ડફોળ છો,vulgar,severe,slur
+1596,Gujarati,ગાંડ,gaand,buttocks/anus,તું ગાંડ છો,vulgar,moderate,sexual
+1597,Marathi,आंधळा,aandhla,blind (used as insult),एकदम आंधळा आहे,vulgar,mild,expletive
+1598,Marathi,नशेबाज,nashebaz,drunkard/addict,अरे नशेबाज,vulgar,mild,sexual
+1599,Hindi,कलमुंही,kalmuhi,dark-faced (female insult),तू कलमुंही है,vulgar,severe,expletive
+1600,English,creep,creep,unsettling/disgusting person,Total creep you are,vulgar,mild,slur
+1601,English,fuck,fuck,sexual expletive,What a fuck,vulgar,moderate,expletive
+1602,Gujarati,કમીનો,kameeno,scoundrel/vile person,મોટો કમીનો છો,vulgar,severe,sexual
+1603,Hindi,रण्डीबाज़,randibaz,womanizer/vulgar,ये रण्डीबाज़ क्या कर रहा है,vulgar,mild,profanity
+1604,Gujarati,ધૂર્ત,dhurt,cunning/sly,મોટો ધૂર્ત છો,vulgar,moderate,expletive
+1605,Hindi,लौड़ा,lauda,male genitalia,एकदम लौड़ा है,vulgar,severe,expletive
+1606,Marathi,वेडा,veda,crazy/mad,काय वेडा आहेस तू,vulgar,mild,slur
+1607,Marathi,लवडा,lavdaa,male genitalia,मोठा लवडा आहे,vulgar,moderate,expletive
+1608,Marathi,लवडा,lavdaa,male genitalia,एकदम लवडा आहे,vulgar,severe,sexual
+1609,Marathi,खड्यात जा,khadyaat ja,go to hell (lit: go in a pit),मोठा खड्यात जा आहे,vulgar,moderate,slur
+1610,Marathi,मूर्ख,murkh,fool/idiot,तू मूर्ख आहेस,vulgar,severe,insult
+1611,Hindi,हरामज़ादा,haramzada,illegitimate/bastard,बड़ा हरामज़ादा है तू,vulgar,severe,expletive
+1612,Hindi,दल्ला,dalla,pimp,क्या दल्ला हो तुम,vulgar,severe,profanity
+1613,Marathi,खुनशी,khunshi,malicious/vindictive,काय खुनशी आहेस तू,vulgar,moderate,expletive
+1614,Hindi,रंडी,randi,prostitute/female insult,अरे रंडी,vulgar,mild,slur
+1615,Gujarati,ઊઠ,uuth,get up/worthless person,આ ઊઠ શું કરે છે,vulgar,mild,slur
+1616,English,rascal,rascal,mischievous/dishonest person,Stop being a rascal,vulgar,severe,sexual
+1617,Marathi,भोसडीच्या,bhosadichya,vulgar insult,काय भोसडीच्या आहेस तू,vulgar,severe,slur
+1618,Marathi,लवडा,lavdaa,male genitalia,साल्या लवडा,vulgar,moderate,sexual
+1619,Gujarati,ભ્રષ્ટ,bhrasht,corrupt/depraved,મોટો ભ્રષ્ટ છો,vulgar,severe,sexual
+1620,Marathi,खुनशी,khunshi,malicious/vindictive,अरे खुनशी,vulgar,severe,sexual
+1621,English,pig,pig,greedy/dirty person,What a pig,vulgar,severe,profanity
+1622,Marathi,साल्या,saalya,brother-in-law (insult),हा साल्या काय करतोय,vulgar,mild,insult
+1623,English,trash,trash,worthless/rubbish person,What a trash,vulgar,mild,slur
+1624,Marathi,डोंबल,dombal,navel (used as insult),साल्या डोंबल,vulgar,moderate,sexual
+1625,English,wanker,wanker,masturbator/idiot (British usage),Don't be a wanker,vulgar,mild,insult
+1626,English,shit,shit,feces/expletive,What a shit,vulgar,moderate,slur
+1627,Marathi,रस्त्यावरचा,rastaavarchaa,street person (derogatory),साल्या रस्त्यावरचा,vulgar,mild,sexual
+1628,English,stupid,stupid,lacking intelligence,Shut up you stupid,vulgar,moderate,insult
+1629,Marathi,सुटलेला,sutlela,escaped (derogatory),तुझा सुटलेला,vulgar,mild,sexual
+1630,Gujarati,સાળો,saalo,brother-in-law (insult),આ સાળો શું કરે છે,vulgar,mild,sexual
+1631,Marathi,चोर,chor,thief,तू चोर आहेस,vulgar,severe,sexual
+1632,English,moron,moron,extreme fool,You absolute moron,vulgar,moderate,slur
+1633,English,go to hell,go to hell,rude dismissal,Such a go to hell,vulgar,mild,profanity
+1634,Gujarati,ગધેડો,gadhedo,donkey/idiot,મોટો ગધેડો છો,vulgar,moderate,slur
+1635,Gujarati,ઉઠાઈ ગીર,uthai gir,pickpocket/lowlife,એકદમ ઉઠાઈ ગીર છો,vulgar,severe,slur
+1636,Hindi,भोसड़ीके,bhosadike,vulgar insult,एकदम भोसड़ीके है,vulgar,severe,slur
+1637,Marathi,डुकर,dukar,pig (insult),चल येथून डुकर,vulgar,mild,expletive
+1638,Marathi,टोणगा,tonga,stupid/blockhead,अरे टोणगा,vulgar,mild,sexual
+1639,English,moron,moron,extreme fool,Stop being a moron,vulgar,severe,slur
+1640,Hindi,पागल,paagal,crazy/insane,बंद कर पागल,vulgar,moderate,profanity
+1641,Hindi,मूत,moot,urine,तेरी मूत,vulgar,mild,slur
+1642,Hindi,चूतिया,chutiya,idiot/vulgar insult,ये चूतिया क्या कर रहा है,vulgar,mild,expletive
+1643,Marathi,कुत्र्या,kutrya,son of a dog,काय कुत्र्या आहेस तू,vulgar,moderate,profanity
+1644,Hindi,सूअर,suar,pig (used as insult),बंद कर सूअर,vulgar,mild,profanity
+1645,English,whore,whore,prostitute/female insult,Get lost you whore,vulgar,mild,slur
+1646,Gujarati,ઢોંગી,dhongi,hypocrite/fake,જા અહીંથી ઢોંગી,vulgar,severe,sexual
+1647,Marathi,हलकट,halkat,lowlife/scoundrel,चल येथून हलकट,vulgar,severe,slur
+1648,English,pig,pig,greedy/dirty person,Such a pig,vulgar,mild,profanity
+1649,Gujarati,ધૂર્ત,dhurt,cunning/sly,અરે ધૂર્ત,vulgar,mild,profanity
+1650,English,whore,whore,prostitute/female insult,Shut up you whore,vulgar,severe,sexual
+1651,Gujarati,ઊંટ,uunt,camel/stubborn idiot,આ ઊંટ શું કરે છે,vulgar,severe,insult
+1652,English,rascal,rascal,mischievous/dishonest person,Get lost you rascal,vulgar,moderate,profanity
+1653,Gujarati,ધૂર્ત,dhurt,cunning/sly,જા અહીંથી ધૂર્ત,vulgar,severe,slur
+1654,Gujarati,ભૂત,bhut,ghost/idiot,તું ભૂત છો,vulgar,mild,profanity
+1655,Marathi,रस्त्यावरचा,rastaavarchaa,street person (derogatory),तू रस्त्यावरचा आहेस,vulgar,severe,profanity
+1656,English,trash,trash,worthless/rubbish person,Such a trash,vulgar,moderate,insult
+1657,Marathi,पाजी,paaji,scoundrel,मोठा पाजी आहे,vulgar,severe,sexual
+1658,Marathi,रांड,raand,prostitute/widow insult,अरे रांड,vulgar,moderate,profanity
+1659,Gujarati,ખલ,khal,villain,અરે ખલ,vulgar,mild,sexual
+1660,Hindi,बेशरम,besharam,shameless,अरे बेशरम,vulgar,moderate,slur
+1661,English,loser,loser,failure/worthless person,You are a loser,vulgar,mild,slur
+1662,Marathi,बहिणीचा,bahineecha,sister abuser,अरे बहिणीचा,vulgar,moderate,sexual
+1663,Gujarati,નાલાયક,naalaayak,worthless/useless,સાળા નાલાયક,vulgar,mild,insult
+1664,English,motherfucking,motherfucking,intensifier expletive,Such a motherfucking,vulgar,severe,insult
+1665,Hindi,अवारा,awaara,vagrant/lowlife,तेरी अवारा,vulgar,mild,insult
+1666,Hindi,अधर्मी,adharmee,immoral/sinner,साला अधर्मी,vulgar,moderate,sexual
+1667,Hindi,चूतिया,chutiya,idiot/vulgar insult,अरे चूतिया,vulgar,severe,sexual
+1668,Hindi,कुत्ता,kutta,dog (used as insult),तू कुत्ता है,vulgar,moderate,expletive
+1669,Hindi,रद्दी,raddi,trash/garbage,क्या रद्दी हो तुम,vulgar,moderate,slur
+1670,Marathi,गाढव,gaadav,donkey/idiot,तू गाढव आहेस,vulgar,mild,slur
+1671,Hindi,पाजी,paaji,rogue/scoundrel,जा यहाँ से पाजी,vulgar,severe,sexual
+1672,Gujarati,ગધ્ધો,gadhho,donkey/big idiot,ચૂપ ગધ્ધો,vulgar,moderate,slur
+1673,Hindi,लफंगा,lafanga,rogue/street thug,साला लफंगा,vulgar,mild,insult
+1674,Hindi,मादरचोद,madarchod,mother abuser,साला मादरचोद,vulgar,mild,slur
+1675,English,scumbag,scumbag,despicable person,Stop being a scumbag,vulgar,moderate,expletive
+1676,Marathi,हरामी,haraami,bastard/scoundrel,काय हरामी आहेस तू,vulgar,moderate,insult
+1677,Gujarati,ભોસડો,bhosdo,vulgar insult,અરે ભોસડો,vulgar,moderate,expletive
+1678,Marathi,पाजी,paaji,scoundrel,तुझा पाजी,vulgar,mild,sexual
+1679,Hindi,कमीना,kameena,scoundrel/vile person,साला कमीना,vulgar,mild,profanity
+1680,Marathi,घाणेरडा,ghanerda,dirty/filthy person,मोठा घाणेरडा आहे,vulgar,severe,expletive
+1681,English,creep,creep,unsettling/disgusting person,Don't be a creep,vulgar,severe,slur
+1682,Gujarati,ઘટીયો,ghatiyo,cheap/low quality,એકદમ ઘટીયો છો,vulgar,mild,profanity
+1683,Marathi,उंदीर,undir,rat/sneaky person,चल येथून उंदीर,vulgar,severe,sexual
+1684,English,hell,hell,mild expletive,Such a hell,vulgar,mild,insult
+1685,Hindi,बकवास,bakwaas,nonsense (mild vulgar),अरे बकवास,vulgar,mild,insult
+1686,Marathi,माकड,maakad,monkey/idiot,एकदम माकड आहे,vulgar,severe,sexual
+1687,Marathi,हरामखोर,haaramkhor,bastard/scoundrel,हा हरामखोर काय करतोय,vulgar,severe,expletive
+1688,English,motherfucking,motherfucking,intensifier expletive,You are a motherfucking,vulgar,mild,profanity
+1689,Gujarati,બેશરમ,besharam,shameless,એકદમ બેશરમ છો,vulgar,mild,profanity
+1690,Hindi,बकवास,bakwaas,nonsense (mild vulgar),एकदम बकवास है,vulgar,severe,insult
+1691,Marathi,चिल्लर,chillar,small change/petty person,तू चिल्लर आहेस,vulgar,mild,profanity
+1692,Hindi,साला,saala,brother-in-law (used as insult),तू साला है,vulgar,moderate,slur
+1693,Hindi,बदतमीज़,badtameez,ill-mannered/rude,बड़ा बदतमीज़ है तू,vulgar,mild,expletive
+1694,English,stupid,stupid,lacking intelligence,Get lost you stupid,vulgar,moderate,profanity
+1695,Gujarati,કૂતરો,kuutro,dog (insult),તારો કૂતરો,vulgar,severe,profanity
+1696,English,screw you,screw you,rude dismissal,What a screw you,vulgar,moderate,profanity
+1697,English,pervert,pervert,sexually deviant person,Don't be a pervert,vulgar,moderate,expletive
+1698,Marathi,सुटलेला,sutlela,escaped (derogatory),हा सुटलेला काय करतोय,vulgar,mild,sexual
+1699,Hindi,कमीना,kameena,scoundrel/vile person,जा यहाँ से कमीना,vulgar,moderate,slur
+1700,Marathi,दगड,dagad,stone/blockhead,गप रे दगड,vulgar,mild,slur
+1701,Marathi,खड्यात जा,khadyaat ja,go to hell (lit: go in a pit),एकदम खड्यात जा आहे,vulgar,severe,profanity
+1702,Gujarati,ભૂત,bhut,ghost/idiot,અરે ભૂત,vulgar,severe,profanity
+1703,English,moron,moron,extreme fool,Total moron you are,vulgar,mild,expletive
+1704,Marathi,वेडा,veda,crazy/mad,मोठा वेडा आहे,vulgar,moderate,profanity
+1705,Marathi,लुच्चा,luchcha,rogue/cunning scoundrel,तू लुच्चा आहेस,vulgar,severe,expletive
+1706,English,turd,turd,feces/contemptible person,What a turd,vulgar,mild,insult
+1707,Gujarati,ઢોંગી,dhongi,hypocrite/fake,સાળા ઢોંગી,vulgar,severe,slur
+1708,English,jackass,jackass,stupid/rude person,You are a jackass,vulgar,mild,sexual
+1709,Gujarati,ચોર,chor,thief,સાળા ચોર,vulgar,severe,profanity
+1710,Hindi,साला,saala,brother-in-law (used as insult),बड़ा साला है तू,vulgar,moderate,slur
+1711,Hindi,रण्डीबाज़,randibaz,womanizer/vulgar,अरे रण्डीबाज़,vulgar,mild,profanity
+1712,Marathi,आईघाल्या,aaighaalya,mother abuser,साल्या आईघाल्या,vulgar,moderate,slur
+1713,Gujarati,નાલાયક,naalaayak,worthless/useless,તું નાલાયક છો,vulgar,moderate,slur
+1714,Marathi,हलकट,halkat,lowlife/scoundrel,गप रे हलकट,vulgar,moderate,profanity
+1715,Gujarati,ઊંટ,uunt,camel/stubborn idiot,મોટો ઊંટ છો,vulgar,moderate,expletive
+1716,Hindi,झाटू,jhaatu,pubic hair (insult),अरे झाटू,vulgar,severe,expletive
+1717,Hindi,पाजी,paaji,rogue/scoundrel,बड़ा पाजी है तू,vulgar,moderate,profanity
+1718,Marathi,घाणेरडा,ghanerda,dirty/filthy person,एकदम घाणेरडा आहे,vulgar,moderate,expletive
+1719,Hindi,घटिया,ghatiya,cheap/low quality,क्या घटिया हो तुम,vulgar,severe,insult
+1720,Hindi,चिनाल,chinal,promiscuous woman,क्या चिनाल हो तुम,vulgar,mild,profanity
+1721,Marathi,डोंबल,dombal,navel (used as insult),हा डोंबल काय करतोय,vulgar,moderate,slur
+1722,Marathi,घोटाळेबाज,ghotaalebaz,scammer/fraudster,चल येथून घोटाळेबाज,vulgar,moderate,insult
+1723,Hindi,पागल,paagal,crazy/insane,जा यहाँ से पागल,vulgar,moderate,sexual
+1724,Gujarati,બેશરમ,besharam,shameless,તારો બેશરમ,vulgar,severe,expletive
+1725,Gujarati,ભ્રમ,bhram,delusional person,અરે ભ્રમ,vulgar,mild,sexual
+1726,Hindi,बदतमीज़,badtameez,ill-mannered/rude,अरे बदतमीज़,vulgar,mild,sexual
+1727,Gujarati,ઊઠ,uuth,get up/worthless person,શું ઊઠ છો,vulgar,mild,expletive
+1728,Hindi,फुदी,phudi,female genitalia (regional),बड़ा फुदी है तू,vulgar,moderate,profanity
+1729,Gujarati,ખામ,khaam,raw/immature idiot,ચૂપ ખામ,vulgar,mild,expletive
+1730,Hindi,घटिया,ghatiya,cheap/low quality,जा यहाँ से घटिया,vulgar,moderate,insult
+1731,Marathi,मेल्या,melya,dead one (curse),तुझा मेल्या,vulgar,moderate,slur
+1732,Hindi,हरामी,harami,bastard/scoundrel,साला हरामी,vulgar,moderate,slur
+1733,Hindi,सूअर,suar,pig (used as insult),तेरी सूअर,vulgar,moderate,slur
+1734,Gujarati,દારૂડો,daaRudo,drunkard,ચૂપ દારૂડો,vulgar,severe,profanity
+1735,English,pig,pig,greedy/dirty person,Stop being a pig,vulgar,moderate,expletive
+1736,Hindi,बदमाश,badmaash,criminal/ruffian,तेरी बदमाश,vulgar,severe,sexual
+1737,English,scumbag,scumbag,despicable person,Get lost you scumbag,vulgar,severe,profanity
+1738,Marathi,हरामखोर,haaramkhor,bastard/scoundrel,तू हरामखोर आहेस,vulgar,severe,profanity
+1739,Gujarati,ઊઠ,uuth,good-for-nothing,જા અહીંથી ઊઠ,vulgar,moderate,insult
+1740,Gujarati,ઉઠાઈ,uthai,petty thief,આ ઉઠાઈ શું કરે છે,vulgar,moderate,sexual
+1741,Hindi,भड़वा,bhadwa,pimp/male insult,एकदम भड़वा है,vulgar,severe,insult
+1742,English,douchebag,douchebag,obnoxious person,You are a douchebag,vulgar,severe,expletive
+1743,Hindi,गांड,gaand,buttocks/anus,बंद कर गांड,vulgar,moderate,insult
+1744,Hindi,बहनचोद,bahanchod,sister abuser,ये बहनचोद क्या कर रहा है,vulgar,moderate,profanity
+1745,Gujarati,બદમાશ,badmaash,criminal/ruffian,શું બદમાશ છો,vulgar,mild,insult
+1746,Hindi,धंधेवाली,dhandhewaali,prostitute,साला धंधेवाली,vulgar,moderate,sexual
+1747,Marathi,फुदी,phudee,female genitalia,गप रे फुदी,vulgar,moderate,profanity
+1748,English,hell,hell,mild expletive,You stupid hell,vulgar,severe,profanity
+1749,Hindi,पागल,paagal,crazy/insane,तू पागल है,vulgar,mild,expletive
+1750,Hindi,गुंडा,gunda,thug/gangster,ये गुंडा क्या कर रहा है,vulgar,severe,profanity
+1751,Hindi,मुंहझौंसी,munhjhonsi,burnt-face insult,बड़ा मुंहझौंसी है तू,vulgar,moderate,sexual
+1752,Marathi,दगड,dagad,stone/blockhead,अरे दगड,vulgar,severe,expletive
+1753,Gujarati,ભ્રષ્ટ,bhrasht,corrupt/depraved,સાળા ભ્રષ્ટ,vulgar,severe,expletive
+1754,Gujarati,ઊંટ,uunt,camel/stubborn idiot,તારો ઊંટ,vulgar,mild,expletive
+1755,Hindi,गुंडा,gunda,thug/gangster,साला गुंडा,vulgar,moderate,sexual
+1756,Marathi,डोंबल,dombal,navel (used as insult),मोठा डोंबल आहे,vulgar,severe,expletive
+1757,Marathi,खुनशी,khunshi,malicious/vindictive,तुझा खुनशी,vulgar,severe,expletive
+1758,English,jerk,jerk,rude/obnoxious person,Such a jerk,vulgar,mild,slur
+1759,Hindi,शैतान,shaitan,devil/evil,ये शैतान क्या कर रहा है,vulgar,mild,profanity
+1760,English,motherfucking,motherfucking,intensifier expletive,Shut up you motherfucking,vulgar,moderate,insult
+1761,Marathi,आईघाल्या,aaighaalya,mother abuser,अरे आईघाल्या,vulgar,mild,slur
+1762,Hindi,झाटू,jhaatu,pubic hair (insult),बंद कर झाटू,vulgar,severe,profanity
+1763,Hindi,बदतमीज़,badtameez,ill-mannered/rude,तू बदतमीज़ है,vulgar,mild,sexual
+1764,Gujarati,દારૂડો,daaRudo,drunkard,અરે દારૂડો,vulgar,moderate,slur
+1765,Hindi,लफंगा,lafanga,rogue/street thug,अरे लफंगा,vulgar,severe,insult
+1766,Hindi,लंड,land,male genitalia,बड़ा लंड है तू,vulgar,mild,profanity
+1767,Hindi,बहनचोद,bahanchod,sister abuser,जा यहाँ से बहनचोद,vulgar,mild,profanity
+1768,Gujarati,લફંગો,lafango,rogue/street thug,આ લફંગો શું કરે છે,vulgar,severe,slur
+1769,Marathi,टवाळ,tavaal,mischief-maker/rogue,मोठा टवाळ आहे,vulgar,severe,sexual
+1770,Hindi,फ़ालतू,faltu,worthless/useless,क्या फ़ालतू हो तुम,vulgar,severe,insult
+1771,Marathi,गांड,gaand,buttocks/anus,मोठा गांड आहे,vulgar,mild,sexual
+1772,Marathi,शेण,shen,animal dung,एकदम शेण आहे,vulgar,moderate,slur
+1773,English,slut,slut,promiscuous female insult,Such a slut,vulgar,moderate,expletive
+1774,Hindi,फ़ालतू,faltu,worthless/useless,ये फ़ालतू क्या कर रहा है,vulgar,severe,slur
+1775,Gujarati,ઢ,dha,dunce/fool,ચૂપ ઢ,vulgar,severe,insult
+1776,English,snake,snake,treacherous person,Get lost you snake,vulgar,severe,insult
+1777,Marathi,कुत्र्या,kutrya,son of a dog,एकदम कुत्र्या आहे,vulgar,moderate,slur
+1778,English,motherfucker,motherfucker,extreme vulgar insult,Shut up you motherfucker,vulgar,severe,expletive
+1779,Hindi,गधा,gadha,donkey/idiot,बंद कर गधा,vulgar,mild,sexual
+1780,Marathi,रांड,raand,prostitute/widow insult,एकदम रांड आहे,vulgar,moderate,slur
+1781,Hindi,पापी,paapi,sinner,अरे पापी,vulgar,mild,expletive
+1782,Gujarati,નાલાયક,naalaayak,worthless/useless,તારો નાલાયક,vulgar,moderate,profanity
+1783,Hindi,नालायक,naalaayak,worthless/incompetent,जा यहाँ से नालायक,vulgar,mild,insult
+1784,English,dumbass,dumbass,stupid person,You are a dumbass,vulgar,moderate,insult
+1785,Marathi,सुटलेला,sutlela,escaped (derogatory),साल्या सुटलेला,vulgar,moderate,sexual
+1786,English,imbecile,imbecile,very stupid person,Stop being a imbecile,vulgar,mild,insult
+1787,English,pervert,pervert,sexually deviant person,Such a pervert,vulgar,mild,expletive
+1788,Hindi,कुत्ता,kutta,dog (used as insult),तेरी कुत्ता,vulgar,moderate,insult
+1789,Marathi,घाणेरडा,ghanerda,dirty/filthy person,तुझा घाणेरडा,vulgar,mild,expletive
+1790,Hindi,लौड़ा,lauda,male genitalia,अरे लौड़ा,vulgar,mild,sexual
+1791,English,cock,cock,male genitalia,Shut up you cock,vulgar,severe,expletive
+1792,Hindi,हरामज़ादा,haramzada,illegitimate/bastard,तेरी हरामज़ादा,vulgar,mild,slur
+1793,English,turd,turd,feces/contemptible person,Stop being a turd,vulgar,moderate,slur
+1794,Hindi,रण्डीबाज़,randibaz,womanizer/vulgar,जा यहाँ से रण्डीबाज़,vulgar,mild,insult
+1795,English,bitch,bitch,female insult,Total bitch you are,vulgar,moderate,slur
+1796,English,fuck,fuck,sexual expletive,Total fuck you are,vulgar,moderate,expletive
+1797,Gujarati,કૂતરો,kuutro,dog (insult),અરે કૂતરો,vulgar,mild,slur
+1798,Gujarati,ઊઠ,uuth,good-for-nothing,સાળા ઊઠ,vulgar,moderate,slur
+1799,English,shithead,shithead,stupid vulgar person,You are a shithead,vulgar,severe,slur
+1800,Gujarati,ભૂત,bhut,ghost/idiot,એકદમ ભૂત છો,vulgar,mild,insult
+1801,English,stupid,stupid,lacking intelligence,Such a stupid,vulgar,severe,insult
+1802,Hindi,टट्टी,tatti,feces,बंद कर टट्टी,vulgar,moderate,slur
+1803,English,scoundrel,scoundrel,dishonest/unscrupulous person,Shut up you scoundrel,vulgar,mild,insult
+1804,Hindi,बेशरम,besharam,shameless,तू बेशरम है,vulgar,moderate,expletive
+1805,Gujarati,ડફોળ,dafol,idiot/blockhead,આ ડફોળ શું કરે છે,vulgar,severe,expletive
+1806,Marathi,कमी नालायक,kami naalaayak,low/worthless person,तुझा कमी नालायक,vulgar,moderate,profanity
+1807,Marathi,खुनशी,khunshi,malicious/vindictive,तू खुनशी आहेस,vulgar,severe,slur
+1808,English,son of a bitch,son of a bitch,insult targeting mother,Get lost you son of a bitch,vulgar,mild,sexual
+1809,Gujarati,ઠગ,thag,swindler/fraudster,ચૂપ ઠગ,vulgar,mild,profanity
+1810,English,cock,cock,male genitalia,Total cock you are,vulgar,moderate,insult
+1811,Hindi,हरामज़ादा,haramzada,illegitimate/bastard,क्या हरामज़ादा हो तुम,vulgar,mild,sexual
+1812,Hindi,कमीना,kameena,scoundrel/vile person,बड़ा कमीना है तू,vulgar,moderate,sexual
+1813,Hindi,धंधेवाली,dhandhewaali,prostitute,बंद कर धंधेवाली,vulgar,moderate,slur
+1814,Hindi,कलमुंही,kalmuhi,dark-faced (female insult),अरे कलमुंही,vulgar,severe,profanity
+1815,Hindi,कुत्ता,kutta,dog (used as insult),ये कुत्ता क्या कर रहा है,vulgar,severe,sexual
+1816,English,loser,loser,failure/worthless person,Stop being a loser,vulgar,moderate,profanity
+1817,Hindi,मादरचोद,madarchod,mother abuser,तू मादरचोद है,vulgar,mild,expletive
+1818,English,idiot,idiot,fool/stupid person,You stupid idiot,vulgar,severe,profanity
+1819,Gujarati,ભ્રષ્ટાચારી,bhrashtachaari,corrupt individual,અરે ભ્રષ્ટાચારી,vulgar,mild,profanity
+1820,Marathi,नशेबाज,nashebaz,drunkard/addict,एकदम नशेबाज आहे,vulgar,moderate,profanity
+1821,Marathi,अडाणी,adaani,uneducated/ignorant (derogatory),हा अडाणी काय करतोय,vulgar,mild,slur
+1822,Gujarati,સાળો,saalo,brother-in-law (insult),તું સાળો છો,vulgar,mild,expletive
+1823,English,dumbass,dumbass,stupid person,What a dumbass,vulgar,moderate,expletive
+1824,Marathi,मूर्ख,murkh,fool/idiot,गप रे मूर्ख,vulgar,moderate,expletive
+1825,Gujarati,ફૂદી,phudi,female genitalia,મોટો ફૂદી છો,vulgar,severe,sexual
+1826,Hindi,धंधेवाली,dhandhewaali,prostitute,ये धंधेवाली क्या कर रहा है,vulgar,severe,slur
+1827,Gujarati,ખામ,khaam,raw/immature idiot,તું ખામ છો,vulgar,mild,profanity
+1828,English,scoundrel,scoundrel,dishonest/unscrupulous person,Get lost you scoundrel,vulgar,mild,sexual
+1829,English,bastardo,bastardo,anglicized bastard,You stupid bastardo,vulgar,moderate,profanity
+1830,Hindi,हरामी,harami,bastard/scoundrel,क्या हरामी हो तुम,vulgar,mild,profanity
+1831,Marathi,दुष्ट,dusht,wicked/evil,चल येथून दुष्ट,vulgar,mild,profanity
+1832,Gujarati,કમીનો,kameeno,scoundrel/vile person,અરે કમીનો,vulgar,severe,insult
+1833,English,scumbag,scumbag,despicable person,You stupid scumbag,vulgar,severe,insult
+1834,Marathi,सुटलेला,sutlela,escaped (derogatory),काय सुटलेला आहेस तू,vulgar,mild,profanity
+1835,Marathi,दारूबाज,daarubaaz,drunkard,गप रे दारूबाज,vulgar,mild,expletive
+1836,English,hell,hell,mild expletive,Total hell you are,vulgar,moderate,slur
+1837,Hindi,मूत,moot,urine,क्या मूत हो तुम,vulgar,mild,expletive
+1838,Marathi,चोर,chor,thief,साल्या चोर,vulgar,moderate,sexual
+1839,Gujarati,રાંડ,raand,prostitute/widow insult,એકદમ રાંડ છો,vulgar,mild,slur
+1840,Marathi,रस्त्यावरचा,rastaavarchaa,street person (derogatory),एकदम रस्त्यावरचा आहे,vulgar,moderate,expletive
+1841,Marathi,माकड,maakad,monkey/idiot,चल येथून माकड,vulgar,moderate,sexual
+1842,Marathi,हरामखोर,haaramkhor,bastard/scoundrel,चल येथून हरामखोर,vulgar,severe,slur
+1843,English,pussy,pussy,female genitalia/coward,Stop being a pussy,vulgar,moderate,expletive
+1844,English,fucker,fucker,general vulgar insult,You stupid fucker,vulgar,moderate,profanity
+1845,English,dick,dick,male genitalia,Stop being a dick,vulgar,severe,expletive
+1846,Marathi,चोर,chor,thief,तुझा चोर,vulgar,mild,expletive
+1847,Gujarati,ગાંડ,gaand,buttocks/anus,મોટો ગાંડ છો,vulgar,moderate,profanity
+1848,English,bloody hell,bloody hell,British expletive used in India,What a bloody hell,vulgar,mild,sexual
+1849,English,idiot,idiot,fool/stupid person,You are a idiot,vulgar,moderate,expletive
+1850,Gujarati,કમીનો,kameeno,scoundrel/vile person,એકદમ કમીનો છો,vulgar,moderate,expletive
+1851,English,fuck,fuck,sexual expletive,Such a fuck,vulgar,mild,profanity
+1852,Hindi,रद्दी,raddi,trash/garbage,बंद कर रद्दी,vulgar,moderate,profanity
+1853,Gujarati,ચળ,chal,cunning/sly person,અરે ચળ,vulgar,mild,expletive
+1854,Gujarati,હરામી,haraami,bastard/scoundrel,અરે હરામી,vulgar,severe,slur
+1855,Gujarati,ઘેટ,ghet,sheep/mindless follower,તું ઘેટ છો,vulgar,mild,insult
+1856,Hindi,पाजी,paaji,rogue/scoundrel,एकदम पाजी है,vulgar,moderate,profanity
+1857,Hindi,बदमाश,badmaash,criminal/ruffian,क्या बदमाश हो तुम,vulgar,moderate,insult
+1858,Hindi,भड़वा,bhadwa,pimp/male insult,जा यहाँ से भड़वा,vulgar,mild,slur
+1859,Hindi,बदमाश,badmaash,criminal/ruffian,अरे बदमाश,vulgar,severe,profanity
+1860,Marathi,लुच्चा,luchcha,rogue/cunning scoundrel,काय लुच्चा आहेस तू,vulgar,severe,profanity
+1861,Gujarati,ભોસડો,bhosdo,vulgar insult,મોટો ભોસડો છો,vulgar,severe,slur
+1862,Hindi,घटिया,ghatiya,cheap/low quality,तेरी घटिया,vulgar,mild,slur
+1863,Marathi,घोटाळेबाज,ghotaalebaz,scammer/fraudster,काय घोटाळेबाज आहेस तू,vulgar,severe,expletive
+1864,Gujarati,ભ્રષ્ટાચારી,bhrashtachaari,corrupt individual,શું ભ્રષ્ટાચારી છો,vulgar,moderate,insult
+1865,Gujarati,ભ્રમ,bhram,delusional person,મોટો ભ્રમ છો,vulgar,moderate,sexual
+1866,Marathi,दगड,dagad,stone/blockhead,तू दगड आहेस,vulgar,mild,expletive
+1867,Marathi,आंधळा,aandhla,blind (used as insult),चल येथून आंधळा,vulgar,moderate,expletive
+1868,Marathi,बेईमान,beimaan,dishonest,साल्या बेईमान,vulgar,mild,expletive
+1869,Marathi,उंदीर,undir,rat/sneaky person,काय उंदीर आहेस तू,vulgar,moderate,expletive
+1870,Marathi,हरामी,haraami,bastard/scoundrel,तुझा हरामी,vulgar,severe,slur
+1871,Hindi,शैतान,shaitan,devil/evil,तू शैतान है,vulgar,severe,slur
+1872,English,bloody,bloody,British vulgar intensifier,Total bloody you are,vulgar,moderate,sexual
+1873,Marathi,टोणगा,tonga,stupid/blockhead,एकदम टोणगा आहे,vulgar,moderate,slur
+1874,Marathi,डुकर,dukar,pig (insult),काय डुकर आहेस तू,vulgar,moderate,expletive
+1875,Hindi,चूतिया,chutiya,idiot/vulgar insult,जा यहाँ से चूतिया,vulgar,severe,expletive
+1876,Hindi,हरामज़ादा,haramzada,illegitimate/bastard,जा यहाँ से हरामज़ादा,vulgar,mild,profanity
+1877,Gujarati,ભડવો,bhadvo,pimp (male insult),તારો ભડવો,vulgar,severe,expletive
+1878,English,scoundrel,scoundrel,dishonest/unscrupulous person,Total scoundrel you are,vulgar,severe,insult
+1879,Marathi,कुत्रा,kutraa,dog (insult),तू कुत्रा आहेस,vulgar,severe,expletive
+1880,English,bastard,bastard,illegitimate/vulgar insult,Get lost you bastard,vulgar,moderate,sexual
+1881,English,freak,freak,abnormal/strange person,What a freak,vulgar,severe,sexual
+1882,Marathi,बहिणीचा,bahineecha,sister abuser,मोठा बहिणीचा आहे,vulgar,severe,profanity
+1883,Gujarati,ડફોળ,dafol,idiot/blockhead,જા અહીંથી ડફોળ,vulgar,moderate,slur
+1884,English,bastard,bastard,illegitimate/vulgar insult,You absolute bastard,vulgar,severe,profanity
+1885,Marathi,बदमाश,badmaash,criminal/ruffian,साल्या बदमाश,vulgar,moderate,insult
+1886,Hindi,भोसड़ीके,bhosadike,vulgar insult,बड़ा भोसड़ीके है तू,vulgar,mild,sexual
+1887,Gujarati,ઊઠ,uuth,get up/worthless person,એકદમ ઊઠ છો,vulgar,severe,sexual
+1888,Gujarati,ઊંટ,uunt,camel/stubborn idiot,અરે ઊંટ,vulgar,moderate,slur
+1889,Gujarati,હરામી,haraami,bastard/scoundrel,એકદમ હરામી છો,vulgar,moderate,insult
+1890,Hindi,रंडी,randi,prostitute/female insult,जा यहाँ से रंडी,vulgar,severe,slur
+1891,English,asshole,asshole,anus/vulgar insult,Get lost you asshole,vulgar,mild,profanity
+1892,Hindi,निकम्मा,nikamma,useless/worthless,जा यहाँ से निकम्मा,vulgar,moderate,profanity
+1893,Marathi,कमी नालायक,kami naalaayak,low/worthless person,एकदम कमी नालायक आहे,vulgar,mild,slur
+1894,Gujarati,ઉઠમણું,uthamanun,one who runs away,એકદમ ઉઠમણું છો,vulgar,moderate,profanity
+1895,Hindi,चिनाल,chinal,promiscuous woman,अरे चिनाल,vulgar,moderate,slur
+1896,Marathi,भटक्या,bhatakya,wanderer/vagrant,हा भटक्या काय करतोय,vulgar,severe,expletive
+1897,English,pig,pig,greedy/dirty person,Total pig you are,vulgar,mild,profanity
+1898,English,go to hell,go to hell,rude dismissal,Stop being a go to hell,vulgar,severe,profanity
+1899,Hindi,गधा,gadha,donkey/idiot,जा यहाँ से गधा,vulgar,mild,slur
+1900,Gujarati,સડેલો,sadelo,rotten/corrupt person,એકદમ સડેલો છો,vulgar,severe,insult
+1901,Gujarati,ઉઠાઈ,uthai,petty thief,ચૂપ ઉઠાઈ,vulgar,mild,expletive
+1902,Marathi,भटक्या,bhatakya,wanderer/vagrant,एकदम भटक्या आहे,vulgar,severe,insult
+1903,Marathi,पातकी,paatki,sinful/immoral,साल्या पातकी,vulgar,mild,profanity
+1904,English,son of a bitch,son of a bitch,insult targeting mother,Total son of a bitch you are,vulgar,severe,profanity
+1905,Marathi,वेडा,veda,crazy/mad,अरे वेडा,vulgar,mild,slur
+1906,Hindi,रंडी,randi,prostitute/female insult,बंद कर रंडी,vulgar,severe,insult
+1907,Hindi,साला,saala,brother-in-law (used as insult),साला साला,vulgar,severe,expletive
+1908,Gujarati,રાંડ,raand,prostitute/widow insult,મોટો રાંડ છો,vulgar,severe,insult
+1909,English,pussy,pussy,female genitalia/coward,You are a pussy,vulgar,severe,profanity
+1910,English,trash,trash,worthless/rubbish person,You absolute trash,vulgar,severe,expletive
+1911,English,sisterfucker,sisterfucker,India-specific vulgar insult,Stop being a sisterfucker,vulgar,mild,slur
+1912,Gujarati,ડ્રગ,drug,drug addict,ચૂપ ડ્રગ,vulgar,moderate,insult
+1913,Hindi,बेशरम,besharam,shameless,बंद कर बेशरम,vulgar,severe,profanity
+1914,English,fuck,fuck,sexual expletive,Stop being a fuck,vulgar,mild,profanity
+1915,Hindi,बदमाश,badmaash,criminal/ruffian,बड़ा बदमाश है तू,vulgar,mild,insult
+1916,Hindi,गुंडा,gunda,thug/gangster,तू गुंडा है,vulgar,moderate,profanity
+1917,English,cock,cock,male genitalia,Get lost you cock,vulgar,moderate,slur
+1918,Hindi,उल्लू,ullu,owl/idiot,बड़ा उल्लू है तू,vulgar,moderate,slur
+1919,Gujarati,ગુંડો,gundo,thug/gangster,જા અહીંથી ગુંડો,vulgar,mild,insult
+1920,English,prick,prick,male genitalia/unpleasant person,Total prick you are,vulgar,moderate,expletive
+1921,Gujarati,ચળ,chal,cunning/sly person,આ ચળ શું કરે છે,vulgar,moderate,insult
+1922,Marathi,दुष्ट,dusht,wicked/evil,तुझा दुष्ट,vulgar,mild,slur
+1923,Hindi,मादरचोद,madarchod,mother abuser,तेरी मादरचोद,vulgar,moderate,insult
+1924,English,fucker,fucker,general vulgar insult,What a fucker,vulgar,severe,profanity
+1925,Hindi,फुदी,phudi,female genitalia (regional),एकदम फुदी है,vulgar,mild,slur
+1926,Hindi,कलमुंही,kalmuhi,dark-faced (female insult),तेरी कलमुंही,vulgar,mild,insult
+1927,Hindi,दल्ला,dalla,pimp,एकदम दल्ला है,vulgar,moderate,insult
+1928,English,wanker,wanker,masturbator/idiot (British usage),You absolute wanker,vulgar,severe,expletive
+1929,English,shithead,shithead,stupid vulgar person,What a shithead,vulgar,severe,sexual
+1930,Hindi,कलमुंही,kalmuhi,dark-faced (female insult),एकदम कलमुंही है,vulgar,moderate,insult
+1931,Hindi,पागल,paagal,crazy/insane,अरे पागल,vulgar,severe,profanity
+1932,Hindi,बदमाश,badmaash,criminal/ruffian,जा यहाँ से बदमाश,vulgar,moderate,sexual
+1933,Marathi,बेईमान,beimaan,dishonest,तू बेईमान आहेस,vulgar,severe,insult
+1934,Marathi,पातकी,paatki,sinful/immoral,गप रे पातकी,vulgar,mild,sexual
+1935,Gujarati,ખામ,khaam,raw/immature idiot,આ ખામ શું કરે છે,vulgar,severe,profanity
+1936,English,jackass,jackass,stupid/rude person,You absolute jackass,vulgar,mild,sexual
+1937,Marathi,गांड,gaand,buttocks/anus,अरे गांड,vulgar,mild,sexual
+1938,English,fucking,fucking,intensifier expletive,Don't be a fucking,vulgar,moderate,slur
+1939,Gujarati,ઉઠાઈ,uthai,petty thief,એકદમ ઉઠાઈ છો,vulgar,moderate,sexual
+1940,English,cunt,cunt,female genitalia/insult,You stupid cunt,vulgar,severe,insult
+1941,Gujarati,ભ્રષ્ટાચારી,bhrashtachaari,corrupt individual,સાળા ભ્રષ્ટાચારી,vulgar,severe,sexual
+1942,Gujarati,કૂતરો,kuutro,dog (insult),તું કૂતરો છો,vulgar,moderate,profanity
+1943,English,fuck,fuck,sexual expletive,Don't be a fuck,vulgar,severe,profanity
+1944,Hindi,घटिया,ghatiya,cheap/low quality,तू घटिया है,vulgar,mild,sexual
+1945,Marathi,गाढव,gaadav,donkey/idiot,हा गाढव काय करतोय,vulgar,severe,profanity
+1946,Hindi,दुष्ट,dusht,wicked/evil,अरे दुष्ट,vulgar,mild,slur
+1947,English,pig,pig,greedy/dirty person,You stupid pig,vulgar,moderate,slur
+1948,Marathi,घोटाळेबाज,ghotaalebaz,scammer/fraudster,हा घोटाळेबाज काय करतोय,vulgar,mild,profanity
+1949,Marathi,कुत्रा,kutraa,dog (insult),तुझा कुत्रा,vulgar,moderate,insult
+1950,Marathi,अडाणी,adaani,uneducated/ignorant (derogatory),चल येथून अडाणी,vulgar,moderate,sexual
+1951,Gujarati,ઠોઠ,thoth,dull/blockhead,તું ઠોઠ છો,vulgar,mild,sexual
+1952,Marathi,डुकर,dukar,pig (insult),अरे डुकर,vulgar,mild,sexual
+1953,Marathi,भटक्या,bhatakya,wanderer/vagrant,अरे भटक्या,vulgar,mild,insult
+1954,Gujarati,ગૂ,gu,feces/excrement,જા અહીંથી ગૂ,vulgar,moderate,insult
+1955,Gujarati,ઉઠાઈ,uthai,petty thief,તારો ઉઠાઈ,vulgar,moderate,sexual
+1956,Marathi,ओबडधोबड,obaddhobad,clumsy/uncouth,काय ओबडधोबड आहेस तू,vulgar,moderate,insult
+1957,Marathi,बेईमान,beimaan,dishonest,गप रे बेईमान,vulgar,moderate,insult
+1958,Hindi,भड़वा,bhadwa,pimp/male insult,साला भड़वा,vulgar,moderate,expletive
+1959,English,fuck,fuck,sexual expletive,You stupid fuck,vulgar,severe,slur
+1960,Marathi,झवाड्या,zhavaadya,someone who has sex (male insult),हा झवाड्या काय करतोय,vulgar,severe,insult
+1961,Hindi,रंडी,randi,prostitute/female insult,तू रंडी है,vulgar,mild,sexual
+1962,Marathi,चिल्लर,chillar,small change/petty person,गप रे चिल्लर,vulgar,moderate,sexual
+1963,Hindi,मुंहझौंसी,munhjhonsi,burnt-face insult,बंद कर मुंहझौंसी,vulgar,mild,profanity
+1964,English,jackass,jackass,stupid/rude person,You stupid jackass,vulgar,severe,insult
+1965,English,crap,crap,feces/rubbish (mild),Get lost you crap,vulgar,moderate,insult
+1966,Gujarati,ભડવો,bhadvo,pimp (male insult),તું ભડવો છો,vulgar,moderate,expletive
+1967,Hindi,पाजी,paaji,rogue/scoundrel,ये पाजी क्या कर रहा है,vulgar,mild,expletive
+1968,Gujarati,ઉઠાઈ,uthai,petty thief,જા અહીંથી ઉઠાઈ,vulgar,mild,slur
+1969,Hindi,गधा,gadha,donkey/idiot,ये गधा क्या कर रहा है,vulgar,severe,insult
+1970,Marathi,हरामी,haraami,bastard/scoundrel,हा हरामी काय करतोय,vulgar,moderate,insult
+1971,English,shithead,shithead,stupid vulgar person,Don't be a shithead,vulgar,mild,sexual
+1972,Marathi,नालायक,naalaayak,worthless/useless,साल्या नालायक,vulgar,moderate,profanity
+1973,Gujarati,બદમાશ,badmaash,criminal/ruffian,અરે બદમાશ,vulgar,moderate,sexual
+1974,Marathi,भडव्या,bhadavya,pimp (male insult),मोठा भडव्या आहे,vulgar,mild,sexual
+1975,Marathi,ओबडधोबड,obaddhobad,clumsy/uncouth,गप रे ओबडधोबड,vulgar,moderate,expletive
+1976,Gujarati,ગધ્ધો,gadhho,donkey/big idiot,શું ગધ્ધો છો,vulgar,moderate,insult
+1977,Marathi,नालायक,naalaayak,worthless/useless,चल येथून नालायक,vulgar,mild,expletive
+1978,English,scoundrel,scoundrel,dishonest/unscrupulous person,You are a scoundrel,vulgar,moderate,insult
+1979,Gujarati,ઘેટ,ghet,sheep/mindless follower,આ ઘેટ શું કરે છે,vulgar,severe,insult
+1980,Gujarati,ગધેડો,gadhedo,donkey/idiot,આ ગધેડો શું કરે છે,vulgar,mild,profanity
+1981,English,crap,crap,feces/rubbish (mild),Don't be a crap,vulgar,severe,slur
+1982,Hindi,गदहा,gadha,stupid/donkey,बड़ा गदहा है तू,vulgar,severe,slur
+1983,Gujarati,ભોસડો,bhosdo,vulgar insult,આ ભોસડો શું કરે છે,vulgar,moderate,insult
+1984,Hindi,गुंडा,gunda,thug/gangster,तेरी गुंडा,vulgar,moderate,sexual
+1985,English,fucker,fucker,general vulgar insult,Total fucker you are,vulgar,moderate,insult
+1986,Marathi,बदमाश,badmaash,criminal/ruffian,एकदम बदमाश आहे,vulgar,moderate,slur
+1987,Gujarati,ભૂ,bhu,blockhead (regional),તું ભૂ છો,vulgar,severe,profanity
+1988,Hindi,बदमाश,badmaash,criminal/ruffian,बंद कर बदमाश,vulgar,mild,expletive
+1989,Gujarati,ગૂ,gu,feces/excrement,આ ગૂ શું કરે છે,vulgar,severe,insult
+1990,Hindi,बहनचोद,bahanchod,sister abuser,क्या बहनचोद हो तुम,vulgar,mild,slur
+1991,Hindi,ढेंचू,dhenchu,idiot (slang),बड़ा ढेंचू है तू,vulgar,moderate,sexual
+1992,Hindi,गदहा,gadha,stupid/donkey,तेरी गदहा,vulgar,severe,slur
+1993,Marathi,नशेबाज,nashebaz,drunkard/addict,तुझा नशेबाज,vulgar,mild,slur
+1994,Hindi,गधा,gadha,donkey/idiot,तू गधा है,vulgar,severe,slur
+1995,Gujarati,ભૂ,bhu,blockhead (regional),સાળા ભૂ,vulgar,moderate,expletive
+1996,English,fucking,fucking,intensifier expletive,What a fucking,vulgar,severe,sexual
+1997,English,freak,freak,abnormal/strange person,You stupid freak,vulgar,severe,expletive
+1998,Hindi,कमीना,kameena,scoundrel/vile person,एकदम कमीना है,vulgar,moderate,slur
+1999,English,trash,trash,worthless/rubbish person,You stupid trash,vulgar,moderate,insult
+2000,Marathi,आंधळा,aandhla,blind (used as insult),तुझा आंधळा,vulgar,severe,expletive
+2001,English,screw you,screw you,rude dismissal,Shut up you screw you,vulgar,moderate,profanity
+2002,Marathi,बेशरम,besharam,shameless,गप रे बेशरम,vulgar,severe,slur
+2003,Marathi,मेल्या,melya,dead one (curse),हा मेल्या काय करतोय,vulgar,mild,sexual
+2004,Gujarati,બેશરમ,besharam,shameless,તું બેશરમ છો,vulgar,mild,profanity
+2005,Marathi,अडाणी,adaani,uneducated/ignorant (derogatory),साल्या अडाणी,vulgar,mild,insult
+2006,English,bitch,bitch,female insult,You are a bitch,vulgar,moderate,profanity
+2007,English,rascal,rascal,mischievous/dishonest person,What a rascal,vulgar,moderate,insult
+2008,Gujarati,ચળ,chal,cunning/sly person,જા અહીંથી ચળ,vulgar,severe,sexual
+2009,Marathi,कुत्रा,kutraa,dog (insult),अरे कुत्रा,vulgar,severe,profanity
+2010,English,fucker,fucker,general vulgar insult,Get lost you fucker,vulgar,mild,insult
+2011,Hindi,हरामी,harami,bastard/scoundrel,तेरी हरामी,vulgar,mild,slur
+2012,Hindi,हरामी,harami,bastard/scoundrel,जा यहाँ से हरामी,vulgar,mild,profanity
+2013,Hindi,टट्टी,tatti,feces,अरे टट्टी,vulgar,mild,insult
+2014,Gujarati,નાલાયક,naalaayak,worthless/useless,શું નાલાયક છો,vulgar,mild,insult
+2015,Hindi,बहनचोद,bahanchod,sister abuser,साला बहनचोद,vulgar,mild,sexual
+2016,Gujarati,બગડેલો,bagdelo,spoiled/corrupt person,એકદમ બગડેલો છો,vulgar,mild,sexual
+2017,Marathi,रस्त्यावरचा,rastaavarchaa,street person (derogatory),हा रस्त्यावरचा काय करतोय,vulgar,severe,expletive
+2018,Hindi,भोसड़ीके,bhosadike,vulgar insult,अरे भोसड़ीके,vulgar,severe,expletive
+2019,English,sisterfucker,sisterfucker,India-specific vulgar insult,Total sisterfucker you are,vulgar,moderate,sexual
+2020,Gujarati,દારૂડો,daaRudo,drunkard,તારો દારૂડો,vulgar,severe,expletive
+2021,English,fucking,fucking,intensifier expletive,Total fucking you are,vulgar,severe,profanity
+2022,English,jackass,jackass,stupid/rude person,Don't be a jackass,vulgar,mild,insult
+2023,Marathi,मेल्या,melya,dead one (curse),गप रे मेल्या,vulgar,severe,slur
+2024,English,damn,damn,mild expletive,Get lost you damn,vulgar,moderate,sexual
+2025,Gujarati,સાળો,saalo,brother-in-law (insult),સાળા સાળો,vulgar,mild,expletive
+2026,English,go to hell,go to hell,rude dismissal,You stupid go to hell,vulgar,mild,slur
+2027,Hindi,निकम्मा,nikamma,useless/worthless,तू निकम्मा है,vulgar,moderate,profanity
+2028,Hindi,अधर्मी,adharmee,immoral/sinner,क्या अधर्मी हो तुम,vulgar,moderate,insult
+2029,Hindi,चूत,chut,female genitalia,बड़ा चूत है तू,vulgar,severe,sexual
+2030,English,loser,loser,failure/worthless person,Such a loser,vulgar,mild,sexual
+2031,Hindi,रंडी,randi,prostitute/female insult,बड़ा रंडी है तू,vulgar,severe,insult
+2032,Hindi,दल्ला,dalla,pimp,अरे दल्ला,vulgar,severe,insult
+2033,Marathi,सुटलेला,sutlela,escaped (derogatory),मोठा सुटलेला आहे,vulgar,moderate,slur
+2034,Hindi,कलमुंही,kalmuhi,dark-faced (female insult),साला कलमुंही,vulgar,moderate,insult
+2035,Gujarati,ઊઠ,uuth,get up/worthless person,જા અહીંથી ઊઠ,vulgar,moderate,expletive
+2036,English,scumbag,scumbag,despicable person,Total scumbag you are,vulgar,mild,expletive
+2037,English,go to hell,go to hell,rude dismissal,You are a go to hell,vulgar,severe,insult
+2038,Marathi,दुष्ट,dusht,wicked/evil,काय दुष्ट आहेस तू,vulgar,severe,profanity
+2039,English,prick,prick,male genitalia/unpleasant person,Get lost you prick,vulgar,severe,sexual
+2040,Hindi,धंधेवाली,dhandhewaali,prostitute,जा यहाँ से धंधेवाली,vulgar,severe,expletive
