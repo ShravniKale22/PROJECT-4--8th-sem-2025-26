@@ -1,3 +1,5 @@
+This is my final year major prioject in which I served as the Team Leader, managing project development, coordinating team activities, and overseeing the successful implementation of the project
+
 # Sharely - Instagram-Like Social Media Platform
 
 A Flask-based social media platform inspired by Instagram with full photo/video sharing, real-time messaging, and advanced AI content monitoring. Share your moments, connect with friends, and discover amazing content while staying protected by our intelligent content filtering system.
@@ -56,67 +58,6 @@ A Flask-based social media platform inspired by Instagram with full photo/video 
 ### Database
 - **SQLite** - Lightweight database for development
 
-## 📦 Installation
-
-### Prerequisites
-- Python 3.7 or higher
-- pip package manager
-
-### Setup Instructions
-
-1. **Clone or download the project files**
-   ```bash
-   # Navigate to your project directory
-   cd d:\mc0012
-   ```
-
-2. **Create a virtual environment**
-   ```bash
-   python -m venv venv
-   ```
-
-3. **Activate the virtual environment**
-   ```bash
-   # On Windows
-   venv\Scripts\activate
-   
-   # On macOS/Linux
-   source venv/bin/activate
-   ```
-
-4. **Install dependencies**
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-5. **Run the application**
-   ```bash
-   python app.py
-   ```
-
-6. **Open your browser and visit**
-   ```
-   http://localhost:5000
-   ```
-
-## 🚦 Usage
-
-### Getting Started
-
-1. **Register a new account**
-   - Visit the homepage and click "Get Started"
-   - Fill in your username and password (minimum 8 characters)
-   - Username must be 4-20 characters long
-
-2. **Login to your account**
-   - Use your credentials to sign in
-   - You'll be redirected to the dashboard
-
-3. **Start chatting**
-   - Click on any available user to start a chat
-   - Type messages in the chat input field
-   - Messages are sent in real-time using WebSocket technology
-
 ### Crime Detection System
 
 The AI-powered crime detection system monitors all conversations for:
@@ -155,27 +96,6 @@ When harmful content is detected:
 - Message timestamps and status
 - Security alerts and flagged content warnings
 - Mobile-responsive chat interface
-
-## 🔧 Configuration
-
-### Environment Variables
-You can create a `.env` file to configure the application:
-
-```env
-SECRET_KEY=your-secret-key-here
-DATABASE_URL=sqlite:///social_media.db
-DEBUG=True
-```
-
-### Security Settings
-The crime detection keywords can be modified in `app.py`:
-
-```python
-CRIME_KEYWORDS = [
-    'kill', 'murder', 'bomb', 'terrorist', 'weapon', 
-    # Add or remove keywords as needed
-]
-```
 
 ## 📁 Project Structure
 
@@ -218,96 +138,9 @@ d:\mc0012/
 - **User Control**: Users can see flagged content warnings
 - **Transparent Logging**: Security events logged for review
 
-## 🎨 Customization
-
-### Styling
-Modify `static/css/style.css` to customize:
-- Color scheme and themes
-- Animation effects
-- Layout and spacing
-- Component styling
-
-### Crime Detection
-Update `app.py` to modify:
-- Detection keywords and patterns
-- Threat level thresholds
-- Alert behavior
-- Logging preferences
-
-### UI Components
-Edit templates in `templates/` to:
-- Change page layouts
-- Add new features
-- Modify form fields
-- Update navigation
-
-## 🚀 Deployment
-
-### Local Development
-The application runs on `http://localhost:5000` by default for development.
-
-### Production Deployment
-For production deployment:
-
-1. **Set environment variables**:
-   ```bash
-   export SECRET_KEY="your-production-secret-key"
-   export DATABASE_URL="your-production-database-url"
-   ```
-
-2. **Use a production WSGI server**:
-   ```bash
-   pip install gunicorn
-   gunicorn app:app
-   ```
-
-3. **Configure web server** (Nginx/Apache) for static files and reverse proxy
-
-## 🐛 Troubleshooting
-
-### Common Issues
-
-**WebSocket Connection Failed**
-- Check if port 5000 is available
-- Verify firewall settings
-- Try different browser or incognito mode
-
-**Database Errors**
-- Delete `social_media.db` and restart app
-- Check file permissions in project directory
-- Ensure SQLite is properly installed
-
-**CSS/JS Not Loading**
-- Clear browser cache
-- Check file paths in templates
-- Verify static files are in correct directories
-
-**Crime Detection Not Working**
-- Check browser console for JavaScript errors
-- Verify Socket.IO connection is established
-- Test with known trigger words
-
 ## 📝 License
 
 This project is created for educational and demonstration purposes. Feel free to modify and use according to your needs.
-
-## 🤝 Contributing
-
-To contribute to this project:
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Test thoroughly
-5. Submit a pull request
-
-## 📞 Support
-
-For support or questions:
-- Check the troubleshooting section
-- Review the code comments
-- Test with minimal examples
-- Check browser developer tools
 
 ## 🔮 Future Enhancements
 
